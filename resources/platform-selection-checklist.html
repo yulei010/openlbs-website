@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="pc,mobile" name="applicable-device"/>
+<meta content="no-transform" http-equiv="Cache-Control"/>
+<meta content="no-siteapp" http-equiv="Cache-Control"/>
+<title>车联网平台选型与验收清单｜OpenLBS</title>
+<meta content="车联网平台选型与验收清单：终端协议、定位、视频、对讲、告警、工单、部署、权限、接口和验收逐项核对。" name="description"/>
+<meta content="车联网平台选型,终端协议接入,私有化部署,API对接,需求核对清单,OpenLBS" name="keywords"/>
+<link href="https://openlbs.zwlbs.com:8444/resources/platform-selection-checklist.html" rel="canonical"/>
+<meta content="article" property="og:type"/>
+<meta content="车联网平台选型与验收清单｜OpenLBS" property="og:title"/>
+<meta content="车联网平台选型与验收清单：终端协议、定位、视频、对讲、告警、工单、部署、权限、接口和验收逐项核对。" property="og:description"/>
+<link href="resources.css" rel="stylesheet"/>
+<link href="../assets/chat.css?v=1" rel="stylesheet"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "车联网平台选型与验收清单", "description": "覆盖终端协议、定位、视频、对讲、告警、工单、部署、权限、接口和验收的车联网平台选型清单。", "datePublished": "2026-12-27", "dateModified": "2026-12-27", "inLanguage": "zh-CN", "author": {"@type": "Organization", "name": "OpenLBS"}, "publisher": {"@type": "Organization", "name": "OpenLBS", "url": "https://openlbs.zwlbs.com:8444/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://openlbs.zwlbs.com:8444/resources/platform-selection-checklist.html"}}</script>
+<link href="../assets/i18n.css" rel="stylesheet"/><link href="https://openlbs.zwlbs.com:8444/resources/platform-selection-checklist.html" hreflang="zh-CN" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/en/resources/platform-selection-checklist.html" hreflang="en-US" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/es/resources/platform-selection-checklist.html" hreflang="es-ES" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/hi/resources/platform-selection-checklist.html" hreflang="hi-IN" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ar/resources/platform-selection-checklist.html" hreflang="ar-SA" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/pt/resources/platform-selection-checklist.html" hreflang="pt-BR" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ru/resources/platform-selection-checklist.html" hreflang="ru-RU" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ja/resources/platform-selection-checklist.html" hreflang="ja-JP" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/de/resources/platform-selection-checklist.html" hreflang="de-DE" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/fr/resources/platform-selection-checklist.html" hreflang="fr-FR" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/resources/platform-selection-checklist.html" hreflang="x-default" rel="alternate"/><meta content="zh_CN" property="og:locale"/><script src="../assets/static-mirror.js"></script></head>
+<body data-analytics-clicks="1" data-lang-layout="inner">
+<header class="head">
+<div class="container head-in">
+<a aria-label="OpenLBS 首页" class="brand" href="../index.html">
+<svg aria-hidden="true" height="32" viewbox="0 0 32 36" width="28"><path d="M16 35Q1 23 1 15a15 15 0 1 1 30 0Q31 23 16 35" fill="#1366ec"></path><circle cx="16" cy="15" fill="#fff" r="8"></circle><circle cx="16" cy="15" fill="#09b9be" r="4"></circle></svg>
+      OpenLBS <small>LBS/GPS/北斗底座平台</small>
+</a>
+<nav aria-label="页面导航" class="nav">
+<a href="../index.html">返回官网</a>
+<a href="index.html">需求清单</a>
+<a class="btn" href="https://voice.zwlbs.com:8433/" rel="noopener noreferrer" target="_blank">直接登录</a>
+</nav>
+<details class="lang-switch"><summary aria-label="Language: 简体中文"><span aria-hidden="true" class="lang-globe">🌐</span><span class="lang-code">中</span></summary><ul class="lang-menu"><li><a aria-current="page" href="platform-selection-checklist.html" hreflang="zh-CN" lang="zh-CN">简体中文</a></li><li><a href="../en/resources/platform-selection-checklist.html" hreflang="en-US" lang="en-US">English</a></li><li><a href="../es/resources/platform-selection-checklist.html" hreflang="es-ES" lang="es-ES">Español</a></li><li><a href="../hi/resources/platform-selection-checklist.html" hreflang="hi-IN" lang="hi-IN">हिन्दी</a></li><li><a href="../ar/resources/platform-selection-checklist.html" hreflang="ar-SA" lang="ar-SA">العربية</a></li><li><a href="../pt/resources/platform-selection-checklist.html" hreflang="pt-BR" lang="pt-BR">Português</a></li><li><a href="../ru/resources/platform-selection-checklist.html" hreflang="ru-RU" lang="ru-RU">Русский</a></li><li><a href="../ja/resources/platform-selection-checklist.html" hreflang="ja-JP" lang="ja-JP">日本語</a></li><li><a href="../de/resources/platform-selection-checklist.html" hreflang="de-DE" lang="de-DE">Deutsch</a></li><li><a href="../fr/resources/platform-selection-checklist.html" hreflang="fr-FR" lang="fr-FR">Français</a></li></ul></details></div>
+</header>
+<main>
+<div class="container" style="padding-top:18px"><div class="crumbs"><a href="../index.html">首页</a><span>/</span><a href="index.html">需求清单</a><span>/</span><span>平台选型与验收</span></div></div>
+<section class="hero">
+<div class="container">
+<span class="eyebrow">选型清单 · 项目负责人</span>
+<h1>车联网平台选型与验收清单</h1>
+<p class="lead">不要先被“功能清单”带走；先确认终端、协议、业务、部署、接口和验收这六类边界。未确认的项保留为待确认，不把不同项目的能力混在一起。</p>
+<div class="cta">
+<button class="btn btn-ghost print-btn" onclick="window.print()" type="button">打印 / 保存为 PDF</button>
+<a class="btn" href="../index.html#talk">让 OpenLBS 按清单核对</a>
+<a class="btn btn-ghost" href="https://voice.zwlbs.com:8433/" rel="noopener noreferrer" target="_blank">直接登录平台</a>
+</div>
+</div>
+</section>
+<section class="section">
+<div class="container">
+<p class="note">本清单用于收集项目需求，不是能力承诺。OpenLBS 官网公开表述包括多协议接入、JT/T 808/1078、苏标、GB/T 28181、私有化部署和存量对讲迁移等；具体终端型号、协议版本、部署环境和验收标准需逐项测试、联调或确认。</p>
+<div class="checklist-section">
+<h2>1. 终端与协议</h2>
+<p>先收集终端清单，再判断平台侧需要接什么。</p>
+<ul class="checks"><li>终端厂商、型号、固件版本、数量与分布地区</li><li>需要核对的协议与版本：JT/T 808、JT/T 1078、苏标、GB/T 28181、其他私有协议</li><li>定位模式：GPS / 北斗 / 单北斗 / 多模；是否需要盲区补传、断点续传</li><li>视频通道、车端录像、对讲、录音、FOTA、远程控制等外设或能力</li><li>上报频率、并发规模、SIM/物联网卡和通信环境</li><li>是否存在存量终端、存量对讲或其他厂商平台</li></ul>
+<div class="mini-links"><a href="../solutions/monitor.html">相关：实时监控平台</a><a href="../solutions/ptt.html">相关：对讲调度平台</a></div>
+</div>
+<div class="checklist-section">
+<h2>2. 业务与底座边界</h2>
+<p>把“底座能力”与“上层行业应用”分开，避免把需要定制或伙伴补齐的部分当成标准能力。</p>
+<ul class="checks"><li>实时监控、轨迹回放、电子围栏、报警、工单、备件、库存、合同与计费</li><li>公务用车、叉车安全、冷链运输、能源管理、对讲调度等场景</li><li>哪些是客户已有系统，哪些需要新建，哪些需要与现有平台对接</li><li>是否需要地图、视频、主动安全、语音调度或算法伙伴</li><li>终端、行业应用和底座各自由谁提供、由谁维护</li></ul>
+</div>
+<div class="checklist-section">
+<h2>3. 部署、数据与安全</h2>
+<p>部署方式决定网络、资源、地图和数据边界。</p>
+<ul class="checks"><li>私有化、专有云、混合部署或 SaaS；服务器、存储、带宽要求</li><li>是否内网隔离、是否需要离线地图、是否允许外网请求</li><li>数据归属、导出、删除、备份、恢复和灾备要求</li><li>账号体系、角色、权限、操作审计、日志留存和终端注册策略</li><li>加密、脱敏、安全合规、等保或国产化要求（如需）</li></ul>
+<div class="mini-links"><a href="../index.html#deploy">相关：私有化部署</a></div>
+</div>
+<div class="checklist-section">
+<h2>4. 接口与存量平台</h2>
+<p>如果客户已经有平台，要先写清接口边界，而不是只看页面功能。</p>
+<ul class="checks"><li>OpenLBS 调用对方、对方调用 OpenLBS，还是双向</li><li>接口形式：REST、WebSocket、MQ、数据库、文件或 SDK</li><li>认证方式、字段范围、全量/增量、频率、限流和失败重试</li><li>测试环境、测试账号、测试数据、网络路径与安全要求</li><li>验收标准、责任边界和上线后的运维方式</li></ul>
+</div>
+<div class="checklist-section">
+<h2>5. 验收与供应商</h2>
+<p>把“能演示”变成“能验收”。</p>
+<ul class="checks"><li>试点/验收的终端清单、业务场景、并发规模和成功标准</li><li>样机、测试 SIM、测试账号、测试数据和验收报告由谁准备</li><li>交付方式：远程交付、现场实施、培训、售后和质保</li><li>需要终端厂商、系统集成商或行业软件商配合的部分</li><li>源码授权、OEM、项目定制或软硬件一体的合作边界（具体以内部政策和合同为准）</li></ul>
+<div class="mini-links"><a href="../solutions/partner.html">相关：渠道伙伴合作</a><a href="terminal-protocol-checklist.html">终端/协议接入核对表</a></div>
+</div>
+</div>
+</section>
+<section class="section gray">
+<div class="container">
+<div class="band"><div><h2>把这一页变成你的项目清单</h2><p>把终端型号、协议版本和部署环境发来，OpenLBS 可以按项做一次技术核对。</p></div><a class="btn btn-light" href="../index.html#talk">按清单核对</a></div>
+</div>
+</section>
+</main>
+<footer class="foot">
+<div class="container foot-in">
+<span>© 2026 OpenLBS LBS/GPS/北斗底座平台 · 本页为需求核对清单，具体能力、版本和验收范围以项目确认和双方协议为准。</span>
+<span><a href="../index.html">返回官网</a> · <a href="index.html">需求清单</a> · <a href="../insights/index.html">需求洞察</a> · <a href="tel:4001515400">400-1515-400</a> · <a href="mailto:yulei010@163.com">yulei010@163.com</a></span>
+</div>
+</footer>
+<script defer="" src="../assets/attribution.js?v=1"></script>
+<script defer="" src="../assets/analytics.js?v=1"></script><script defer="" src="../assets/kb.js?v=1"></script><script defer="" src="../assets/chat.js?v=1"></script>
+</body>
+</html>

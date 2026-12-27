@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="pc,mobile" name="applicable-device"/>
+<meta content="no-transform" http-equiv="Cache-Control"/>
+<meta content="no-siteapp" http-equiv="Cache-Control"/>
+<title>私有化部署与安全核对清单｜OpenLBS</title>
+<meta content="私有化部署与安全核对清单：部署方式、服务器网络、地图、账号权限、审计、备份、运维、安全合规和验收。" name="description"/>
+<meta content="车联网平台选型,终端协议接入,私有化部署,API对接,需求核对清单,OpenLBS" name="keywords"/>
+<link href="https://openlbs.zwlbs.com:8444/resources/private-deployment-checklist.html" rel="canonical"/>
+<meta content="article" property="og:type"/>
+<meta content="私有化部署与安全核对清单｜OpenLBS" property="og:title"/>
+<meta content="私有化部署与安全核对清单：部署方式、服务器网络、地图、账号权限、审计、备份、运维、安全合规和验收。" property="og:description"/>
+<link href="resources.css" rel="stylesheet"/>
+<link href="../assets/chat.css?v=1" rel="stylesheet"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "私有化部署与安全核对清单", "description": "私有化部署、服务器网络、地图、账号权限、审计、备份、运维、安全合规和验收核对。", "datePublished": "2026-12-27", "dateModified": "2026-12-27", "inLanguage": "zh-CN", "author": {"@type": "Organization", "name": "OpenLBS"}, "publisher": {"@type": "Organization", "name": "OpenLBS", "url": "https://openlbs.zwlbs.com:8444/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://openlbs.zwlbs.com:8444/resources/private-deployment-checklist.html"}}</script>
+<link href="../assets/i18n.css" rel="stylesheet"/><link href="https://openlbs.zwlbs.com:8444/resources/private-deployment-checklist.html" hreflang="zh-CN" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/en/resources/private-deployment-checklist.html" hreflang="en-US" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/es/resources/private-deployment-checklist.html" hreflang="es-ES" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/hi/resources/private-deployment-checklist.html" hreflang="hi-IN" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ar/resources/private-deployment-checklist.html" hreflang="ar-SA" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/pt/resources/private-deployment-checklist.html" hreflang="pt-BR" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ru/resources/private-deployment-checklist.html" hreflang="ru-RU" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ja/resources/private-deployment-checklist.html" hreflang="ja-JP" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/de/resources/private-deployment-checklist.html" hreflang="de-DE" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/fr/resources/private-deployment-checklist.html" hreflang="fr-FR" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/resources/private-deployment-checklist.html" hreflang="x-default" rel="alternate"/><meta content="zh_CN" property="og:locale"/><script src="../assets/static-mirror.js"></script></head>
+<body data-analytics-clicks="1" data-lang-layout="inner">
+<header class="head">
+<div class="container head-in">
+<a aria-label="OpenLBS 首页" class="brand" href="../index.html">
+<svg aria-hidden="true" height="32" viewbox="0 0 32 36" width="28"><path d="M16 35Q1 23 1 15a15 15 0 1 1 30 0Q31 23 16 35" fill="#1366ec"></path><circle cx="16" cy="15" fill="#fff" r="8"></circle><circle cx="16" cy="15" fill="#09b9be" r="4"></circle></svg>
+      OpenLBS <small>LBS/GPS/北斗底座平台</small>
+</a>
+<nav aria-label="页面导航" class="nav">
+<a href="../index.html">返回官网</a>
+<a href="index.html">需求清单</a>
+<a class="btn" href="https://voice.zwlbs.com:8433/" rel="noopener noreferrer" target="_blank">直接登录</a>
+</nav>
+<details class="lang-switch"><summary aria-label="Language: 简体中文"><span aria-hidden="true" class="lang-globe">🌐</span><span class="lang-code">中</span></summary><ul class="lang-menu"><li><a aria-current="page" href="private-deployment-checklist.html" hreflang="zh-CN" lang="zh-CN">简体中文</a></li><li><a href="../en/resources/private-deployment-checklist.html" hreflang="en-US" lang="en-US">English</a></li><li><a href="../es/resources/private-deployment-checklist.html" hreflang="es-ES" lang="es-ES">Español</a></li><li><a href="../hi/resources/private-deployment-checklist.html" hreflang="hi-IN" lang="hi-IN">हिन्दी</a></li><li><a href="../ar/resources/private-deployment-checklist.html" hreflang="ar-SA" lang="ar-SA">العربية</a></li><li><a href="../pt/resources/private-deployment-checklist.html" hreflang="pt-BR" lang="pt-BR">Português</a></li><li><a href="../ru/resources/private-deployment-checklist.html" hreflang="ru-RU" lang="ru-RU">Русский</a></li><li><a href="../ja/resources/private-deployment-checklist.html" hreflang="ja-JP" lang="ja-JP">日本語</a></li><li><a href="../de/resources/private-deployment-checklist.html" hreflang="de-DE" lang="de-DE">Deutsch</a></li><li><a href="../fr/resources/private-deployment-checklist.html" hreflang="fr-FR" lang="fr-FR">Français</a></li></ul></details></div>
+</header>
+<main>
+<div class="container" style="padding-top:18px"><div class="crumbs"><a href="../index.html">首页</a><span>/</span><a href="index.html">需求清单</a><span>/</span><span>私有化部署与安全</span></div></div>
+<section class="hero">
+<div class="container">
+<span class="eyebrow">部署清单 · IT / 安全 / 交付</span>
+<h1>私有化部署与安全核对清单</h1>
+<p class="lead">把“能部署”拆成服务器、网络、地图、权限、审计、备份和验收七件事。未确认的项保留为待确认，不用一句“支持私有化”带过。</p>
+<div class="cta">
+<button class="btn btn-ghost print-btn" onclick="window.print()" type="button">打印 / 保存为 PDF</button>
+<a class="btn" href="../index.html#talk">让 OpenLBS 按清单核对</a>
+<a class="btn btn-ghost" href="https://voice.zwlbs.com:8433/" rel="noopener noreferrer" target="_blank">直接登录平台</a>
+</div>
+</div>
+</section>
+<section class="section">
+<div class="container">
+<p class="note">官网公开表示支持私有化部署、自有机房和数据库、物理隔离内网、本地地图瓦片和高德/OSM 多源切换；实际服务器配置、依赖组件、网络条件、数据合规和安全要求，以项目评估和双方约定为准。</p>
+<div class="checklist-section">
+<h2>1. 部署方式</h2>
+<ul class="checks"><li>私有化、专有云、混合或 SaaS；是否必须本地机房</li><li>操作系统、数据库、中间件、GIS 服务、地图瓦片由谁提供</li><li>服务器、存储、带宽、备份空间的资源要求和估算方式</li><li>内网隔离、离线运行、是否允许外网请求</li><li>单机、双机热备、多节点、高可用和扩容方式</li><li>安装方式、自动化安装范围、需要客户提供的 root/网络条件</li></ul>
+</div>
+<div class="checklist-section">
+<h2>2. 数据与地图</h2>
+<ul class="checks"><li>数据归属、导出、删除、备份、恢复和灾备</li><li>本地地图瓦片、高德/OSM 等多源地图切换要求</li><li>是否需要客户自有数据库、独立账号和数据隔离</li><li>是否涉及真实车辆轨迹、视频、对讲录音或个人敏感数据</li><li>日志留存、审计、脱敏和数据生命周期</li></ul>
+</div>
+<div class="checklist-section">
+<h2>3. 账号、权限与审计</h2>
+<ul class="checks"><li>账号体系：本地账号、LDAP、OAuth、企业微信/飞书等（如需）</li><li>角色、权限点、数据范围、租户/客户隔离</li><li>操作审计、登录日志、审计日志留存和导出</li><li>终端注册策略、默认拒绝、是否存在白名单</li><li>密码策略、会话、二次验证和第三方账号接入</li></ul>
+<div class="mini-links"><a href="../index.html#deploy">相关：私有化部署</a></div>
+</div>
+<div class="checklist-section">
+<h2>4. 运维与安全合规</h2>
+<ul class="checks"><li>监控、告警、备份、升级、回滚和故障恢复</li><li>是否需要等保、国产化、行业合规或第三方测评</li><li>是否需要驻场、远程支持、响应时限和 SLA</li><li>培训、交付文档、验收标准和项目边界</li></ul>
+</div>
+<div class="checklist-section">
+<h2>5. 试点与验收</h2>
+<ul class="checks"><li>试点环境、样机、测试账号、测试数据和网络条件</li><li>并发、终端数量、视频/对讲和存储容量的验收口径</li><li>备份恢复、升级回滚和安全检查的演练方式</li><li>验收报告、遗留问题、上线时间和责任分工</li></ul>
+</div>
+</div>
+</section>
+<section class="section gray">
+<div class="container">
+<div class="band"><div><h2>先核对部署边界，再安排实施</h2><p>把服务器、网络、地图、权限、备份和验收要求填进清单，减少上线后的返工。</p></div><a class="btn btn-light" href="../index.html#talk">按清单核对</a></div>
+</div>
+</section>
+</main>
+<footer class="foot">
+<div class="container foot-in">
+<span>© 2026 OpenLBS LBS/GPS/北斗底座平台 · 本页为需求核对清单，具体能力、版本和验收范围以项目确认和双方协议为准。</span>
+<span><a href="../index.html">返回官网</a> · <a href="index.html">需求清单</a> · <a href="../insights/index.html">需求洞察</a> · <a href="tel:4001515400">400-1515-400</a> · <a href="mailto:yulei010@163.com">yulei010@163.com</a></span>
+</div>
+</footer>
+<script defer="" src="../assets/attribution.js?v=1"></script>
+<script defer="" src="../assets/analytics.js?v=1"></script><script defer="" src="../assets/kb.js?v=1"></script><script defer="" src="../assets/chat.js?v=1"></script>
+</body>
+</html>

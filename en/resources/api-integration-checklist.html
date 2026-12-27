@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en-US">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="pc,mobile" name="applicable-device"/>
+<meta content="no-transform" http-equiv="Cache-Control"/>
+<meta content="no-siteapp" http-equiv="Cache-Control"/>
+<title>API / stock platform docking list｜OpenLBS</title>
+<meta content="API/stock platform docking list: docking direction, interface form, authentication, data objects, frequency, network, test environment, security and acceptance." name="description"/>
+<meta content="Internet of Vehicles platform selection, terminal protocol access, private deployment, API docking, requirements checklist, OpenLBS" name="keywords"/>
+<link href="https://openlbs.zwlbs.com:8444/en/resources/api-integration-checklist.html" rel="canonical"/>
+<meta content="article" property="og:type"/>
+<meta content="API / stock platform docking list｜OpenLBS" property="og:title"/>
+<meta content="API/stock platform docking list: docking direction, interface form, authentication, data objects, frequency, network, test environment, security and acceptance." property="og:description"/>
+<link href="resources.css" rel="stylesheet"/>
+<link href="../assets/chat.css?v=1" rel="stylesheet"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "API/inventory platform docking list", "description": "API and stock platform docking list: docking direction, interface form, authentication, data objects, frequency, network, test environment, security and acceptance.", "datePublished": "2026-12-27", "dateModified": "2026-12-27", "inLanguage": "en-US", "author": {"@type": "Organization", "name": "OpenLBS"}, "publisher": {"@type": "Organization", "name": "OpenLBS", "url": "https://openlbs.zwlbs.com:8444/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://openlbs.zwlbs.com:8444/resources/api-integration-checklist.html"}}</script>
+<link href="../assets/i18n.css" rel="stylesheet"/><link href="https://openlbs.zwlbs.com:8444/resources/api-integration-checklist.html" hreflang="zh-CN" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/en/resources/api-integration-checklist.html" hreflang="en-US" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/es/resources/api-integration-checklist.html" hreflang="es-ES" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/hi/resources/api-integration-checklist.html" hreflang="hi-IN" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ar/resources/api-integration-checklist.html" hreflang="ar-SA" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/pt/resources/api-integration-checklist.html" hreflang="pt-BR" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ru/resources/api-integration-checklist.html" hreflang="ru-RU" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ja/resources/api-integration-checklist.html" hreflang="ja-JP" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/de/resources/api-integration-checklist.html" hreflang="de-DE" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/fr/resources/api-integration-checklist.html" hreflang="fr-FR" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/resources/api-integration-checklist.html" hreflang="x-default" rel="alternate"/><meta content="en_US" property="og:locale"/><script src="../../assets/static-mirror.js"></script></head>
+<body data-analytics-clicks="1" data-lang-layout="inner">
+<header class="head">
+<div class="container head-in">
+<a aria-label="OpenLBS Home Page" class="brand" href="../index.html">
+<svg aria-hidden="true" height="32" viewbox="0 0 32 36" width="28"><path d="M16 35Q1 23 1 15a15 15 0 1 1 30 0Q31 23 16 35" fill="#1366ec"></path><circle cx="16" cy="15" fill="#fff" r="8"></circle><circle cx="16" cy="15" fill="#09b9be" r="4"></circle></svg>
+      OpenLBS <small>LBS/GPS/Beidou base platform</small>
+</a>
+<nav aria-label="Page navigation" class="nav">
+<a href="../index.html">Back</a>
+<a href="index.html">Checklists</a>
+<a class="btn" href="https://voice.zwlbs.com:8433/" rel="noopener noreferrer" target="_blank">Login</a>
+</nav>
+<details class="lang-switch"><summary aria-label="Language: English"><span aria-hidden="true" class="lang-globe">🌐</span><span class="lang-code">EN</span></summary><ul class="lang-menu"><li><a href="../../resources/api-integration-checklist.html" hreflang="zh-CN" lang="zh-CN">简体中文</a></li><li><a aria-current="page" href="api-integration-checklist.html" hreflang="en-US" lang="en-US">English</a></li><li><a href="../../es/resources/api-integration-checklist.html" hreflang="es-ES" lang="es-ES">Español</a></li><li><a href="../../hi/resources/api-integration-checklist.html" hreflang="hi-IN" lang="hi-IN">हिन्दी</a></li><li><a href="../../ar/resources/api-integration-checklist.html" hreflang="ar-SA" lang="ar-SA">العربية</a></li><li><a href="../../pt/resources/api-integration-checklist.html" hreflang="pt-BR" lang="pt-BR">Português</a></li><li><a href="../../ru/resources/api-integration-checklist.html" hreflang="ru-RU" lang="ru-RU">Русский</a></li><li><a href="../../ja/resources/api-integration-checklist.html" hreflang="ja-JP" lang="ja-JP">日本語</a></li><li><a href="../../de/resources/api-integration-checklist.html" hreflang="de-DE" lang="de-DE">Deutsch</a></li><li><a href="../../fr/resources/api-integration-checklist.html" hreflang="fr-FR" lang="fr-FR">Français</a></li></ul></details></div>
+</header>
+<main>
+<div class="container" style="padding-top:18px"><div class="crumbs"><a href="../index.html">front page</a><span>/</span><a href="index.html">Checklists</a><span>/</span><span>API/inventory platform docking</span></div></div>
+<section class="hero">
+<div class="container">
+<span class="eyebrow">Docking list · Integrators/platform parties</span>
+<h1>API / stock platform docking list</h1>
+<p class="lead">First, clearly define the boundaries: who will adjust whom, what protocol to use, which fields to transmit, frequency and current limit, how to test, and how to accept. Don’t wait for joint debugging to discover that a field is missing.</p>
+<div class="cta">
+<button class="btn btn-ghost print-btn" onclick="window.print()" type="button">Print/save as PDF</button>
+<a class="btn" href="../index.html#talk">Let OpenLBS check the list</a>
+<a class="btn btn-ghost" href="https://voice.zwlbs.com:8433/" rel="noopener noreferrer" target="_blank">Log in</a>
+</div>
+</div>
+</section>
+<section class="section">
+<div class="container">
+<p class="note">This list is used to collect docking requirements and does not mean that OpenLBS has provided the corresponding interface. Interface documents, fields, permissions, test environments and version capabilities need to be confirmed by project.</p>
+<div class="checklist-section">
+<h2>1. Docking range and direction</h2>
+<ul class="checks"><li>Customer/project name, existing platform and system boundaries</li><li>Interconnected objects: vehicles, equipment, positioning, video, intercom, alarm, work order, contract, billing</li><li>Direction: OpenLBS calls the other party/the other party calls OpenLBS/two-way</li><li>Data owner, update responsible party, failure retry and manual retrieval</li><li>Whether data migration, historical data supplementary recording or two-way synchronization is required?</li></ul>
+</div>
+<div class="checklist-section">
+<h2>2. Interface and security</h2>
+<ul class="checks"><li>Interface form: REST, WebSocket, MQ, database, file, SDK</li><li>Authentication/authorization: Token, OAuth, signature, IP whitelist, certificate</li><li>Data object and field list, full/incremental, push/pull</li><li>Frequency, current limit, idempotence, deduplication, retry and failure alarm</li><li>Network requirements: public network, dedicated line, VPN, intranet mapping</li><li>Desensitization, encryption, auditing, log retention and permission scope</li></ul>
+</div>
+<div class="checklist-section">
+<h2>3. Testing and Acceptance</h2>
+<ul class="checks"><li>Who provides the test environment, test accounts, test data, and network conditions?</li><li>Joint call examples: normal, abnormal, timeout, repeat, retry, insufficient permissions</li><li>Acceptance criteria, passing conditions, online time, rollback method</li><li>Interface documentation, field descriptions, change processes and contacts</li></ul>
+<div class="mini-links"><a href="../solutions/partner.html">Related: Channel Partner Cooperation</a><a href="../solutions/monitor.html">Related: Real-time monitoring platform</a></div>
+</div>
+<div class="checklist-section">
+<h2>docking table</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>docking object</th><th>direction</th><th>Interface form</th><th>Field/data</th><th>Frequency/current limit</th><th>Authentication/Security</th><th>Test/Acceptance</th></tr></thead>
+<tbody><tr><td>To be filled in</td><td>To be filled in</td><td>REST/WebSocket/MQ/Others</td><td>To be filled in</td><td>To be filled in</td><td>To be filled in</td><td>To be filled in</td></tr>
+<tr><td>To be filled in</td><td>To be filled in</td><td>To be filled in</td><td>To be filled in</td><td>To be filled in</td><td>To be filled in</td><td>To be filled in</td></tr></tbody>
+</table></div>
+</div>
+</div>
+</section>
+<section class="section gray">
+<div class="container">
+<div class="band"><div><h2>First write the interface boundaries into a table</h2><p>List the existing platforms, data objects and test conditions, and then arrange a docking review.</p></div><a class="btn btn-light" href="../index.html#talk">Check against list</a></div>
+</div>
+</section>
+</main>
+<footer class="foot">
+<div class="container foot-in">
+<span>© 2026 OpenLBS LBS/GPS/Beidou Base Platform · This page is a requirements checklist. The specific capabilities, versions and acceptance scope are subject to project confirmation and agreement between both parties.</span>
+<span><a href="../index.html">Back</a> · <a href="index.html">Checklists</a> · <a href="../insights/index.html">Insights</a> · <a href="tel:4001515400">400-1515-400</a> · <a href="mailto:yulei010@163.com">yulei010@163.com</a></span>
+</div>
+</footer>
+<script defer="" src="../assets/attribution.js?v=1"></script>
+<script defer="" src="../assets/analytics.js?v=1"></script><script defer="" src="../assets/kb.js?v=1"></script><script defer="" src="../assets/chat.js?v=1"></script>
+</body>
+</html>

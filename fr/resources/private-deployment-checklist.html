@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="fr-FR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="pc,mobile" name="applicable-device"/>
+<meta content="no-transform" http-equiv="Cache-Control"/>
+<meta content="no-siteapp" http-equiv="Cache-Control"/>
+<title>Liste de contrôle de déploiement et de sécurité privée｜OpenLBS</title>
+<meta content="Liste de contrôle de déploiement et de sécurité privée : méthode de déploiement, réseau de serveurs, carte, autorisations de compte, audit, sauvegarde, exploitation et maintenance, conformité et acceptation de la sécurité." name="description"/>
+<meta content="Sélection de la plateforme Internet des véhicules, accès au protocole du terminal, déploiement privé, amarrage API, liste de contrôle des exigences, OpenLBS" name="keywords"/>
+<link href="https://openlbs.zwlbs.com:8444/fr/resources/private-deployment-checklist.html" rel="canonical"/>
+<meta content="article" property="og:type"/>
+<meta content="Liste de contrôle de déploiement et de sécurité privée｜OpenLBS" property="og:title"/>
+<meta content="Liste de contrôle de déploiement et de sécurité privée : méthode de déploiement, réseau de serveurs, carte, autorisations de compte, audit, sauvegarde, exploitation et maintenance, conformité et acceptation de la sécurité." property="og:description"/>
+<link href="resources.css" rel="stylesheet"/>
+<link href="../assets/chat.css?v=1" rel="stylesheet"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Liste de contrôle de déploiement et de sécurité privée", "description": "Déploiement privé, réseau de serveurs, carte, autorisations de compte, audit, sauvegarde, exploitation et maintenance, conformité de sécurité et vérification d'acceptation.", "datePublished": "2026-12-27", "dateModified": "2026-12-27", "inLanguage": "fr-FR", "author": {"@type": "Organization", "name": "OpenLBS"}, "publisher": {"@type": "Organization", "name": "OpenLBS", "url": "https://openlbs.zwlbs.com:8444/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://openlbs.zwlbs.com:8444/resources/private-deployment-checklist.html"}}</script>
+<link href="../assets/i18n.css" rel="stylesheet"/><link href="https://openlbs.zwlbs.com:8444/resources/private-deployment-checklist.html" hreflang="zh-CN" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/en/resources/private-deployment-checklist.html" hreflang="en-US" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/es/resources/private-deployment-checklist.html" hreflang="es-ES" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/hi/resources/private-deployment-checklist.html" hreflang="hi-IN" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ar/resources/private-deployment-checklist.html" hreflang="ar-SA" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/pt/resources/private-deployment-checklist.html" hreflang="pt-BR" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ru/resources/private-deployment-checklist.html" hreflang="ru-RU" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ja/resources/private-deployment-checklist.html" hreflang="ja-JP" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/de/resources/private-deployment-checklist.html" hreflang="de-DE" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/fr/resources/private-deployment-checklist.html" hreflang="fr-FR" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/resources/private-deployment-checklist.html" hreflang="x-default" rel="alternate"/><meta content="fr_FR" property="og:locale"/><script src="../../assets/static-mirror.js"></script></head>
+<body data-analytics-clicks="1" data-lang-layout="inner">
+<header class="head">
+<div class="container head-in">
+<a aria-label="Page d&amp;#39;accueil de OpenLBS" class="brand" href="../index.html">
+<svg aria-hidden="true" height="32" viewbox="0 0 32 36" width="28"><path d="M16 35Q1 23 1 15a15 15 0 1 1 30 0Q31 23 16 35" fill="#1366ec"></path><circle cx="16" cy="15" fill="#fff" r="8"></circle><circle cx="16" cy="15" fill="#09b9be" r="4"></circle></svg>
+      OpenLBS <small>Plateforme de base LBS/GPS/Beidou</small>
+</a>
+<nav aria-label="Navigation dans les pages" class="nav">
+<a href="../index.html">Retour</a>
+<a href="index.html">Checklists</a>
+<a class="btn" href="https://voice.zwlbs.com:8433/" rel="noopener noreferrer" target="_blank">Connexion</a>
+</nav>
+<details class="lang-switch"><summary aria-label="Language: Français"><span aria-hidden="true" class="lang-globe">🌐</span><span class="lang-code">FR</span></summary><ul class="lang-menu"><li><a href="../../resources/private-deployment-checklist.html" hreflang="zh-CN" lang="zh-CN">简体中文</a></li><li><a href="../../en/resources/private-deployment-checklist.html" hreflang="en-US" lang="en-US">English</a></li><li><a href="../../es/resources/private-deployment-checklist.html" hreflang="es-ES" lang="es-ES">Español</a></li><li><a href="../../hi/resources/private-deployment-checklist.html" hreflang="hi-IN" lang="hi-IN">हिन्दी</a></li><li><a href="../../ar/resources/private-deployment-checklist.html" hreflang="ar-SA" lang="ar-SA">العربية</a></li><li><a href="../../pt/resources/private-deployment-checklist.html" hreflang="pt-BR" lang="pt-BR">Português</a></li><li><a href="../../ru/resources/private-deployment-checklist.html" hreflang="ru-RU" lang="ru-RU">Русский</a></li><li><a href="../../ja/resources/private-deployment-checklist.html" hreflang="ja-JP" lang="ja-JP">日本語</a></li><li><a href="../../de/resources/private-deployment-checklist.html" hreflang="de-DE" lang="de-DE">Deutsch</a></li><li><a aria-current="page" href="private-deployment-checklist.html" hreflang="fr-FR" lang="fr-FR">Français</a></li></ul></details></div>
+</header>
+<main>
+<div class="container" style="padding-top:18px"><div class="crumbs"><a href="../index.html">première page</a><span>/</span><a href="index.html">Checklists</a><span>/</span><span>Déploiement privé et sécurité</span></div></div>
+<section class="hero">
+<div class="container">
+<span class="eyebrow">Liste de contrôle de déploiement · Informatique / Sécurité / Livraison</span>
+<h1>Liste de contrôle de déploiement et de sécurité privée</h1>
+<p class="lead">Divisez la « déployabilité » en sept éléments : serveur, réseau, carte, autorisations, audit, sauvegarde et acceptation. Les éléments non confirmés sont réservés à la confirmation et n'ont pas besoin d'être mentionnés avec la phrase « soutenir la privatisation ».</p>
+<div class="cta">
+<button class="btn btn-ghost print-btn" onclick="window.print()" type="button">Imprimer/enregistrer au format PDF</button>
+<a class="btn" href="../index.html#talk">Laissez OpenLBS vérifier la liste</a>
+<a class="btn btn-ghost" href="https://voice.zwlbs.com:8433/" rel="noopener noreferrer" target="_blank">Connexion</a>
+</div>
+</div>
+</section>
+<section class="section">
+<div class="container">
+<p class="note">Le site officiel déclare publiquement qu'il prend en charge le déploiement privé, les salles informatiques et bases de données autonomes, les intranets physiquement isolés, les tuiles de cartes locales et la commutation multi-source Amap/OSM ; la configuration réelle du serveur, les composants dépendants, les conditions du réseau, la conformité des données et les exigences de sécurité sont soumis à l'évaluation du projet et à l'accord entre les parties.</p>
+<div class="checklist-section">
+<h2>1. Méthode de déploiement</h2>
+<ul class="checks"><li>Privé, cloud privé, hybride ou SaaS ; sur site requis ?</li><li>Qui fournit le système d'exploitation, la base de données, le middleware, les services SIG et les tuiles cartographiques ?</li><li>Besoins en ressources et méthodes d'estimation pour les serveurs, le stockage, la bande passante et l'espace de sauvegarde</li><li>Isolation intranet, fonctionnement hors ligne et autorisation ou non des requêtes réseau externes</li><li>Méthodes de sauvegarde à chaud sur une seule machine, sur deux machines, multi-nœuds, haute disponibilité et extension de capacité</li><li>Méthode d'installation, étendue de l'installation automatisée, conditions racine/réseau qui doivent être fournies par le client</li></ul>
+</div>
+<div class="checklist-section">
+<h2>2. Données et cartes</h2>
+<ul class="checks"><li>Propriété des données, exportation, suppression, sauvegarde, récupération et reprise après sinistre</li><li>Conditions requises pour changer de tuiles de carte locale, Amap/OSM et autres cartes multi-sources</li><li>Avez-vous besoin d'une base de données appartenant au client, d'un compte indépendant et d'une isolation des données ?</li><li>S’agit-il de traces réelles de véhicules, de vidéos, d’enregistrements d’interphone ou de données personnelles sensibles ?</li><li>Conservation des journaux, audit, désensibilisation et cycle de vie des données</li></ul>
+</div>
+<div class="checklist-section">
+<h2>3. Comptes, autorisations et audit</h2>
+<ul class="checks"><li>Système de compte : compte local, LDAP, OAuth, WeChat/Feishu d'entreprise, etc. (si nécessaire)</li><li>Rôles, points d'autorisation, étendue des données, isolation locataire/client</li><li>Audit des opérations, journal de connexion, conservation et exportation du journal d'audit</li><li>Politique d'enregistrement du terminal, rejet par défaut et s'il existe une liste blanche</li><li>Politiques de mot de passe, sessions, vérification en deux étapes et accès aux comptes tiers</li></ul>
+<div class="mini-links"><a href="../index.html#deploy">Connexe : Déploiement privé</a></div>
+</div>
+<div class="checklist-section">
+<h2>4. Conformité à l’exploitation, à la maintenance et à la sécurité</h2>
+<ul class="checks"><li>Surveillance, alarme, sauvegarde, mise à niveau, restauration et récupération des pannes</li><li>Est-il nécessaire d’obtenir une protection, une localisation, une conformité industrielle ou une évaluation par un tiers égales ?</li><li>Qu'il s'agisse d'une assistance sur site ou à distance, d'un temps de réponse et d'un SLA requis</li><li>Formation, documentation livrable, critères d'acceptation et limites du projet</li></ul>
+</div>
+<div class="checklist-section">
+<h2>5. Pilote et acceptation</h2>
+<ul class="checks"><li>Environnement pilote, prototype, compte de test, données de test et conditions du réseau</li><li>Critères d'acceptation pour la simultanéité, le nombre de terminaux, la vidéo/interphonie et la capacité de stockage</li><li>Méthodes d'exploration pour la sauvegarde et la récupération, la restauration de la mise à niveau et le contrôle de sécurité</li><li>Rapport d'acceptation, problèmes restants, heure de lancement et répartition des responsabilités</li></ul>
+</div>
+</div>
+</section>
+<section class="section gray">
+<div class="container">
+<div class="band"><div><h2>Vérifiez d'abord les limites du déploiement, puis organisez la mise en œuvre</h2><p>Remplissez la liste des exigences en matière de serveur, de réseau, de carte, d'autorisations, de sauvegarde et d'acceptation pour réduire les retouches après la mise en service.</p></div><a class="btn btn-light" href="../index.html#talk">Vérifier par rapport à la liste</a></div>
+</div>
+</section>
+</main>
+<footer class="foot">
+<div class="container foot-in">
+<span>© 2026 OpenLBS Plate-forme de base LBS/GPS/Beidou · Cette page est une liste de contrôle des exigences. Les capacités spécifiques, les versions et la portée d'acceptation sont soumises à la confirmation du projet et à l'accord entre les deux parties.</span>
+<span><a href="../index.html">Retour</a> · <a href="index.html">Checklists</a> · <a href="../insights/index.html">Analyses</a> · <a href="tel:4001515400">400-1515-400</a> · <a href="mailto:yulei010@163.com">yulei010@163.com</a></span>
+</div>
+</footer>
+<script defer="" src="../assets/attribution.js?v=1"></script>
+<script defer="" src="../assets/analytics.js?v=1"></script><script defer="" src="../assets/kb.js?v=1"></script><script defer="" src="../assets/chat.js?v=1"></script>
+</body>
+</html>

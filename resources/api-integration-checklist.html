@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="pc,mobile" name="applicable-device"/>
+<meta content="no-transform" http-equiv="Cache-Control"/>
+<meta content="no-siteapp" http-equiv="Cache-Control"/>
+<title>API / 存量平台对接清单｜OpenLBS</title>
+<meta content="API/存量平台对接清单：对接方向、接口形式、认证、数据对象、频率、网络、测试环境、安全与验收。" name="description"/>
+<meta content="车联网平台选型,终端协议接入,私有化部署,API对接,需求核对清单,OpenLBS" name="keywords"/>
+<link href="https://openlbs.zwlbs.com:8444/resources/api-integration-checklist.html" rel="canonical"/>
+<meta content="article" property="og:type"/>
+<meta content="API / 存量平台对接清单｜OpenLBS" property="og:title"/>
+<meta content="API/存量平台对接清单：对接方向、接口形式、认证、数据对象、频率、网络、测试环境、安全与验收。" property="og:description"/>
+<link href="resources.css" rel="stylesheet"/>
+<link href="../assets/chat.css?v=1" rel="stylesheet"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "API/存量平台对接清单", "description": "API和存量平台对接清单：对接方向、接口形式、认证、数据对象、频率、网络、测试环境、安全与验收。", "datePublished": "2026-12-27", "dateModified": "2026-12-27", "inLanguage": "zh-CN", "author": {"@type": "Organization", "name": "OpenLBS"}, "publisher": {"@type": "Organization", "name": "OpenLBS", "url": "https://openlbs.zwlbs.com:8444/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://openlbs.zwlbs.com:8444/resources/api-integration-checklist.html"}}</script>
+<link href="../assets/i18n.css" rel="stylesheet"/><link href="https://openlbs.zwlbs.com:8444/resources/api-integration-checklist.html" hreflang="zh-CN" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/en/resources/api-integration-checklist.html" hreflang="en-US" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/es/resources/api-integration-checklist.html" hreflang="es-ES" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/hi/resources/api-integration-checklist.html" hreflang="hi-IN" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ar/resources/api-integration-checklist.html" hreflang="ar-SA" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/pt/resources/api-integration-checklist.html" hreflang="pt-BR" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ru/resources/api-integration-checklist.html" hreflang="ru-RU" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ja/resources/api-integration-checklist.html" hreflang="ja-JP" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/de/resources/api-integration-checklist.html" hreflang="de-DE" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/fr/resources/api-integration-checklist.html" hreflang="fr-FR" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/resources/api-integration-checklist.html" hreflang="x-default" rel="alternate"/><meta content="zh_CN" property="og:locale"/><script src="../assets/static-mirror.js"></script></head>
+<body data-analytics-clicks="1" data-lang-layout="inner">
+<header class="head">
+<div class="container head-in">
+<a aria-label="OpenLBS 首页" class="brand" href="../index.html">
+<svg aria-hidden="true" height="32" viewbox="0 0 32 36" width="28"><path d="M16 35Q1 23 1 15a15 15 0 1 1 30 0Q31 23 16 35" fill="#1366ec"></path><circle cx="16" cy="15" fill="#fff" r="8"></circle><circle cx="16" cy="15" fill="#09b9be" r="4"></circle></svg>
+      OpenLBS <small>LBS/GPS/北斗底座平台</small>
+</a>
+<nav aria-label="页面导航" class="nav">
+<a href="../index.html">返回官网</a>
+<a href="index.html">需求清单</a>
+<a class="btn" href="https://voice.zwlbs.com:8433/" rel="noopener noreferrer" target="_blank">直接登录</a>
+</nav>
+<details class="lang-switch"><summary aria-label="Language: 简体中文"><span aria-hidden="true" class="lang-globe">🌐</span><span class="lang-code">中</span></summary><ul class="lang-menu"><li><a aria-current="page" href="api-integration-checklist.html" hreflang="zh-CN" lang="zh-CN">简体中文</a></li><li><a href="../en/resources/api-integration-checklist.html" hreflang="en-US" lang="en-US">English</a></li><li><a href="../es/resources/api-integration-checklist.html" hreflang="es-ES" lang="es-ES">Español</a></li><li><a href="../hi/resources/api-integration-checklist.html" hreflang="hi-IN" lang="hi-IN">हिन्दी</a></li><li><a href="../ar/resources/api-integration-checklist.html" hreflang="ar-SA" lang="ar-SA">العربية</a></li><li><a href="../pt/resources/api-integration-checklist.html" hreflang="pt-BR" lang="pt-BR">Português</a></li><li><a href="../ru/resources/api-integration-checklist.html" hreflang="ru-RU" lang="ru-RU">Русский</a></li><li><a href="../ja/resources/api-integration-checklist.html" hreflang="ja-JP" lang="ja-JP">日本語</a></li><li><a href="../de/resources/api-integration-checklist.html" hreflang="de-DE" lang="de-DE">Deutsch</a></li><li><a href="../fr/resources/api-integration-checklist.html" hreflang="fr-FR" lang="fr-FR">Français</a></li></ul></details></div>
+</header>
+<main>
+<div class="container" style="padding-top:18px"><div class="crumbs"><a href="../index.html">首页</a><span>/</span><a href="index.html">需求清单</a><span>/</span><span>API/存量平台对接</span></div></div>
+<section class="hero">
+<div class="container">
+<span class="eyebrow">对接清单 · 集成商 / 平台方</span>
+<h1>API / 存量平台对接清单</h1>
+<p class="lead">先把边界写清：谁调谁、用什么协议、传哪些字段、频率与限流、怎么测试、怎么验收。不要等联调时才发现少了一个字段。</p>
+<div class="cta">
+<button class="btn btn-ghost print-btn" onclick="window.print()" type="button">打印 / 保存为 PDF</button>
+<a class="btn" href="../index.html#talk">让 OpenLBS 按清单核对</a>
+<a class="btn btn-ghost" href="https://voice.zwlbs.com:8433/" rel="noopener noreferrer" target="_blank">直接登录平台</a>
+</div>
+</div>
+</section>
+<section class="section">
+<div class="container">
+<p class="note">本清单用于收集对接需求，不代表 OpenLBS 已提供对应接口。接口文档、字段、权限、测试环境和版本能力需按项目确认。</p>
+<div class="checklist-section">
+<h2>1. 对接范围与方向</h2>
+<ul class="checks"><li>客户/项目名称、现有平台和系统边界</li><li>对接对象：车辆、设备、定位、视频、对讲、报警、工单、合同、计费</li><li>方向：OpenLBS 调用对方 / 对方调用 OpenLBS / 双向</li><li>数据所有者、更新责任方、失败重试与人工兜底</li><li>是否需要数据迁移、历史数据补录或双向同步</li></ul>
+</div>
+<div class="checklist-section">
+<h2>2. 接口与安全</h2>
+<ul class="checks"><li>接口形式：REST、WebSocket、MQ、数据库、文件、SDK</li><li>认证/授权：Token、OAuth、签名、IP 白名单、证书</li><li>数据对象与字段清单、全量/增量、推送/拉取</li><li>频率、限流、幂等、去重、重试和失败告警</li><li>网络要求：公网、专线、VPN、内网映射</li><li>脱敏、加密、审计、日志留存和权限范围</li></ul>
+</div>
+<div class="checklist-section">
+<h2>3. 测试与验收</h2>
+<ul class="checks"><li>测试环境、测试账号、测试数据、网络条件由谁提供</li><li>联调用例：正常、异常、超时、重复、重试、权限不足</li><li>验收标准、通过条件、上线时间、回滚方式</li><li>接口文档、字段说明、变更流程和联系人</li></ul>
+<div class="mini-links"><a href="../solutions/partner.html">相关：渠道伙伴合作</a><a href="../solutions/monitor.html">相关：实时监控平台</a></div>
+</div>
+<div class="checklist-section">
+<h2>对接表</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>对接对象</th><th>方向</th><th>接口形式</th><th>字段 / 数据</th><th>频率 / 限流</th><th>认证 / 安全</th><th>测试 / 验收</th></tr></thead>
+<tbody><tr><td>待填写</td><td>待填写</td><td>REST / WebSocket / MQ / 其他</td><td>待填写</td><td>待填写</td><td>待填写</td><td>待填写</td></tr>
+<tr><td>待填写</td><td>待填写</td><td>待填写</td><td>待填写</td><td>待填写</td><td>待填写</td><td>待填写</td></tr></tbody>
+</table></div>
+</div>
+</div>
+</section>
+<section class="section gray">
+<div class="container">
+<div class="band"><div><h2>先把接口边界写到一张表里</h2><p>把现有平台、数据对象和测试条件列出来，再安排一次对接评审。</p></div><a class="btn btn-light" href="../index.html#talk">按清单核对</a></div>
+</div>
+</section>
+</main>
+<footer class="foot">
+<div class="container foot-in">
+<span>© 2026 OpenLBS LBS/GPS/北斗底座平台 · 本页为需求核对清单，具体能力、版本和验收范围以项目确认和双方协议为准。</span>
+<span><a href="../index.html">返回官网</a> · <a href="index.html">需求清单</a> · <a href="../insights/index.html">需求洞察</a> · <a href="tel:4001515400">400-1515-400</a> · <a href="mailto:yulei010@163.com">yulei010@163.com</a></span>
+</div>
+</footer>
+<script defer="" src="../assets/attribution.js?v=1"></script>
+<script defer="" src="../assets/analytics.js?v=1"></script><script defer="" src="../assets/kb.js?v=1"></script><script defer="" src="../assets/chat.js?v=1"></script>
+</body>
+</html>

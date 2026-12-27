@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="ja-JP">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="pc,mobile" name="applicable-device"/>
+<meta content="no-transform" http-equiv="Cache-Control"/>
+<meta content="no-siteapp" http-equiv="Cache-Control"/>
+<title>Internet of Vehicles プラットフォームの選択および承認チェックリスト｜OpenLBS</title>
+<meta content="Internet of Vehicles プラットフォームの選択と受け入れチェックリスト: 端末プロトコル、測位、ビデオ、インターコム、アラーム、作業指示、展開、許可、インターフェイス、受け入れを 1 つずつチェックします。" name="description"/>
+<meta content="Internet of Vehicles プラットフォームの選択、端末プロトコル アクセス、プライベートデプロイ、API ドッキング、要件チェックリスト、OpenLBS" name="keywords"/>
+<link href="https://openlbs.zwlbs.com:8444/ja/resources/platform-selection-checklist.html" rel="canonical"/>
+<meta content="article" property="og:type"/>
+<meta content="Internet of Vehicles プラットフォームの選択および承認チェックリスト｜OpenLBS" property="og:title"/>
+<meta content="Internet of Vehicles プラットフォームの選択と受け入れチェックリスト: 端末プロトコル、測位、ビデオ、インターコム、アラーム、作業指示、展開、許可、インターフェイス、受け入れを 1 つずつチェックします。" property="og:description"/>
+<link href="resources.css" rel="stylesheet"/>
+<link href="../assets/chat.css?v=1" rel="stylesheet"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Internet of Vehicles プラットフォームの選択および承認チェックリスト", "description": "端末プロトコル、測位、ビデオ、インターコム、アラーム、作業指示、展開、許可、インターフェイス、および受け入れをカバーする、車両のインターネット プラットフォームの選択リスト。", "datePublished": "2026-12-27", "dateModified": "2026-12-27", "inLanguage": "ja-JP", "author": {"@type": "Organization", "name": "OpenLBS"}, "publisher": {"@type": "Organization", "name": "OpenLBS", "url": "https://openlbs.zwlbs.com:8444/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://openlbs.zwlbs.com:8444/resources/platform-selection-checklist.html"}}</script>
+<link href="../assets/i18n.css" rel="stylesheet"/><link href="https://openlbs.zwlbs.com:8444/resources/platform-selection-checklist.html" hreflang="zh-CN" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/en/resources/platform-selection-checklist.html" hreflang="en-US" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/es/resources/platform-selection-checklist.html" hreflang="es-ES" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/hi/resources/platform-selection-checklist.html" hreflang="hi-IN" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ar/resources/platform-selection-checklist.html" hreflang="ar-SA" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/pt/resources/platform-selection-checklist.html" hreflang="pt-BR" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ru/resources/platform-selection-checklist.html" hreflang="ru-RU" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ja/resources/platform-selection-checklist.html" hreflang="ja-JP" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/de/resources/platform-selection-checklist.html" hreflang="de-DE" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/fr/resources/platform-selection-checklist.html" hreflang="fr-FR" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/resources/platform-selection-checklist.html" hreflang="x-default" rel="alternate"/><meta content="ja_JP" property="og:locale"/><script src="../../assets/static-mirror.js"></script></head>
+<body data-analytics-clicks="1" data-lang-layout="inner">
+<header class="head">
+<div class="container head-in">
+<a aria-label="OpenLBS ホームページ" class="brand" href="../index.html">
+<svg aria-hidden="true" height="32" viewbox="0 0 32 36" width="28"><path d="M16 35Q1 23 1 15a15 15 0 1 1 30 0Q31 23 16 35" fill="#1366ec"></path><circle cx="16" cy="15" fill="#fff" r="8"></circle><circle cx="16" cy="15" fill="#09b9be" r="4"></circle></svg>
+      OpenLBS <small>LBS/GPS/北斗ベースプラットフォーム</small>
+</a>
+<nav aria-label="ページナビゲーション" class="nav">
+<a href="../index.html">戻る</a>
+<a href="index.html">チェックリスト</a>
+<a class="btn" href="https://voice.zwlbs.com:8433/" rel="noopener noreferrer" target="_blank">ログイン</a>
+</nav>
+<details class="lang-switch"><summary aria-label="Language: 日本語"><span aria-hidden="true" class="lang-globe">🌐</span><span class="lang-code">JA</span></summary><ul class="lang-menu"><li><a href="../../resources/platform-selection-checklist.html" hreflang="zh-CN" lang="zh-CN">简体中文</a></li><li><a href="../../en/resources/platform-selection-checklist.html" hreflang="en-US" lang="en-US">English</a></li><li><a href="../../es/resources/platform-selection-checklist.html" hreflang="es-ES" lang="es-ES">Español</a></li><li><a href="../../hi/resources/platform-selection-checklist.html" hreflang="hi-IN" lang="hi-IN">हिन्दी</a></li><li><a href="../../ar/resources/platform-selection-checklist.html" hreflang="ar-SA" lang="ar-SA">العربية</a></li><li><a href="../../pt/resources/platform-selection-checklist.html" hreflang="pt-BR" lang="pt-BR">Português</a></li><li><a href="../../ru/resources/platform-selection-checklist.html" hreflang="ru-RU" lang="ru-RU">Русский</a></li><li><a aria-current="page" href="platform-selection-checklist.html" hreflang="ja-JP" lang="ja-JP">日本語</a></li><li><a href="../../de/resources/platform-selection-checklist.html" hreflang="de-DE" lang="de-DE">Deutsch</a></li><li><a href="../../fr/resources/platform-selection-checklist.html" hreflang="fr-FR" lang="fr-FR">Français</a></li></ul></details></div>
+</header>
+<main>
+<div class="container" style="padding-top:18px"><div class="crumbs"><a href="../index.html">フロントページ</a><span>/</span><a href="index.html">チェックリスト</a><span>/</span><span>プラットフォームの選択と承認</span></div></div>
+<section class="hero">
+<div class="container">
+<span class="eyebrow">選定リスト・プロジェクトリーダー</span>
+<h1>車両のインターネット</h1>
+<p class="lead">まず『FUNCTIONAL リスト』に怏されないでください。まず、最後まで、プロトコル、ビジネス、拡張、インターフェイス、6つのカテゴリの領域に受信しましたを確認します。異なる機能や機能が混在しており、未確認の項目も整備されています。</p>
+<div class="cta">
+<button class="btn btn-ghost print-btn" onclick="window.print()" type="button">PDFとして印刷・保存</button>
+<a class="btn" href="../index.html#talk">OpenLBS にリストをチェックさせます</a>
+<a class="btn btn-ghost" href="https://voice.zwlbs.com:8433/" rel="noopener noreferrer" target="_blank">ログイン</a>
+</div>
+</div>
+</section>
+<section class="section">
+<div class="container">
+<p class="note">このチェックリストはプロジェクト要件をコレクションするために使用され、機能を制限するものではありません。 OpenLBS 公式 Web サイトの公式ステートメントには、マルチプロトコル アクセス、JT/T 808/1078、ソビエト標準、GB/T 28181。 公務員サービス開発会社は新しい会社に移転しました。具体的なモデルの終了、プロトコルバージョン、開発環境、および標準を1つずつテスト、共通デバッグ、または確認する必要があります。</p>
+<div class="checklist-section">
+<h2>1. だんもトトロ</h2>
+<p>予定終了リストをコレクションし、プラットフォーム側に何を継続する必要があるか決定します。</p>
+<ul class="checks"><li>Duanmo のメーカー、モデル、保留のバージョン、数量、配布エリア</li><li>必要な要件の確認：JT/T 808、JT/T 1078、Su規格、GB/T 28181、その他のプライベートプロトコル</li><li>位置測定: GPS/北斗/北斗/マーチ北斗/マリタイム北斗;北斗は手紙の配達を補い、手紙の配達を再開する。手紙の配達を再開する必要があります。</li><li>ビデオチャンネル、車載録画、インターコム、ビデオ録画、FOTA、リモコンなどのウィークリー機または機能。</li><li>無線周波数、同時運用規模、SIM/IoT無線通信環境</li><li>既存の終わり、既存の終わり、既存のもの、既存のもの、既存のもの、そして既存のもの</li></ul>
+<div class="mini-links"><a href="../solutions/monitor.html">関連: ラケット監視プラットフォーム</a><a href="../solutions/ptt.html">関連：インターコム スケジューリングプラットフォーム</a></div>
+</div>
+<div class="checklist-section">
+<h2>2. キャリアと集中力の領域</h2>
+<p>「基本機能」を「上位業界アプリ」から分離し、パートナーに従ってカスタマイズまたは必要な部分と標準機能として扱うことを回避できます。</p>
+<ul class="checks"><li>進行監視、トラック再生、電子フェンス、アラーム、作業指示、スペアパーツ、在庫、契約および要求</li><li>公共車両、袋袋安全、袋輸送送信、エネルギーマネジメント、インターホン発信などのシナリオ。</li><li>顧客の既存のニーズと新しいニーズを構築する必要がある、既存のプラットフォームに涚するニーズは何ですか?</li><li>地図、ビデオ、予防安全、音声ディスパッチ、アルゴリズムパートナーが必要かどうか</li><li>業界の終わり、業界のアプリケーション、およびベースはそれぞれ誰によって提供されています、保守的にされていますか</li></ul>
+</div>
+<div class="checklist-section">
+<h2>3. インポート、データ、セキュリティ</h2>
+<p>インポート方法:によって、ネットワーク、リソース、マップ、データの領域が決定します。</p>
+<ul class="checks"><li>SaaS。サーバー、ストレージ、エリア幅の要件</li><li>内部パーツの内部分離マップを必要とするかどうか、および外部ネットワークリクエストを許可かどうかする</li><li>すべてのデータの権利、エクスポート、削除、バックアップ、リカバリ、災害復旧の要件</li><li>アカウントシステム、ロール、制限事項、使用状況監視、ログストレージ、端末ログイン戦略</li><li>暗号化、機密性の解除、セキュリティ要件、品質保証要件（必要な場合）</li></ul>
+<div class="mini-links"><a href="../index.html#deploy">関連: プライベートデプロイ</a></div>
+</div>
+<div class="checklist-section">
+<h2>4. インターフェースと常駐プラットフォーム</h2>
+<p>顧客サービス、機能、機能、および機能。のではなく、初期にインターフェイスの領域を明確に説明する必要があります。</p>
+<ul class="checks"><li>OpenLBS が相手に 電話 し、相手が OpenLBS に 電話するのか、両方向ですか?</li><li>インターフェイス形式: REST、WebSocket、MQ、データベース、ファイル、または SDK</li><li>認証方式、フィールド規格、フル/インクリメンタル、周波数、電流制限、故障時間のリトライ</li><li>テスト環境、テストアカウント、テストデータ、ネットワークパス、およびセキュリティの要件</li><li>収入基準、責任制限、ポストプロダクション適用および保守的な方法</li></ul>
+</div>
+<div class="checklist-section">
+<h2>5. 受け取りと供給が先</h2>
+<p>「デモンストレーションできる」を「受け取れることができる」に変えましょう。</p>
+<ul class="checks"><li>リスト終了、ビジネススケジュール、同時稼働規模、パイロット/認定された成功基準</li><li>プロトタイプ、テスト SIM、テスト アカウント、テストデータ、適格レポートは誰が準備ができていますか?</li><li>配信方法：リモート配信、オンサイトインポート、トレーニング、アフターセールスおよび保証</li><li>これは、世界の終わりと業界の安全業界の協力の必要な部分です。</li><li>ソースコードライセンス、OEM、プロジェクトのカスタマイズ、または統合とコラボレーションの領域 (特別な内部契約契約)</li></ul>
+<div class="mini-links"><a href="../solutions/partner.html">関連：チャネルパートナーとの連携</a><a href="terminal-protocol-checklist.html">Duanmo/プロトコルアクセスチェックリスト</a></div>
+</div>
+</div>
+</section>
+<section class="section gray">
+<div class="container">
+<div class="band"><div><h2>このページをプロジェクトのチェックリストにします</h2><p>のモデルの終わり、プロトコルのバージョン、インポート環境をレターを送るため、はプロジェクトごとにTechnologyのOpenLBSなチェックを行うことができます。</p></div><a class="btn btn-light" href="../index.html#talk">リストと恙る</a></div>
+</div>
+</section>
+</main>
+<footer class="foot">
+<div class="container foot-in">
+<span>© 2026 OpenLBS LBS/GPS/Beidou ベース プラットフォーム · このページは要件チェックリストです。特定の機能、バージョン、および受け入れ範囲は、両当事者間のプロジェクトの確認と合意の対象となります。</span>
+<span><a href="../index.html">戻る</a> · <a href="index.html">チェックリスト</a> · <a href="../insights/index.html">インサイト</a> · <a href="tel:4001515400">400-1515-400</a> · <a href="mailto:yulei010@163.com">yulei010@163.com</a></span>
+</div>
+</footer>
+<script defer="" src="../assets/attribution.js?v=1"></script>
+<script defer="" src="../assets/analytics.js?v=1"></script><script defer="" src="../assets/kb.js?v=1"></script><script defer="" src="../assets/chat.js?v=1"></script>
+</body>
+</html>

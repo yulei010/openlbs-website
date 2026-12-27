@@ -901,6 +901,756 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/insights/what-is-lbs-gps-beidou-base-platform.html"/>
   </url>
   <url>
+    <loc>https://openlbs.zwlbs.com:8444/resources/api-integration-checklist.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://openlbs.zwlbs.com:8444/en/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://openlbs.zwlbs.com:8444/es/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://openlbs.zwlbs.com:8444/hi/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://openlbs.zwlbs.com:8444/ar/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://openlbs.zwlbs.com:8444/pt/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://openlbs.zwlbs.com:8444/ru/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://openlbs.zwlbs.com:8444/ja/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://openlbs.zwlbs.com:8444/de/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://openlbs.zwlbs.com:8444/fr/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/resources/api-integration-checklist.html"/>
+  </url>
+  <url>
+    <loc>https://openlbs.zwlbs.com:8444/en/resources/api-integration-checklist.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://openlbs.zwlbs.com:8444/en/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://openlbs.zwlbs.com:8444/es/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://openlbs.zwlbs.com:8444/hi/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://openlbs.zwlbs.com:8444/ar/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://openlbs.zwlbs.com:8444/pt/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://openlbs.zwlbs.com:8444/ru/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://openlbs.zwlbs.com:8444/ja/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://openlbs.zwlbs.com:8444/de/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://openlbs.zwlbs.com:8444/fr/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/resources/api-integration-checklist.html"/>
+  </url>
+  <url>
+    <loc>https://openlbs.zwlbs.com:8444/es/resources/api-integration-checklist.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://openlbs.zwlbs.com:8444/en/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://openlbs.zwlbs.com:8444/es/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://openlbs.zwlbs.com:8444/hi/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://openlbs.zwlbs.com:8444/ar/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://openlbs.zwlbs.com:8444/pt/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://openlbs.zwlbs.com:8444/ru/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://openlbs.zwlbs.com:8444/ja/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://openlbs.zwlbs.com:8444/de/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://openlbs.zwlbs.com:8444/fr/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/resources/api-integration-checklist.html"/>
+  </url>
+  <url>
+    <loc>https://openlbs.zwlbs.com:8444/hi/resources/api-integration-checklist.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://openlbs.zwlbs.com:8444/en/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://openlbs.zwlbs.com:8444/es/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://openlbs.zwlbs.com:8444/hi/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://openlbs.zwlbs.com:8444/ar/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://openlbs.zwlbs.com:8444/pt/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://openlbs.zwlbs.com:8444/ru/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://openlbs.zwlbs.com:8444/ja/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://openlbs.zwlbs.com:8444/de/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://openlbs.zwlbs.com:8444/fr/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/resources/api-integration-checklist.html"/>
+  </url>
+  <url>
+    <loc>https://openlbs.zwlbs.com:8444/ar/resources/api-integration-checklist.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://openlbs.zwlbs.com:8444/en/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://openlbs.zwlbs.com:8444/es/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://openlbs.zwlbs.com:8444/hi/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://openlbs.zwlbs.com:8444/ar/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://openlbs.zwlbs.com:8444/pt/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://openlbs.zwlbs.com:8444/ru/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://openlbs.zwlbs.com:8444/ja/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://openlbs.zwlbs.com:8444/de/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://openlbs.zwlbs.com:8444/fr/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/resources/api-integration-checklist.html"/>
+  </url>
+  <url>
+    <loc>https://openlbs.zwlbs.com:8444/pt/resources/api-integration-checklist.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://openlbs.zwlbs.com:8444/en/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://openlbs.zwlbs.com:8444/es/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://openlbs.zwlbs.com:8444/hi/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://openlbs.zwlbs.com:8444/ar/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://openlbs.zwlbs.com:8444/pt/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://openlbs.zwlbs.com:8444/ru/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://openlbs.zwlbs.com:8444/ja/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://openlbs.zwlbs.com:8444/de/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://openlbs.zwlbs.com:8444/fr/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/resources/api-integration-checklist.html"/>
+  </url>
+  <url>
+    <loc>https://openlbs.zwlbs.com:8444/ru/resources/api-integration-checklist.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://openlbs.zwlbs.com:8444/en/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://openlbs.zwlbs.com:8444/es/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://openlbs.zwlbs.com:8444/hi/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://openlbs.zwlbs.com:8444/ar/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://openlbs.zwlbs.com:8444/pt/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://openlbs.zwlbs.com:8444/ru/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://openlbs.zwlbs.com:8444/ja/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://openlbs.zwlbs.com:8444/de/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://openlbs.zwlbs.com:8444/fr/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/resources/api-integration-checklist.html"/>
+  </url>
+  <url>
+    <loc>https://openlbs.zwlbs.com:8444/ja/resources/api-integration-checklist.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://openlbs.zwlbs.com:8444/en/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://openlbs.zwlbs.com:8444/es/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://openlbs.zwlbs.com:8444/hi/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://openlbs.zwlbs.com:8444/ar/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://openlbs.zwlbs.com:8444/pt/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://openlbs.zwlbs.com:8444/ru/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://openlbs.zwlbs.com:8444/ja/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://openlbs.zwlbs.com:8444/de/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://openlbs.zwlbs.com:8444/fr/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/resources/api-integration-checklist.html"/>
+  </url>
+  <url>
+    <loc>https://openlbs.zwlbs.com:8444/de/resources/api-integration-checklist.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://openlbs.zwlbs.com:8444/en/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://openlbs.zwlbs.com:8444/es/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://openlbs.zwlbs.com:8444/hi/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://openlbs.zwlbs.com:8444/ar/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://openlbs.zwlbs.com:8444/pt/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://openlbs.zwlbs.com:8444/ru/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://openlbs.zwlbs.com:8444/ja/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://openlbs.zwlbs.com:8444/de/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://openlbs.zwlbs.com:8444/fr/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/resources/api-integration-checklist.html"/>
+  </url>
+  <url>
+    <loc>https://openlbs.zwlbs.com:8444/fr/resources/api-integration-checklist.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://openlbs.zwlbs.com:8444/en/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://openlbs.zwlbs.com:8444/es/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://openlbs.zwlbs.com:8444/hi/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://openlbs.zwlbs.com:8444/ar/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://openlbs.zwlbs.com:8444/pt/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://openlbs.zwlbs.com:8444/ru/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://openlbs.zwlbs.com:8444/ja/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://openlbs.zwlbs.com:8444/de/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://openlbs.zwlbs.com:8444/fr/resources/api-integration-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/resources/api-integration-checklist.html"/>
+  </url>
+  <url>
+    <loc>https://openlbs.zwlbs.com:8444/resources/index.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://openlbs.zwlbs.com:8444/en/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://openlbs.zwlbs.com:8444/es/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://openlbs.zwlbs.com:8444/hi/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://openlbs.zwlbs.com:8444/ar/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://openlbs.zwlbs.com:8444/pt/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://openlbs.zwlbs.com:8444/ru/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://openlbs.zwlbs.com:8444/ja/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://openlbs.zwlbs.com:8444/de/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://openlbs.zwlbs.com:8444/fr/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/resources/index.html"/>
+  </url>
+  <url>
+    <loc>https://openlbs.zwlbs.com:8444/en/resources/index.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://openlbs.zwlbs.com:8444/en/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://openlbs.zwlbs.com:8444/es/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://openlbs.zwlbs.com:8444/hi/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://openlbs.zwlbs.com:8444/ar/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://openlbs.zwlbs.com:8444/pt/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://openlbs.zwlbs.com:8444/ru/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://openlbs.zwlbs.com:8444/ja/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://openlbs.zwlbs.com:8444/de/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://openlbs.zwlbs.com:8444/fr/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/resources/index.html"/>
+  </url>
+  <url>
+    <loc>https://openlbs.zwlbs.com:8444/es/resources/index.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://openlbs.zwlbs.com:8444/en/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://openlbs.zwlbs.com:8444/es/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://openlbs.zwlbs.com:8444/hi/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://openlbs.zwlbs.com:8444/ar/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://openlbs.zwlbs.com:8444/pt/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://openlbs.zwlbs.com:8444/ru/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://openlbs.zwlbs.com:8444/ja/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://openlbs.zwlbs.com:8444/de/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://openlbs.zwlbs.com:8444/fr/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/resources/index.html"/>
+  </url>
+  <url>
+    <loc>https://openlbs.zwlbs.com:8444/hi/resources/index.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://openlbs.zwlbs.com:8444/en/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://openlbs.zwlbs.com:8444/es/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://openlbs.zwlbs.com:8444/hi/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://openlbs.zwlbs.com:8444/ar/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://openlbs.zwlbs.com:8444/pt/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://openlbs.zwlbs.com:8444/ru/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://openlbs.zwlbs.com:8444/ja/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://openlbs.zwlbs.com:8444/de/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://openlbs.zwlbs.com:8444/fr/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/resources/index.html"/>
+  </url>
+  <url>
+    <loc>https://openlbs.zwlbs.com:8444/ar/resources/index.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://openlbs.zwlbs.com:8444/en/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://openlbs.zwlbs.com:8444/es/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://openlbs.zwlbs.com:8444/hi/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://openlbs.zwlbs.com:8444/ar/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://openlbs.zwlbs.com:8444/pt/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://openlbs.zwlbs.com:8444/ru/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://openlbs.zwlbs.com:8444/ja/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://openlbs.zwlbs.com:8444/de/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://openlbs.zwlbs.com:8444/fr/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/resources/index.html"/>
+  </url>
+  <url>
+    <loc>https://openlbs.zwlbs.com:8444/pt/resources/index.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://openlbs.zwlbs.com:8444/en/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://openlbs.zwlbs.com:8444/es/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://openlbs.zwlbs.com:8444/hi/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://openlbs.zwlbs.com:8444/ar/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://openlbs.zwlbs.com:8444/pt/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://openlbs.zwlbs.com:8444/ru/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://openlbs.zwlbs.com:8444/ja/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://openlbs.zwlbs.com:8444/de/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://openlbs.zwlbs.com:8444/fr/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/resources/index.html"/>
+  </url>
+  <url>
+    <loc>https://openlbs.zwlbs.com:8444/ru/resources/index.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://openlbs.zwlbs.com:8444/en/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://openlbs.zwlbs.com:8444/es/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://openlbs.zwlbs.com:8444/hi/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://openlbs.zwlbs.com:8444/ar/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://openlbs.zwlbs.com:8444/pt/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://openlbs.zwlbs.com:8444/ru/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://openlbs.zwlbs.com:8444/ja/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://openlbs.zwlbs.com:8444/de/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://openlbs.zwlbs.com:8444/fr/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/resources/index.html"/>
+  </url>
+  <url>
+    <loc>https://openlbs.zwlbs.com:8444/ja/resources/index.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://openlbs.zwlbs.com:8444/en/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://openlbs.zwlbs.com:8444/es/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://openlbs.zwlbs.com:8444/hi/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://openlbs.zwlbs.com:8444/ar/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://openlbs.zwlbs.com:8444/pt/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://openlbs.zwlbs.com:8444/ru/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://openlbs.zwlbs.com:8444/ja/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://openlbs.zwlbs.com:8444/de/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://openlbs.zwlbs.com:8444/fr/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/resources/index.html"/>
+  </url>
+  <url>
+    <loc>https://openlbs.zwlbs.com:8444/de/resources/index.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://openlbs.zwlbs.com:8444/en/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://openlbs.zwlbs.com:8444/es/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://openlbs.zwlbs.com:8444/hi/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://openlbs.zwlbs.com:8444/ar/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://openlbs.zwlbs.com:8444/pt/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://openlbs.zwlbs.com:8444/ru/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://openlbs.zwlbs.com:8444/ja/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://openlbs.zwlbs.com:8444/de/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://openlbs.zwlbs.com:8444/fr/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/resources/index.html"/>
+  </url>
+  <url>
+    <loc>https://openlbs.zwlbs.com:8444/fr/resources/index.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://openlbs.zwlbs.com:8444/en/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://openlbs.zwlbs.com:8444/es/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://openlbs.zwlbs.com:8444/hi/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://openlbs.zwlbs.com:8444/ar/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://openlbs.zwlbs.com:8444/pt/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://openlbs.zwlbs.com:8444/ru/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://openlbs.zwlbs.com:8444/ja/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://openlbs.zwlbs.com:8444/de/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://openlbs.zwlbs.com:8444/fr/resources/index.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/resources/index.html"/>
+  </url>
+  <url>
+    <loc>https://openlbs.zwlbs.com:8444/resources/platform-selection-checklist.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://openlbs.zwlbs.com:8444/en/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://openlbs.zwlbs.com:8444/es/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://openlbs.zwlbs.com:8444/hi/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://openlbs.zwlbs.com:8444/ar/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://openlbs.zwlbs.com:8444/pt/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://openlbs.zwlbs.com:8444/ru/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://openlbs.zwlbs.com:8444/ja/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://openlbs.zwlbs.com:8444/de/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://openlbs.zwlbs.com:8444/fr/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/resources/platform-selection-checklist.html"/>
+  </url>
+  <url>
+    <loc>https://openlbs.zwlbs.com:8444/en/resources/platform-selection-checklist.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://openlbs.zwlbs.com:8444/en/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://openlbs.zwlbs.com:8444/es/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://openlbs.zwlbs.com:8444/hi/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://openlbs.zwlbs.com:8444/ar/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://openlbs.zwlbs.com:8444/pt/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://openlbs.zwlbs.com:8444/ru/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://openlbs.zwlbs.com:8444/ja/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://openlbs.zwlbs.com:8444/de/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://openlbs.zwlbs.com:8444/fr/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/resources/platform-selection-checklist.html"/>
+  </url>
+  <url>
+    <loc>https://openlbs.zwlbs.com:8444/es/resources/platform-selection-checklist.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://openlbs.zwlbs.com:8444/en/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://openlbs.zwlbs.com:8444/es/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://openlbs.zwlbs.com:8444/hi/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://openlbs.zwlbs.com:8444/ar/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://openlbs.zwlbs.com:8444/pt/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://openlbs.zwlbs.com:8444/ru/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://openlbs.zwlbs.com:8444/ja/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://openlbs.zwlbs.com:8444/de/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://openlbs.zwlbs.com:8444/fr/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/resources/platform-selection-checklist.html"/>
+  </url>
+  <url>
+    <loc>https://openlbs.zwlbs.com:8444/hi/resources/platform-selection-checklist.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://openlbs.zwlbs.com:8444/en/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://openlbs.zwlbs.com:8444/es/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://openlbs.zwlbs.com:8444/hi/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://openlbs.zwlbs.com:8444/ar/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://openlbs.zwlbs.com:8444/pt/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://openlbs.zwlbs.com:8444/ru/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://openlbs.zwlbs.com:8444/ja/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://openlbs.zwlbs.com:8444/de/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://openlbs.zwlbs.com:8444/fr/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/resources/platform-selection-checklist.html"/>
+  </url>
+  <url>
+    <loc>https://openlbs.zwlbs.com:8444/ar/resources/platform-selection-checklist.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://openlbs.zwlbs.com:8444/en/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://openlbs.zwlbs.com:8444/es/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://openlbs.zwlbs.com:8444/hi/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://openlbs.zwlbs.com:8444/ar/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://openlbs.zwlbs.com:8444/pt/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://openlbs.zwlbs.com:8444/ru/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://openlbs.zwlbs.com:8444/ja/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://openlbs.zwlbs.com:8444/de/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://openlbs.zwlbs.com:8444/fr/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/resources/platform-selection-checklist.html"/>
+  </url>
+  <url>
+    <loc>https://openlbs.zwlbs.com:8444/pt/resources/platform-selection-checklist.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://openlbs.zwlbs.com:8444/en/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://openlbs.zwlbs.com:8444/es/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://openlbs.zwlbs.com:8444/hi/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://openlbs.zwlbs.com:8444/ar/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://openlbs.zwlbs.com:8444/pt/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://openlbs.zwlbs.com:8444/ru/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://openlbs.zwlbs.com:8444/ja/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://openlbs.zwlbs.com:8444/de/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://openlbs.zwlbs.com:8444/fr/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/resources/platform-selection-checklist.html"/>
+  </url>
+  <url>
+    <loc>https://openlbs.zwlbs.com:8444/ru/resources/platform-selection-checklist.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://openlbs.zwlbs.com:8444/en/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://openlbs.zwlbs.com:8444/es/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://openlbs.zwlbs.com:8444/hi/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://openlbs.zwlbs.com:8444/ar/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://openlbs.zwlbs.com:8444/pt/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://openlbs.zwlbs.com:8444/ru/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://openlbs.zwlbs.com:8444/ja/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://openlbs.zwlbs.com:8444/de/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://openlbs.zwlbs.com:8444/fr/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/resources/platform-selection-checklist.html"/>
+  </url>
+  <url>
+    <loc>https://openlbs.zwlbs.com:8444/ja/resources/platform-selection-checklist.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://openlbs.zwlbs.com:8444/en/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://openlbs.zwlbs.com:8444/es/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://openlbs.zwlbs.com:8444/hi/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://openlbs.zwlbs.com:8444/ar/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://openlbs.zwlbs.com:8444/pt/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://openlbs.zwlbs.com:8444/ru/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://openlbs.zwlbs.com:8444/ja/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://openlbs.zwlbs.com:8444/de/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://openlbs.zwlbs.com:8444/fr/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/resources/platform-selection-checklist.html"/>
+  </url>
+  <url>
+    <loc>https://openlbs.zwlbs.com:8444/de/resources/platform-selection-checklist.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://openlbs.zwlbs.com:8444/en/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://openlbs.zwlbs.com:8444/es/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://openlbs.zwlbs.com:8444/hi/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://openlbs.zwlbs.com:8444/ar/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://openlbs.zwlbs.com:8444/pt/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://openlbs.zwlbs.com:8444/ru/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://openlbs.zwlbs.com:8444/ja/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://openlbs.zwlbs.com:8444/de/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://openlbs.zwlbs.com:8444/fr/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/resources/platform-selection-checklist.html"/>
+  </url>
+  <url>
+    <loc>https://openlbs.zwlbs.com:8444/fr/resources/platform-selection-checklist.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://openlbs.zwlbs.com:8444/en/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://openlbs.zwlbs.com:8444/es/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://openlbs.zwlbs.com:8444/hi/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://openlbs.zwlbs.com:8444/ar/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://openlbs.zwlbs.com:8444/pt/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://openlbs.zwlbs.com:8444/ru/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://openlbs.zwlbs.com:8444/ja/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://openlbs.zwlbs.com:8444/de/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://openlbs.zwlbs.com:8444/fr/resources/platform-selection-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/resources/platform-selection-checklist.html"/>
+  </url>
+  <url>
+    <loc>https://openlbs.zwlbs.com:8444/resources/private-deployment-checklist.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://openlbs.zwlbs.com:8444/en/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://openlbs.zwlbs.com:8444/es/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://openlbs.zwlbs.com:8444/hi/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://openlbs.zwlbs.com:8444/ar/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://openlbs.zwlbs.com:8444/pt/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://openlbs.zwlbs.com:8444/ru/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://openlbs.zwlbs.com:8444/ja/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://openlbs.zwlbs.com:8444/de/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://openlbs.zwlbs.com:8444/fr/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/resources/private-deployment-checklist.html"/>
+  </url>
+  <url>
+    <loc>https://openlbs.zwlbs.com:8444/en/resources/private-deployment-checklist.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://openlbs.zwlbs.com:8444/en/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://openlbs.zwlbs.com:8444/es/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://openlbs.zwlbs.com:8444/hi/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://openlbs.zwlbs.com:8444/ar/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://openlbs.zwlbs.com:8444/pt/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://openlbs.zwlbs.com:8444/ru/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://openlbs.zwlbs.com:8444/ja/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://openlbs.zwlbs.com:8444/de/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://openlbs.zwlbs.com:8444/fr/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/resources/private-deployment-checklist.html"/>
+  </url>
+  <url>
+    <loc>https://openlbs.zwlbs.com:8444/es/resources/private-deployment-checklist.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://openlbs.zwlbs.com:8444/en/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://openlbs.zwlbs.com:8444/es/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://openlbs.zwlbs.com:8444/hi/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://openlbs.zwlbs.com:8444/ar/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://openlbs.zwlbs.com:8444/pt/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://openlbs.zwlbs.com:8444/ru/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://openlbs.zwlbs.com:8444/ja/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://openlbs.zwlbs.com:8444/de/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://openlbs.zwlbs.com:8444/fr/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/resources/private-deployment-checklist.html"/>
+  </url>
+  <url>
+    <loc>https://openlbs.zwlbs.com:8444/hi/resources/private-deployment-checklist.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://openlbs.zwlbs.com:8444/en/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://openlbs.zwlbs.com:8444/es/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://openlbs.zwlbs.com:8444/hi/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://openlbs.zwlbs.com:8444/ar/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://openlbs.zwlbs.com:8444/pt/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://openlbs.zwlbs.com:8444/ru/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://openlbs.zwlbs.com:8444/ja/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://openlbs.zwlbs.com:8444/de/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://openlbs.zwlbs.com:8444/fr/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/resources/private-deployment-checklist.html"/>
+  </url>
+  <url>
+    <loc>https://openlbs.zwlbs.com:8444/ar/resources/private-deployment-checklist.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://openlbs.zwlbs.com:8444/en/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://openlbs.zwlbs.com:8444/es/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://openlbs.zwlbs.com:8444/hi/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://openlbs.zwlbs.com:8444/ar/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://openlbs.zwlbs.com:8444/pt/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://openlbs.zwlbs.com:8444/ru/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://openlbs.zwlbs.com:8444/ja/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://openlbs.zwlbs.com:8444/de/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://openlbs.zwlbs.com:8444/fr/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/resources/private-deployment-checklist.html"/>
+  </url>
+  <url>
+    <loc>https://openlbs.zwlbs.com:8444/pt/resources/private-deployment-checklist.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://openlbs.zwlbs.com:8444/en/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://openlbs.zwlbs.com:8444/es/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://openlbs.zwlbs.com:8444/hi/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://openlbs.zwlbs.com:8444/ar/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://openlbs.zwlbs.com:8444/pt/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://openlbs.zwlbs.com:8444/ru/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://openlbs.zwlbs.com:8444/ja/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://openlbs.zwlbs.com:8444/de/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://openlbs.zwlbs.com:8444/fr/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/resources/private-deployment-checklist.html"/>
+  </url>
+  <url>
+    <loc>https://openlbs.zwlbs.com:8444/ru/resources/private-deployment-checklist.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://openlbs.zwlbs.com:8444/en/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://openlbs.zwlbs.com:8444/es/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://openlbs.zwlbs.com:8444/hi/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://openlbs.zwlbs.com:8444/ar/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://openlbs.zwlbs.com:8444/pt/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://openlbs.zwlbs.com:8444/ru/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://openlbs.zwlbs.com:8444/ja/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://openlbs.zwlbs.com:8444/de/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://openlbs.zwlbs.com:8444/fr/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/resources/private-deployment-checklist.html"/>
+  </url>
+  <url>
+    <loc>https://openlbs.zwlbs.com:8444/ja/resources/private-deployment-checklist.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://openlbs.zwlbs.com:8444/en/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://openlbs.zwlbs.com:8444/es/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://openlbs.zwlbs.com:8444/hi/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://openlbs.zwlbs.com:8444/ar/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://openlbs.zwlbs.com:8444/pt/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://openlbs.zwlbs.com:8444/ru/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://openlbs.zwlbs.com:8444/ja/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://openlbs.zwlbs.com:8444/de/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://openlbs.zwlbs.com:8444/fr/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/resources/private-deployment-checklist.html"/>
+  </url>
+  <url>
+    <loc>https://openlbs.zwlbs.com:8444/de/resources/private-deployment-checklist.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://openlbs.zwlbs.com:8444/en/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://openlbs.zwlbs.com:8444/es/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://openlbs.zwlbs.com:8444/hi/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://openlbs.zwlbs.com:8444/ar/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://openlbs.zwlbs.com:8444/pt/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://openlbs.zwlbs.com:8444/ru/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://openlbs.zwlbs.com:8444/ja/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://openlbs.zwlbs.com:8444/de/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://openlbs.zwlbs.com:8444/fr/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/resources/private-deployment-checklist.html"/>
+  </url>
+  <url>
+    <loc>https://openlbs.zwlbs.com:8444/fr/resources/private-deployment-checklist.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://openlbs.zwlbs.com:8444/en/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://openlbs.zwlbs.com:8444/es/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://openlbs.zwlbs.com:8444/hi/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://openlbs.zwlbs.com:8444/ar/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://openlbs.zwlbs.com:8444/pt/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://openlbs.zwlbs.com:8444/ru/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://openlbs.zwlbs.com:8444/ja/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://openlbs.zwlbs.com:8444/de/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://openlbs.zwlbs.com:8444/fr/resources/private-deployment-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/resources/private-deployment-checklist.html"/>
+  </url>
+  <url>
+    <loc>https://openlbs.zwlbs.com:8444/resources/terminal-protocol-checklist.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://openlbs.zwlbs.com:8444/en/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://openlbs.zwlbs.com:8444/es/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://openlbs.zwlbs.com:8444/hi/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://openlbs.zwlbs.com:8444/ar/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://openlbs.zwlbs.com:8444/pt/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://openlbs.zwlbs.com:8444/ru/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://openlbs.zwlbs.com:8444/ja/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://openlbs.zwlbs.com:8444/de/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://openlbs.zwlbs.com:8444/fr/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/resources/terminal-protocol-checklist.html"/>
+  </url>
+  <url>
+    <loc>https://openlbs.zwlbs.com:8444/en/resources/terminal-protocol-checklist.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://openlbs.zwlbs.com:8444/en/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://openlbs.zwlbs.com:8444/es/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://openlbs.zwlbs.com:8444/hi/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://openlbs.zwlbs.com:8444/ar/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://openlbs.zwlbs.com:8444/pt/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://openlbs.zwlbs.com:8444/ru/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://openlbs.zwlbs.com:8444/ja/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://openlbs.zwlbs.com:8444/de/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://openlbs.zwlbs.com:8444/fr/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/resources/terminal-protocol-checklist.html"/>
+  </url>
+  <url>
+    <loc>https://openlbs.zwlbs.com:8444/es/resources/terminal-protocol-checklist.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://openlbs.zwlbs.com:8444/en/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://openlbs.zwlbs.com:8444/es/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://openlbs.zwlbs.com:8444/hi/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://openlbs.zwlbs.com:8444/ar/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://openlbs.zwlbs.com:8444/pt/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://openlbs.zwlbs.com:8444/ru/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://openlbs.zwlbs.com:8444/ja/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://openlbs.zwlbs.com:8444/de/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://openlbs.zwlbs.com:8444/fr/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/resources/terminal-protocol-checklist.html"/>
+  </url>
+  <url>
+    <loc>https://openlbs.zwlbs.com:8444/hi/resources/terminal-protocol-checklist.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://openlbs.zwlbs.com:8444/en/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://openlbs.zwlbs.com:8444/es/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://openlbs.zwlbs.com:8444/hi/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://openlbs.zwlbs.com:8444/ar/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://openlbs.zwlbs.com:8444/pt/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://openlbs.zwlbs.com:8444/ru/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://openlbs.zwlbs.com:8444/ja/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://openlbs.zwlbs.com:8444/de/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://openlbs.zwlbs.com:8444/fr/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/resources/terminal-protocol-checklist.html"/>
+  </url>
+  <url>
+    <loc>https://openlbs.zwlbs.com:8444/ar/resources/terminal-protocol-checklist.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://openlbs.zwlbs.com:8444/en/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://openlbs.zwlbs.com:8444/es/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://openlbs.zwlbs.com:8444/hi/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://openlbs.zwlbs.com:8444/ar/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://openlbs.zwlbs.com:8444/pt/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://openlbs.zwlbs.com:8444/ru/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://openlbs.zwlbs.com:8444/ja/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://openlbs.zwlbs.com:8444/de/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://openlbs.zwlbs.com:8444/fr/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/resources/terminal-protocol-checklist.html"/>
+  </url>
+  <url>
+    <loc>https://openlbs.zwlbs.com:8444/pt/resources/terminal-protocol-checklist.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://openlbs.zwlbs.com:8444/en/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://openlbs.zwlbs.com:8444/es/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://openlbs.zwlbs.com:8444/hi/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://openlbs.zwlbs.com:8444/ar/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://openlbs.zwlbs.com:8444/pt/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://openlbs.zwlbs.com:8444/ru/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://openlbs.zwlbs.com:8444/ja/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://openlbs.zwlbs.com:8444/de/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://openlbs.zwlbs.com:8444/fr/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/resources/terminal-protocol-checklist.html"/>
+  </url>
+  <url>
+    <loc>https://openlbs.zwlbs.com:8444/ru/resources/terminal-protocol-checklist.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://openlbs.zwlbs.com:8444/en/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://openlbs.zwlbs.com:8444/es/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://openlbs.zwlbs.com:8444/hi/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://openlbs.zwlbs.com:8444/ar/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://openlbs.zwlbs.com:8444/pt/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://openlbs.zwlbs.com:8444/ru/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://openlbs.zwlbs.com:8444/ja/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://openlbs.zwlbs.com:8444/de/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://openlbs.zwlbs.com:8444/fr/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/resources/terminal-protocol-checklist.html"/>
+  </url>
+  <url>
+    <loc>https://openlbs.zwlbs.com:8444/ja/resources/terminal-protocol-checklist.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://openlbs.zwlbs.com:8444/en/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://openlbs.zwlbs.com:8444/es/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://openlbs.zwlbs.com:8444/hi/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://openlbs.zwlbs.com:8444/ar/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://openlbs.zwlbs.com:8444/pt/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://openlbs.zwlbs.com:8444/ru/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://openlbs.zwlbs.com:8444/ja/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://openlbs.zwlbs.com:8444/de/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://openlbs.zwlbs.com:8444/fr/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/resources/terminal-protocol-checklist.html"/>
+  </url>
+  <url>
+    <loc>https://openlbs.zwlbs.com:8444/de/resources/terminal-protocol-checklist.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://openlbs.zwlbs.com:8444/en/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://openlbs.zwlbs.com:8444/es/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://openlbs.zwlbs.com:8444/hi/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://openlbs.zwlbs.com:8444/ar/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://openlbs.zwlbs.com:8444/pt/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://openlbs.zwlbs.com:8444/ru/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://openlbs.zwlbs.com:8444/ja/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://openlbs.zwlbs.com:8444/de/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://openlbs.zwlbs.com:8444/fr/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/resources/terminal-protocol-checklist.html"/>
+  </url>
+  <url>
+    <loc>https://openlbs.zwlbs.com:8444/fr/resources/terminal-protocol-checklist.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://openlbs.zwlbs.com:8444/en/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://openlbs.zwlbs.com:8444/es/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://openlbs.zwlbs.com:8444/hi/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://openlbs.zwlbs.com:8444/ar/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://openlbs.zwlbs.com:8444/pt/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://openlbs.zwlbs.com:8444/ru/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://openlbs.zwlbs.com:8444/ja/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://openlbs.zwlbs.com:8444/de/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://openlbs.zwlbs.com:8444/fr/resources/terminal-protocol-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openlbs.zwlbs.com:8444/resources/terminal-protocol-checklist.html"/>
+  </url>
+  <url>
     <loc>https://openlbs.zwlbs.com:8444/solutions/energy.html</loc>
     <lastmod>2026-12-27</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openlbs.zwlbs.com:8444/solutions/energy.html"/>

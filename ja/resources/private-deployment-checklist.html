@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="ja-JP">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="pc,mobile" name="applicable-device"/>
+<meta content="no-transform" http-equiv="Cache-Control"/>
+<meta content="no-siteapp" http-equiv="Cache-Control"/>
+<title>プライベートデプロイとセキュリティのチェックリスト｜OpenLBS</title>
+<meta content="プライベート化された導入とセキュリティのチェックリスト: 導入方法、サーバー ネットワーク、マップ、アカウントの権限、監査、バックアップ、運用と保守、セキュリティのコンプライアンスと受け入れ。" name="description"/>
+<meta content="Internet of Vehicles プラットフォームの選択、端末プロトコル アクセス、プライベートデプロイ、API ドッキング、要件チェックリスト、OpenLBS" name="keywords"/>
+<link href="https://openlbs.zwlbs.com:8444/ja/resources/private-deployment-checklist.html" rel="canonical"/>
+<meta content="article" property="og:type"/>
+<meta content="プライベートデプロイとセキュリティのチェックリスト｜OpenLBS" property="og:title"/>
+<meta content="プライベート化された導入とセキュリティのチェックリスト: 導入方法、サーバー ネットワーク、マップ、アカウントの権限、監査、バックアップ、運用と保守、セキュリティのコンプライアンスと受け入れ。" property="og:description"/>
+<link href="resources.css" rel="stylesheet"/>
+<link href="../assets/chat.css?v=1" rel="stylesheet"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "プライベートデプロイとセキュリティのチェックリスト", "description": "プライベート化された展開、サーバー ネットワーク、マップ、アカウント権限、監査、バックアップ、運用とメンテナンス、セキュリティ コンプライアンス、および受け入れ検証。", "datePublished": "2026-12-27", "dateModified": "2026-12-27", "inLanguage": "ja-JP", "author": {"@type": "Organization", "name": "OpenLBS"}, "publisher": {"@type": "Organization", "name": "OpenLBS", "url": "https://openlbs.zwlbs.com:8444/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://openlbs.zwlbs.com:8444/resources/private-deployment-checklist.html"}}</script>
+<link href="../assets/i18n.css" rel="stylesheet"/><link href="https://openlbs.zwlbs.com:8444/resources/private-deployment-checklist.html" hreflang="zh-CN" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/en/resources/private-deployment-checklist.html" hreflang="en-US" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/es/resources/private-deployment-checklist.html" hreflang="es-ES" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/hi/resources/private-deployment-checklist.html" hreflang="hi-IN" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ar/resources/private-deployment-checklist.html" hreflang="ar-SA" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/pt/resources/private-deployment-checklist.html" hreflang="pt-BR" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ru/resources/private-deployment-checklist.html" hreflang="ru-RU" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ja/resources/private-deployment-checklist.html" hreflang="ja-JP" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/de/resources/private-deployment-checklist.html" hreflang="de-DE" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/fr/resources/private-deployment-checklist.html" hreflang="fr-FR" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/resources/private-deployment-checklist.html" hreflang="x-default" rel="alternate"/><meta content="ja_JP" property="og:locale"/><script src="../../assets/static-mirror.js"></script></head>
+<body data-analytics-clicks="1" data-lang-layout="inner">
+<header class="head">
+<div class="container head-in">
+<a aria-label="OpenLBS ホームページ" class="brand" href="../index.html">
+<svg aria-hidden="true" height="32" viewbox="0 0 32 36" width="28"><path d="M16 35Q1 23 1 15a15 15 0 1 1 30 0Q31 23 16 35" fill="#1366ec"></path><circle cx="16" cy="15" fill="#fff" r="8"></circle><circle cx="16" cy="15" fill="#09b9be" r="4"></circle></svg>
+      OpenLBS <small>LBS/GPS/北斗ベースプラットフォーム</small>
+</a>
+<nav aria-label="ページナビゲーション" class="nav">
+<a href="../index.html">戻る</a>
+<a href="index.html">チェックリスト</a>
+<a class="btn" href="https://voice.zwlbs.com:8433/" rel="noopener noreferrer" target="_blank">ログイン</a>
+</nav>
+<details class="lang-switch"><summary aria-label="Language: 日本語"><span aria-hidden="true" class="lang-globe">🌐</span><span class="lang-code">JA</span></summary><ul class="lang-menu"><li><a href="../../resources/private-deployment-checklist.html" hreflang="zh-CN" lang="zh-CN">简体中文</a></li><li><a href="../../en/resources/private-deployment-checklist.html" hreflang="en-US" lang="en-US">English</a></li><li><a href="../../es/resources/private-deployment-checklist.html" hreflang="es-ES" lang="es-ES">Español</a></li><li><a href="../../hi/resources/private-deployment-checklist.html" hreflang="hi-IN" lang="hi-IN">हिन्दी</a></li><li><a href="../../ar/resources/private-deployment-checklist.html" hreflang="ar-SA" lang="ar-SA">العربية</a></li><li><a href="../../pt/resources/private-deployment-checklist.html" hreflang="pt-BR" lang="pt-BR">Português</a></li><li><a href="../../ru/resources/private-deployment-checklist.html" hreflang="ru-RU" lang="ru-RU">Русский</a></li><li><a aria-current="page" href="private-deployment-checklist.html" hreflang="ja-JP" lang="ja-JP">日本語</a></li><li><a href="../../de/resources/private-deployment-checklist.html" hreflang="de-DE" lang="de-DE">Deutsch</a></li><li><a href="../../fr/resources/private-deployment-checklist.html" hreflang="fr-FR" lang="fr-FR">Français</a></li></ul></details></div>
+</header>
+<main>
+<div class="container" style="padding-top:18px"><div class="crumbs"><a href="../index.html">フロントページ</a><span>/</span><a href="index.html">チェックリスト</a><span>/</span><span>プライベート展開とセキュリティ</span></div></div>
+<section class="hero">
+<div class="container">
+<span class="eyebrow">導入チェックリスト · IT / セキュリティ / デリバリー</span>
+<h1>プライベートデプロイとセキュリティのチェックリスト</h1>
+<p class="lead">「拡張の可能性」をサーバー、ネットワーク、マップ、権利制限、検査、バックアップ、受信7分します。未確認項目は、確認済み項目を保持・維持し、「文明支援」項目を追加し、必要な項目を追加したものです。</p>
+<div class="cta">
+<button class="btn btn-ghost print-btn" onclick="window.print()" type="button">PDFとして印刷・保存</button>
+<a class="btn" href="../index.html#talk">OpenLBS にリストをチェックさせます</a>
+<a class="btn btn-ghost" href="https://voice.zwlbs.com:8433/" rel="noopener noreferrer" target="_blank">ログイン</a>
+</div>
+</div>
+</section>
+<section class="section">
+<div class="container">
+<p class="note">Formula Web サイトは、プライベートデプロイ、所有のコンピューターAmap/OSM MATCH実记のサーバー構成、コンポーネントへの依存性、ネットワーク条件、データコンプライアンス、およびセキュリティESSENTIALS は、プロジェクトの解説価格と 関係者間の契約は、関係者間の契約と同じです。</p>
+<div class="checklist-section">
+<h2>1.インポート方法</h2>
+<ul class="checks"><li>SaaS。オンプレミスは使用する必要がありますか?</li><li>正規システム、データベース、ミドルウェア、GIS サービス、およびマップタイルは誰が提供しますか?</li><li>サーバー、ストレージ、エリア幅、バックアップ容量要件と见蓄積もり方式</li><li>イントラネットの分離、オフライン運用、および外部ネットワーク要件を許可するかどうか</li><li>シングルマシン、デュアルマシンのホットバックアップ、マルチノード、高可用性および容量拡張方式</li><li>インストール方法、自動インストール標準、お客様がご頂く目的 ルート/ネットワーク条件</li></ul>
+</div>
+<div class="checklist-section">
+<h2>2. データと地図</h2>
+<ul class="checks"><li>すべてのデータの権限、エクスポート、削除、バックアップ、リカバリ、災害復旧</li><li>主な要件</li><li>顧客所有の製品、独立した製品、別個の製品が必要ですか?</li><li>これには、実记の车両の路、ビデオ、インターホンの録音、または機密の個人データが含まれますか?</li><li>ログの保管、監視、無許可、データのライフサイクル</li></ul>
+</div>
+<div class="checklist-section">
+<h2>3. アカウント、限度額、審査</h2>
+<ul class="checks"><li>アカウントシステム：ローカルアカウント、LDAP、OAuth、Enterprise WeChat/Feishuなど（必要な場合）</li><li>サービスの分離、権利制限ポイント、データスコープ、テナント/顧客</li><li>動作検査、検査・検査、検査・検査の検査・保管</li><li>ターミナルログインポリシー、当然拒否、ホワイトリストのはいまたはいいえ</li><li>パスワードポリシー、セッション、2段階認証、サードパーティアカウントアクセス</li></ul>
+<div class="mini-links"><a href="../index.html#deploy">関連: プライベートデプロイ</a></div>
+</div>
+<div class="checklist-section">
+<h2>4. ルールの活用と遵守</h2>
+<ul class="checks"><li>監視、警報、警報、警報、警報、被害回復</li><li>平等保護、ローカリゼーション、業界コンプライアンス、または第三者レビュー価格を取得する必要がありますか?</li><li>オンサイト、リモートサポート、応答時間、SLAがどうか</li><li>トレーニング、成果物ドキュメント、認識基準、プロジェクトの領域</li></ul>
+</div>
+<div class="checklist-section">
+<h2>5.パイロットと受信されました</h2>
+<ul class="checks"><li>パイロット環境、プロトタイプ、テストアカウント、テストデータ、ネットワーク条件</li><li>同時性能、端末数、ビデオ/インターコムの許容規格、ストレージ容量</li><li>バックアップとリカバリ、アップグレードのロールバック、セキュリティチェックのドリル方法</li><li>受入報告、障害問題、設立期間と責任分担</li></ul>
+</div>
+</div>
+</section>
+<section class="section gray">
+<div class="container">
+<div class="band"><div><h2>最初の領域の初期確認とインストールの調整</h2><p>サーバー、ネットワーク、マップ、権限制限、バックアップ、および承認の要件は、強制力の入力と、現在の収集後の手戻りの削減です。</p></div><a class="btn btn-light" href="../index.html#talk">リストと恙る</a></div>
+</div>
+</section>
+</main>
+<footer class="foot">
+<div class="container foot-in">
+<span>© 2026 OpenLBS LBS/GPS/Beidou ベース プラットフォーム · このページは要件チェックリストです。特定の機能、バージョン、および受け入れ範囲は、両当事者間のプロジェクトの確認と合意の対象となります。</span>
+<span><a href="../index.html">戻る</a> · <a href="index.html">チェックリスト</a> · <a href="../insights/index.html">インサイト</a> · <a href="tel:4001515400">400-1515-400</a> · <a href="mailto:yulei010@163.com">yulei010@163.com</a></span>
+</div>
+</footer>
+<script defer="" src="../assets/attribution.js?v=1"></script>
+<script defer="" src="../assets/analytics.js?v=1"></script><script defer="" src="../assets/kb.js?v=1"></script><script defer="" src="../assets/chat.js?v=1"></script>
+</body>
+</html>

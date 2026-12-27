@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="de-DE">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="pc,mobile" name="applicable-device"/>
+<meta content="no-transform" http-equiv="Cache-Control"/>
+<meta content="no-siteapp" http-equiv="Cache-Control"/>
+<title>Checkliste für den Terminal-/Protokollzugriff｜OpenLBS</title>
+<meta content="Checkliste für den Terminal-/Protokollzugriff: Sammeln Sie JT/T 808, JT/T 1078, Su-Standard, GB/T 28181, Positionierung, Video, Gegensprechanlage, FOTA und Elemente, die nach Modell und Protokollversion bestätigt werden müssen." name="description"/>
+<meta content="Plattformauswahl für das Internet der Fahrzeuge, Terminalprotokollzugriff, private Bereitstellung, API-Docking, Anforderungscheckliste, OpenLBS" name="keywords"/>
+<link href="https://openlbs.zwlbs.com:8444/de/resources/terminal-protocol-checklist.html" rel="canonical"/>
+<meta content="article" property="og:type"/>
+<meta content="Checkliste für den Terminal-/Protokollzugriff｜OpenLBS" property="og:title"/>
+<meta content="Checkliste für den Terminal-/Protokollzugriff: Sammeln Sie JT/T 808, JT/T 1078, Su-Standard, GB/T 28181, Positionierung, Video, Gegensprechanlage, FOTA und Elemente, die nach Modell und Protokollversion bestätigt werden müssen." property="og:description"/>
+<link href="resources.css" rel="stylesheet"/>
+<link href="../assets/chat.css?v=1" rel="stylesheet"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Checkliste für den Terminal-/Protokollzugriff", "description": "Sammeln Sie JT/T 808, JT/T 1078, Su-Standard, GB/T 28181, Positionierung, Video, Gegensprechanlage und FOTA-Anforderungen nach Terminalmodell und Protokollversion.", "datePublished": "2026-12-27", "dateModified": "2026-12-27", "inLanguage": "de-DE", "author": {"@type": "Organization", "name": "OpenLBS"}, "publisher": {"@type": "Organization", "name": "OpenLBS", "url": "https://openlbs.zwlbs.com:8444/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://openlbs.zwlbs.com:8444/resources/terminal-protocol-checklist.html"}}</script>
+<link href="../assets/i18n.css" rel="stylesheet"/><link href="https://openlbs.zwlbs.com:8444/resources/terminal-protocol-checklist.html" hreflang="zh-CN" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/en/resources/terminal-protocol-checklist.html" hreflang="en-US" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/es/resources/terminal-protocol-checklist.html" hreflang="es-ES" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/hi/resources/terminal-protocol-checklist.html" hreflang="hi-IN" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ar/resources/terminal-protocol-checklist.html" hreflang="ar-SA" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/pt/resources/terminal-protocol-checklist.html" hreflang="pt-BR" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ru/resources/terminal-protocol-checklist.html" hreflang="ru-RU" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ja/resources/terminal-protocol-checklist.html" hreflang="ja-JP" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/de/resources/terminal-protocol-checklist.html" hreflang="de-DE" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/fr/resources/terminal-protocol-checklist.html" hreflang="fr-FR" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/resources/terminal-protocol-checklist.html" hreflang="x-default" rel="alternate"/><meta content="de_DE" property="og:locale"/><script src="../../assets/static-mirror.js"></script></head>
+<body data-analytics-clicks="1" data-lang-layout="inner">
+<header class="head">
+<div class="container head-in">
+<a aria-label="OpenLBS Homepage" class="brand" href="../index.html">
+<svg aria-hidden="true" height="32" viewbox="0 0 32 36" width="28"><path d="M16 35Q1 23 1 15a15 15 0 1 1 30 0Q31 23 16 35" fill="#1366ec"></path><circle cx="16" cy="15" fill="#fff" r="8"></circle><circle cx="16" cy="15" fill="#09b9be" r="4"></circle></svg>
+      OpenLBS <small>LBS/GPS/Beidou-Basisplattform</small>
+</a>
+<nav aria-label="Seitennavigation" class="nav">
+<a href="../index.html">Zurück</a>
+<a href="index.html">Checklisten</a>
+<a class="btn" href="https://voice.zwlbs.com:8433/" rel="noopener noreferrer" target="_blank">Anmelden</a>
+</nav>
+<details class="lang-switch"><summary aria-label="Language: Deutsch"><span aria-hidden="true" class="lang-globe">🌐</span><span class="lang-code">DE</span></summary><ul class="lang-menu"><li><a href="../../resources/terminal-protocol-checklist.html" hreflang="zh-CN" lang="zh-CN">简体中文</a></li><li><a href="../../en/resources/terminal-protocol-checklist.html" hreflang="en-US" lang="en-US">English</a></li><li><a href="../../es/resources/terminal-protocol-checklist.html" hreflang="es-ES" lang="es-ES">Español</a></li><li><a href="../../hi/resources/terminal-protocol-checklist.html" hreflang="hi-IN" lang="hi-IN">हिन्दी</a></li><li><a href="../../ar/resources/terminal-protocol-checklist.html" hreflang="ar-SA" lang="ar-SA">العربية</a></li><li><a href="../../pt/resources/terminal-protocol-checklist.html" hreflang="pt-BR" lang="pt-BR">Português</a></li><li><a href="../../ru/resources/terminal-protocol-checklist.html" hreflang="ru-RU" lang="ru-RU">Русский</a></li><li><a href="../../ja/resources/terminal-protocol-checklist.html" hreflang="ja-JP" lang="ja-JP">日本語</a></li><li><a aria-current="page" href="terminal-protocol-checklist.html" hreflang="de-DE" lang="de-DE">Deutsch</a></li><li><a href="../../fr/resources/terminal-protocol-checklist.html" hreflang="fr-FR" lang="fr-FR">Français</a></li></ul></details></div>
+</header>
+<main>
+<div class="container" style="padding-top:18px"><div class="crumbs"><a href="../index.html">Titelseite</a><span>/</span><a href="index.html">Checklisten</a><span>/</span><span>Terminal-/Protokollzugriff</span></div></div>
+<section class="hero">
+<div class="container">
+<span class="eyebrow">Terminalliste · Integrator/Terminalhersteller</span>
+<h1>Checkliste für den Terminal-/Protokollzugriff</h1>
+<p class="lead">Sammeln Sie gemäß „Terminalmodell + Protokollversion + Geschäftsszenario“. Verwenden Sie keine verbalen Schlussfolgerungen wie „Unterstützt 808“, anstatt das Modell und die Version zu überprüfen.</p>
+<div class="cta">
+<button class="btn btn-ghost print-btn" onclick="window.print()" type="button">Drucken/Speichern als PDF</button>
+<a class="btn" href="../index.html#talk">Lassen Sie OpenLBS die Liste überprüfen</a>
+<a class="btn btn-ghost" href="https://voice.zwlbs.com:8433/" rel="noopener noreferrer" target="_blank">Anmelden</a>
+</div>
+</div>
+</section>
+<section class="section">
+<div class="container">
+<p class="note">Hierbei handelt es sich um eine Vorlage zur Anforderungserfassung, nicht um einen Kompatibilitätsnachweis. Auf der offiziellen Website heißt es öffentlich, dass ein Port auf 318 Protokolle zugreifen kann, und listet JT/T 808, JT/T 1078, Su-Standard, GB/T 28181, Stock Intercom und FOTA auf. Ob das spezifische Modell und die Protokollversion kompatibel sind, hängt von den tatsächlichen Messungen, der Konfiguration und den gemeinsamen Debugging-Aufzeichnungen ab.</p>
+<div class="checklist-section">
+<h2>Jedes Terminal zeichnet mindestens auf</h2>
+<ul class="checks"><li>Hersteller, Modell, Firmware-Version, Menge, Region</li><li>Protokoll und Version: JT/T 808, JT/T 1078, Su-Standard, GB/T 28181 oder andere Protokolle</li><li>Positionierungsmodus: GPS, Beidou, Einzel-Beidou, Multimodus; ob eine Blindzonen-Zusatzübertragung erforderlich ist</li><li>Kommunikationsverbindung: 4G/5G, IoT-Karte, privates Netzwerk oder andere</li><li>Video, Gegensprechanlage, Aufzeichnung, FOTA, ferngesteuerte Öl- und Stromabschaltung und andere Peripheriegeräte/Funktionen</li><li>Berichtshäufigkeit, Datenformat, Authentifizierung/Verschlüsselung, Wiederaufnahme des Haltepunkts</li><li>Zu bestätigende Punkte, Testergebnisse und Testtermine</li></ul>
+</div>
+<div class="checklist-section">
+<h2>Vom Terminal ausgefülltes Formular</h2>
+<p>Es wird empfohlen, dass jedes Modell eine Linie hat; Auch unterschiedliche Firmware-Versionen desselben Modells sollten separat erfasst werden.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Hersteller/Modell</th><th>Protokoll/Version</th><th>Positionierungsmodus</th><th>Video/Gegensprechanlage</th><th>FOTA / Fernbedienung</th><th>Bestätigung/Testergebnisse stehen aus</th></tr></thead>
+<tbody>
+<tr><td>Zum Ausfüllen</td><td>JT/T 808/1078/Su Biao/GB/T 28181/Andere</td><td>GPS/Beidou/Einzel-Beidou/Multi-Modus</td><td>Videokanal/Gegensprechanlage/Aufnahme</td><td>Parameterlieferung/Upgrade/Fernsteuerung</td><td>Zu testen/gemeinsam zu debuggen/zu bestätigen</td></tr>
+<tr><td>Zum Ausfüllen</td><td>Zum Ausfüllen</td><td>Zum Ausfüllen</td><td>Zum Ausfüllen</td><td>Zum Ausfüllen</td><td>Wird noch bestätigt</td></tr>
+<tr><td>Zum Ausfüllen</td><td>Zum Ausfüllen</td><td>Zum Ausfüllen</td><td>Zum Ausfüllen</td><td>Zum Ausfüllen</td><td>Wird noch bestätigt</td></tr>
+</tbody></table></div>
+</div>
+<div class="checklist-section">
+<h2>Bestätigen Sie vor dem Zugriff</h2>
+<ul class="checks"><li>Benötigen Sie Zugriff auf bestehende Terminals oder vorhandene Gegensprechanlagen?</li><li>Können Sie Prototypen, Test-SIMs, Testkonten und Netzwerkbedingungen vor Ort bereitstellen?</li><li>Ob private Protokolle, Zertifikate, Verschlüsselung oder Whitelisting im Spiel sind</li><li>Ob Video-/Intercom-Geräte wiederverwendet werden und ob ein plattformseitiges gemeinsames Debuggen erforderlich ist</li><li>Werden sich die Häufigkeit der Terminalberichte und der Umfang der Parallelität auf die Serverressourcen auswirken?</li><li>Wer führt die Abnahmeprüfung durch, welche Daten werden verwendet und welche Standards werden zur Bestimmung herangezogen?</li></ul>
+<div class="mini-links"><a href="../solutions/monitor.html">Verwandt: Echtzeit-Überwachungsplattform</a><a href="../solutions/ptt.html">Verwandte Themen: Intercom-Planungsplattform</a><a href="platform-selection-checklist.html">Checkliste für Plattformauswahl und -akzeptanz</a></div>
+</div>
+</div>
+</section>
+<section class="section gray">
+<div class="container">
+<div class="band"><div><h2>Überlassen Sie uns Ihre Terminalliste zur Überprüfung</h2><p>Je spezifischer das Terminalmodell, die Protokollversion, die Video-/Gegensprechanlage und die Einsatzumgebung sind, desto klarer sind die Ergebnisse.</p></div><a class="btn btn-light" href="../index.html#talk">Vergleichen Sie die Liste</a></div>
+</div>
+</section>
+</main>
+<footer class="foot">
+<div class="container foot-in">
+<span>© 2026 OpenLBS LBS/GPS/Beidou-Basisplattform · Diese Seite ist eine Anforderungscheckliste. Die spezifischen Fähigkeiten, Versionen und der Abnahmeumfang unterliegen der Projektbestätigung und der Vereinbarung zwischen beiden Parteien.</span>
+<span><a href="../index.html">Zurück</a> · <a href="index.html">Checklisten</a> · <a href="../insights/index.html">Insights</a> · <a href="tel:4001515400">400-1515-400</a> · <a href="mailto:yulei010@163.com">yulei010@163.com</a></span>
+</div>
+</footer>
+<script defer="" src="../assets/attribution.js?v=1"></script>
+<script defer="" src="../assets/analytics.js?v=1"></script><script defer="" src="../assets/kb.js?v=1"></script><script defer="" src="../assets/chat.js?v=1"></script>
+</body>
+</html>

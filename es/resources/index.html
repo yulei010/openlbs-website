@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="es-ES">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="pc,mobile" name="applicable-device"/>
+<meta content="no-transform" http-equiv="Cache-Control"/>
+<meta content="no-siteapp" http-equiv="Cache-Control"/>
+<title>Lista de verificación de requisitos｜Plataforma base OpenLBS LBS/GPS/Beidou</title>
+<meta content="Cuatro listas de verificación de demanda de los clientes: selección y aceptación de la plataforma de Internet de los vehículos, acceso a terminales/protocolos, implementación y seguridad privadas y acoplamiento de plataformas API/stock." name="description"/>
+<meta content="Selección de plataforma de Internet de vehículos, acceso al protocolo de terminal, implementación privada, acoplamiento de API, lista de verificación de requisitos, OpenLBS" name="keywords"/>
+<link href="https://openlbs.zwlbs.com:8444/es/resources/index.html" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="Lista de verificación de requisitos｜Plataforma base OpenLBS LBS/GPS/Beidou" property="og:title"/>
+<meta content="Cuatro listas de verificación de demanda de los clientes: selección y aceptación de la plataforma de Internet de los vehículos, acceso a terminales/protocolos, implementación y seguridad privadas y acoplamiento de plataformas API/stock." property="og:description"/>
+<link href="resources.css" rel="stylesheet"/>
+<link href="../assets/chat.css?v=1" rel="stylesheet"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Lista de verificación de requisitos de OpenLBS", "description": "Cuatro listas de verificación de demanda de los clientes: selección y aceptación de plataforma, acceso a terminal/protocolo, implementación y seguridad privadas y acoplamiento de plataforma API/stock.", "inLanguage": "es-ES", "url": "https://openlbs.zwlbs.com:8444/resources/index.html", "isPartOf": {"@type": "WebSite", "name": "OpenLBS", "url": "https://openlbs.zwlbs.com:8444/"}}</script>
+<link href="../assets/i18n.css" rel="stylesheet"/><link href="https://openlbs.zwlbs.com:8444/resources/index.html" hreflang="zh-CN" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/en/resources/index.html" hreflang="en-US" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/es/resources/index.html" hreflang="es-ES" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/hi/resources/index.html" hreflang="hi-IN" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ar/resources/index.html" hreflang="ar-SA" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/pt/resources/index.html" hreflang="pt-BR" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ru/resources/index.html" hreflang="ru-RU" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ja/resources/index.html" hreflang="ja-JP" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/de/resources/index.html" hreflang="de-DE" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/fr/resources/index.html" hreflang="fr-FR" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/resources/index.html" hreflang="x-default" rel="alternate"/><meta content="es_ES" property="og:locale"/><script src="../../assets/static-mirror.js"></script></head>
+<body data-analytics-clicks="1" data-lang-layout="inner">
+<header class="head">
+<div class="container head-in">
+<a aria-label="Página de inicio de OpenLBS" class="brand" href="../index.html">
+<svg aria-hidden="true" height="32" viewbox="0 0 32 36" width="28"><path d="M16 35Q1 23 1 15a15 15 0 1 1 30 0Q31 23 16 35" fill="#1366ec"></path><circle cx="16" cy="15" fill="#fff" r="8"></circle><circle cx="16" cy="15" fill="#09b9be" r="4"></circle></svg>
+      OpenLBS <small>Plataforma base LBS/GPS/Beidou</small>
+</a>
+<nav aria-label="Navegación de página" class="nav">
+<a href="../index.html">Volver</a>
+<a href="index.html">Listas</a>
+<a class="btn" href="https://voice.zwlbs.com:8433/" rel="noopener noreferrer" target="_blank">Entrar</a>
+</nav>
+<details class="lang-switch"><summary aria-label="Language: Español"><span aria-hidden="true" class="lang-globe">🌐</span><span class="lang-code">ES</span></summary><ul class="lang-menu"><li><a href="../../resources/index.html" hreflang="zh-CN" lang="zh-CN">简体中文</a></li><li><a href="../../en/resources/index.html" hreflang="en-US" lang="en-US">English</a></li><li><a aria-current="page" href="index.html" hreflang="es-ES" lang="es-ES">Español</a></li><li><a href="../../hi/resources/index.html" hreflang="hi-IN" lang="hi-IN">हिन्दी</a></li><li><a href="../../ar/resources/index.html" hreflang="ar-SA" lang="ar-SA">العربية</a></li><li><a href="../../pt/resources/index.html" hreflang="pt-BR" lang="pt-BR">Português</a></li><li><a href="../../ru/resources/index.html" hreflang="ru-RU" lang="ru-RU">Русский</a></li><li><a href="../../ja/resources/index.html" hreflang="ja-JP" lang="ja-JP">日本語</a></li><li><a href="../../de/resources/index.html" hreflang="de-DE" lang="de-DE">Deutsch</a></li><li><a href="../../fr/resources/index.html" hreflang="fr-FR" lang="fr-FR">Français</a></li></ul></details></div>
+</header>
+<main>
+<section class="hero">
+<div class="container">
+<span class="eyebrow">Lista de verificación de requisitos</span>
+<h1>Primero alinee las necesidades y luego discuta el plan.</h1>
+<p class="lead">Cuatro listas recopilan terminales, protocolos, implementaciones, interfaces y límites de aceptación a la vez. No son compromisos de capacidad, ni preestablecen conclusiones; puede imprimirlos directamente o tomar una lista de verificación y verificarlos uno por uno.</p>
+<div class="cta">
+<a class="btn" href="../index.html#talk">Deje que OpenLBS revise la lista</a>
+<a class="btn btn-ghost" href="https://voice.zwlbs.com:8433/" rel="noopener noreferrer" target="_blank">Entrar</a>
+</div>
+</div>
+</section>
+<section class="section">
+<div class="container">
+<h2>Cuatro listas de verificación que cubren cuatro tipos de cuestiones del proyecto</h2>
+<p class="sub">Primero coloque los problemas en una lista y luego decida el plan, la cotización y el método de entrega.</p>
+<div class="res-grid">
+<a class="res-card" href="platform-selection-checklist.html"><span class="rtag">Al Líder de Proyecto/Compras</span><h3> Lista de verificación de selección y aceptación de plataformas de Internet de vehículos</h3><p> Desde el acceso a la terminal, el posicionamiento, el vídeo, el intercomunicador, las alarmas, las órdenes de trabajo, los permisos hasta el despliegue y la aceptación, los límites se confirman uno por uno.</p> <span class="rlink">Abrir lista→</span></a>
+<a class="res-card" href="terminal-protocol-checklist.html"><span class="rtag">A fabricantes/integradores de terminales</span><h3> Lista de verificación de acceso a terminal/protocolo</h3><p> Recopile JT/T 808, JT/T 1078, estándar Su, GB/T 28181, requisitos de posicionamiento, video, intercomunicador y FOTA por modelo de terminal y versión de protocolo.</p> <span class="rlink">Abrir lista→</span></a>
+<a class="res-card" href="private-deployment-checklist.html"><span class="rtag">a TI/Seguridad/Entrega</span><h3> Lista de verificación de seguridad e implementación privada</h3><p> Métodos de implementación, servidores y redes, mapas, permisos de cuentas, auditoría, respaldo, operación y mantenimiento, y aceptación; Solicite que se confirmen todos los artículos a la vez.</p> <span class="rlink">Abrir lista→</span></a>
+<a class="res-card" href="api-integration-checklist.html"><span class="rtag">A integradores/partes de plataforma</span><h3> Lista de acoplamiento de plataforma API/stock</h3><p> Aclare quién está depurando a quién, la forma de la interfaz, la autenticación, los objetos de datos, la frecuencia, la red, las pruebas y la aceptación para reducir la depuración y el retrabajo conjunto.</p> <span class="rlink">Abrir lista→</span></a>
+</div>
+</div>
+</section>
+<section class="section gray">
+<div class="container">
+<h2>como usar</h2>
+<ol class="steps">
+<li><strong>Seleccione una lista y</strong> <span>elija según la etapa actual: selección de plataforma, acceso al terminal, implementación privada o acoplamiento de API.</span></li>
+<li><span>Complete el modelo de terminal, versión del protocolo, entorno de implementación, plataforma existente y criterios de aceptación</span> <strong>según el proyecto</strong> .</li>
+<li><strong>Verifique y</strong> <span>realice de manera centralizada una demostración o comunicación técnica con OpenLBS con elementos no confirmados.</span></li>
+</ol>
+<p class="note">Los asuntos relacionados con la compatibilidad, el rendimiento, la implementación, la seguridad y la aceptación estarán sujetos a las pruebas del terminal, la configuración, los registros de depuración conjuntos y el acuerdo entre ambas partes.</p>
+</div>
+</section>
+<section class="section">
+<div class="container">
+<div class="band"><div><h2>Entregue los artículos no confirmados a OpenLBS</h2><p>Cuanto más específico sea el modelo de terminal, la versión del protocolo, el entorno de implementación y la plataforma existente, más fructífera será la verificación.</p></div><a class="btn btn-light" href="../index.html#talk">Comparar con la lista</a></div>
+</div>
+</section>
+</main>
+<footer class="foot">
+<div class="container foot-in">
+<span>© 2026 OpenLBS LBS/GPS/Beidou Base Platform · Esta página es una lista de verificación de requisitos. Las capacidades específicas, versiones y alcance de aceptación están sujetos a la confirmación del proyecto y al acuerdo entre ambas partes.</span>
+<span><a href="../index.html">Volver</a> · <a href="index.html">Listas</a> · <a href="../insights/index.html">Insights</a> · <a href="tel:4001515400">400-1515-400</a> · <a href="mailto:yulei010@163.com">yulei010@163.com</a></span>
+</div>
+</footer>
+<script defer="" src="../assets/attribution.js?v=1"></script>
+<script defer="" src="../assets/analytics.js?v=1"></script><script defer="" src="../assets/kb.js?v=1"></script><script defer="" src="../assets/chat.js?v=1"></script>
+</body>
+</html>

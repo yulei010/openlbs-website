@@ -1,6 +1,6 @@
 # OpenLBS 官网公开镜像与源码
 
-OpenLBS 是 **LBS 底座、GPS 底座、北斗底座平台**。本仓库是 openLBS 官网的公开静态站点，包含 12 个公开页面、10 种语言、页面样式、脚本与公开展示资源。
+OpenLBS 是 **LBS 底座、GPS 底座、北斗底座平台**。本仓库是 openLBS 官网的公开静态站点，包含 17 个公开页面、10 种语言、页面样式、脚本与公开展示资源。
 
 - 官方站点：<https://openlbs.zwlbs.com:8444/>
 - GitHub Pages 镜像：<https://yulei010.github.io/openlbs-website/>
@@ -11,6 +11,7 @@ OpenLBS 是 **LBS 底座、GPS 底座、北斗底座平台**。本仓库是 open
 - 首页 `/`
 - 行业方案：`/solutions/forklift.html`、`official.html`、`ptt.html`、`energy.html`、`monitor.html`、`partner.html`
 - 需求洞察：`/insights/index.html`、`gps-beidou-procurement-2026.html`、`official-vehicle-procurement-2026.html`、`voice-dispatch-procurement-2026.html`、`what-is-lbs-gps-beidou-base-platform.html`
+- 需求核对清单：`/resources/index.html`、`platform-selection-checklist.html`、`terminal-protocol-checklist.html`、`private-deployment-checklist.html`、`api-integration-checklist.html`
 
 ## 语言
 
@@ -37,6 +38,7 @@ OpenLBS 是 **LBS 底座、GPS 底座、北斗底座平台**。本仓库是 open
 index.html                 首页（中文）
 solutions/                 行业方案与合作伙伴页
 insights/                  需求洞察文章与列表
+resources/                 需求核对清单、选型/接入/部署/API 清单
 en/ es/ hi/ ar/ pt/ ru/ ja/ de/ fr/  其他语言版本
 assets/                    样式、访问统计、自动客服与知识库脚本
 images/                    公开页面展示图片
