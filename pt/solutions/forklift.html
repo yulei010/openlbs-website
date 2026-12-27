@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="pc,mobile" name="applicable-device"/>
+<meta content="no-transform" http-equiv="Cache-Control"/>
+<meta content="no-siteapp" http-equiv="Cache-Control"/>
+<title>Plataforma de empilhadeira｜Sistema de gerenciamento e monitoramento de segurança de empilhadeiras｜OpenLBS</title>
+<meta content="A plataforma de empilhadeiras OpenLBS integra posicionamento de empilhadeiras, anomalias de trajetória, sensores, vídeo on-board, pedidos de transferência de alarme e gerenciamento de peças de reposição em um sistema, que é adequado para frotas de armazenamento e logística, fabricantes de empilhadeiras e integradores de sistemas." name="description"/>
+<link href="https://openlbs.zwlbs.com:8444/pt/solutions/forklift.html" rel="canonical"/>
+<meta content="Plataforma de empilhadeira｜Sistema de gerenciamento e monitoramento de segurança de empilhadeiras｜OpenLBS" property="og:title"/>
+<meta content="A plataforma de empilhadeira OpenLBS integra posicionamento de empilhadeira, anomalias de trajetória, sensores, vídeo do veículo, ordens de transferência de alarme e gerenciamento de peças de reposição em um único sistema." property="og:description"/>
+<style>
+:root{--blue:#1366ec;--blue-d:#0b57d0;--ink:#191c21;--muted:#5b6472;--line:#e7ebf1}
+*{box-sizing:border-box}
+html,body{margin:0;background:#fff;color:var(--ink);font:16px/1.75 -apple-system,"PingFang SC","Helvetica Neue",Arial,"Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,p{margin:0}
+.container{width:min(1120px,100% - 48px);margin:auto}
+.head{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.head-in{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.brand{display:inline-flex;align-items:center;gap:9px;font:700 21px/1 Arial,"PingFang SC",sans-serif;letter-spacing:-.02em}
+.brand small{font-size:12px;font-weight:400;color:var(--muted);border-left:1px solid #d9dee7;padding-left:9px;white-space:nowrap}
+.nav{display:flex;align-items:center;gap:20px;font-size:14px}
+.nav a:hover{color:var(--blue-d)}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--blue);color:#fff;border-radius:8px;min-height:44px;padding:0 20px;font-size:15px;font-weight:500;white-space:nowrap}
+.btn:hover{background:#0f5cd8;color:#fff}
+.btn-ghost{background:#fff;color:var(--ink);border:1px solid #dfe7f2}
+.btn-ghost:hover{background:#f7faff;color:var(--blue-d)}
+.hero{background:radial-gradient(760px 360px at 86% -10%,#e5f0ff 0%,rgba(229,240,255,0) 70%),linear-gradient(180deg,#f7faff 0%,#fff 76%);border-bottom:1px solid #eff3f8;padding:64px 0 56px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--blue-d);background:#eaf2ff;border:1px solid #d2e2ff;border-radius:999px;padding:5px 12px}
+.eyebrow:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--blue)}
+h1{font-size:clamp(34px,4.1vw,52px);line-height:1.18;font-weight:600;letter-spacing:-.03em;margin:20px 0 18px;max-width:900px}
+.lead{font-size:17px;line-height:1.8;color:var(--muted);max-width:760px;margin-bottom:24px}
+.audience{font-size:13px;color:var(--blue-d);background:#f1f6ff;border:1px solid #dce9fd;border-radius:8px;padding:10px 14px;display:inline-block;margin-bottom:24px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.section{padding:64px 0}
+.section.gray{background:#fafafa}
+h2{font-size:clamp(28px,3vw,38px);line-height:1.3;font-weight:600;letter-spacing:-.02em;margin-bottom:12px}
+.sub{font-size:16px;color:var(--muted);line-height:1.75;max-width:760px;margin-bottom:30px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{border:1px solid var(--line);border-radius:12px;padding:24px;background:#fff}
+.card h3{font-size:18px;line-height:1.45;margin-bottom:8px}
+.card p{font-size:14px;line-height:1.75;color:var(--muted)}
+.cap-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px 36px}
+.cap{border-top:2px solid #c5d9f6;padding:18px 0 4px}
+.cap h3{font-size:18px;line-height:1.45;margin-bottom:8px}
+.cap p{font-size:14px;line-height:1.75;color:var(--muted)}
+.band{background:linear-gradient(115deg,#0b2247 0%,#0d3a86 55%,#1259d4 100%);border-radius:16px;padding:36px 40px;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:32px}
+.band h2{font-size:clamp(24px,2.5vw,32px);color:#fff;margin-bottom:8px}
+.band p{font-size:15px;line-height:1.75;color:#d3e1f7;max-width:700px}
+.band .btn{background:#fff;color:var(--blue-d);flex:none}
+.band .btn:hover{background:#eef4ff;color:#083f9e}
+.foot{border-top:1px solid var(--line);padding:26px 0;background:#fff;color:#66707d;font-size:13px}
+.foot-in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.foot a{color:#5b6472}
+.foot a:hover{color:var(--blue-d)}
+@media(max-width:800px){.cards,.cap-grid{grid-template-columns:1fr}.nav{display:none}.hero{padding:40px 0}.section{padding:48px 0}.band{flex-direction:column;align-items:flex-start;padding:28px 24px}.container{width:min(1120px,100% - 32px)}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+<link href="../assets/chat.css?v=1" rel="stylesheet"/>
+<link href="../assets/i18n.css" rel="stylesheet"/><link href="https://openlbs.zwlbs.com:8444/solutions/forklift.html" hreflang="zh-CN" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/en/solutions/forklift.html" hreflang="en-US" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/es/solutions/forklift.html" hreflang="es-ES" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/hi/solutions/forklift.html" hreflang="hi-IN" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ar/solutions/forklift.html" hreflang="ar-SA" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/pt/solutions/forklift.html" hreflang="pt-BR" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ru/solutions/forklift.html" hreflang="ru-RU" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ja/solutions/forklift.html" hreflang="ja-JP" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/de/solutions/forklift.html" hreflang="de-DE" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/fr/solutions/forklift.html" hreflang="fr-FR" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/solutions/forklift.html" hreflang="x-default" rel="alternate"/><meta content="pt_BR" property="og:locale"/><script src="../../assets/static-mirror.js"></script></head>
+<body data-lang-layout="inner">
+<header class="head">
+<div class="container head-in">
+<a aria-label="Página inicial OpenLBS" class="brand" href="../index.html">
+<svg aria-hidden="true" height="32" viewbox="0 0 32 36" width="28"><path d="M16 35Q1 23 1 15a15 15 0 1 1 30 0Q31 23 16 35" fill="#1366ec"></path><circle cx="16" cy="15" fill="#fff" r="8"></circle><circle cx="16" cy="15" fill="#09b9be" r="4"></circle></svg>
+      OpenLBS <small>Plataforma base LBS/GPS/Beidou</small>
+</a>
+<nav aria-label="Navegação na página" class="nav">
+<a href="../index.html">Voltar</a>
+<a href="../index.html#demo-platform">Demo</a>
+<a class="btn" href="https://voice.zwlbs.com:8433/" rel="noopener noreferrer" target="_blank">Entrar</a>
+</nav>
+<details class="lang-switch"><summary aria-label="Language: Português"><span aria-hidden="true" class="lang-globe">🌐</span><span class="lang-code">PT</span></summary><ul class="lang-menu"><li><a href="../../solutions/forklift.html" hreflang="zh-CN" lang="zh-CN">简体中文</a></li><li><a href="../../en/solutions/forklift.html" hreflang="en-US" lang="en-US">English</a></li><li><a href="../../es/solutions/forklift.html" hreflang="es-ES" lang="es-ES">Español</a></li><li><a href="../../hi/solutions/forklift.html" hreflang="hi-IN" lang="hi-IN">हिन्दी</a></li><li><a href="../../ar/solutions/forklift.html" hreflang="ar-SA" lang="ar-SA">العربية</a></li><li><a aria-current="page" href="forklift.html" hreflang="pt-BR" lang="pt-BR">Português</a></li><li><a href="../../ru/solutions/forklift.html" hreflang="ru-RU" lang="ru-RU">Русский</a></li><li><a href="../../ja/solutions/forklift.html" hreflang="ja-JP" lang="ja-JP">日本語</a></li><li><a href="../../de/solutions/forklift.html" hreflang="de-DE" lang="de-DE">Deutsch</a></li><li><a href="../../fr/solutions/forklift.html" hreflang="fr-FR" lang="fr-FR">Français</a></li></ul></details></div>
+</header>
+<main>
+<section class="hero">
+<div class="container">
+<span class="eyebrow">Plataforma de empilhadeira · Segurança de empilhadeira · Base LBS/GPS/Beidou</span>
+<h1>plataforma de segurança da empilhadeira,<br/> Não olhe apenas para “se você está acelerando”</h1>
+<p class="lead">As empilhadeiras operam em armazéns, parques e oficinas, e sua posição, velocidade, permanência, sensores e vídeos estão frequentemente espalhados em diferentes sistemas. Com base na plataforma base OpenLBS LBS/GPS/Beidou, esses recursos são colocados no mesmo sistema, anormalidades podem ser revisadas e problemas podem ser transferidos para ordens de serviço.</p>
+<p class="audience">Adequado para: frotas de armazenamento e logística · Aluguel de empilhadeiras e fabricantes de terminais · Prestadores de serviços de operação de frotas · Integradores de sistemas</p>
+<div class="cta">
+<a class="btn" href="https://voice.zwlbs.com:8433/solutions/forklift#overview">Entre no sistema de segurança da empilhadeira→</a>
+<a class="btn btn-ghost" href="../index.html?scene=forklift#talk">Plano de consultoria</a>
+</div>
+</div>
+</section>
+<section class="section">
+<div class="container">
+<h2>Perguntas frequentes no site</h2>
+<p class="sub">As respostas a essas perguntas não estão em um determinado dispositivo, mas em um conjunto de bases de Internet de Veículos que podem receber dados de terminais, localização, vídeo, interfone e negócios.</p>
+<div class="cards">
+<article class="card"><h3>Caso ocorra alguma anormalidade, o alarme será apenas reportado, mas a cena não será encontrada.</h3><p>Excesso de velocidade, frenagem brusca, estacionamento e perda de contato podem ser organizados de acordo com a gravidade; se necessário, a localização e o vídeo on-board podem ser revisados.</p></article>
+<article class="card"><h3>Há uma desconexão entre alarme e manuseio</h3><p>Os alarmes podem ser transferidos para ordens de serviço com um clique, despachados aos engenheiros para processamento e acompanhamento de peças de reposição, estoque e resultados.</p></article>
+<article class="card"><h3>Montagem de diferentes equipamentos e sistemas</h3><p>318 protocolos podem ser acessados ​​através de uma porta; módulos de empilhadeiras, sensores e dados de operação podem ser visualizados na mesma bancada.</p></article>
+</div>
+</div>
+</section>
+<section class="section gray">
+<div class="container">
+<h2>Na base OpenLBS, os recursos podem ser reutilizados</h2>
+<p class="sub">Integradores de sistemas, fabricantes de terminais e fornecedores de software industrial podem combinar suas próprias soluções industriais na mesma base, sem precisar criar capacidades subjacentes do zero.</p>
+<div class="cap-grid">
+<article class="cap"><h3>Módulo de empilhadeira</h3><p>Módulos verticais como empilhadeiras, cadeia de frio, nova energia e drivers são instalados diretamente na bancada de trabalho sem a necessidade de acessar o sistema.</p></article>
+<article class="cap"><h3>Posicionamento e anomalias</h3><p>5 tipos de anormalidades de trajetória, separação de cores de três níveis online/offline/não localizada, conexão perdida e distinção não localizada; 3 trajetórias de veículos podem ser sobrepostas e comparadas em três cores.</p></article>
+<article class="cap"><h3>Sensores e Vídeo</h3><p>Os periféricos da categoria 15 são exibidos de acordo com a instalação real do veículo; Vídeo de canal duplo JT/T 1078 e GB/T 28181, mudança automática de marcha quando travado.</p></article>
+<article class="cap"><h3>Ordens de serviço e operações</h3><p>Os alarmes podem ser convertidos em ordens de serviço com um clique e a IA pode despachar pedidos de forma inteligente; clientes, peças de reposição, estoque, cartões SIM, contratos e faturamento podem ser gerenciados por um sistema.</p></article>
+<article class="cap"><h3>Privatização e segurança</h3><p>Sala de informática própria, banco de dados próprio; 11 funções, 149 pontos de permissão; o terminal rejeita o registro automático por padrão e os rastreamentos de operação podem ser auditados.</p></article>
+<article class="cap"><h3>Vem com simulador</h3><p>Existem 33 barracas de equipamentos e 9 cenários de negócios, suportando simulação e testes de estresse GB/T 28181, e todo o link de demonstração, depuração conjunta e aceitação pode ser executado.</p></article>
+</div>
+</div>
+</section>
+<section class="section">
+<div class="container">
+<div class="band">
+<div>
+<h2>Primeiro analise um cenário e depois expanda para mais domínios de negócios</h2>
+<p>Usando seu inventário de endpoint e processos de negócios, comece verificando os protocolos, métodos de implantação e caminhos de demonstração. Expandir para mais áreas de negócios, mais projetos ou cooperação OEM/código-fonte quando necessário.</p>
+</div>
+<a class="btn" href="../index.html?scene=forklift#talk">Plano de consultoria</a>
+</div>
+</div>
+</section>
+</main>
+<footer class="foot">
+<div class="container foot-in">
+<span>© 2026 OpenLBS Plataforma Base LBS/GPS/Beidou · Capacidades específicas e escopo de suporte de versão estão sujeitos à avaliação do projeto.</span>
+<span><a href="../index.html">Voltar</a> · <a href="../insights/index.html">Insights</a> · <a href="tel:4001515400">400-1515-400</a> · <a href="mailto:yulei010@163.com">yulei010@163.com</a></span>
+</div>
+</footer>
+<script>
+(function(){
+  function track(name, extra){
+    try { if (window.OPENLBS_ANALYTICS && window.OPENLBS_ANALYTICS.track) window.OPENLBS_ANALYTICS.track(name, extra); } catch (e) {}
+    try{
+      var u = '/track?event=' + encodeURIComponent(name) + '&path=' + encodeURIComponent(location.pathname);
+      if(extra){ Object.keys(extra).forEach(function(k){ u += '&' + encodeURIComponent(k) + '=' + encodeURIComponent(String(extra[k])); }); }
+      if(navigator.sendBeacon){ navigator.sendBeacon(u, ''); } else { var img = new Image(); img.src = u; }
+    }catch(e){}
+  }
+  document.addEventListener('click', function(e){
+    var t = e.target, a = null;
+    while(t && t !== document){ if(t.tagName === 'A'){ a = t; break; } t = t.parentNode; }
+    if(!a) return;
+    var href = a.getAttribute('href') || '';
+    if(href.indexOf('voice.zwlbs.com') >= 0 || href.indexOf('#demo-platform') >= 0){ track('demo_click', {page: location.pathname}); }
+    else if(href.indexOf('#talk') >= 0){ track('contact_click', {page: location.pathname, scene: 'forklift'}); }
+  });
+})();
+</script>
+<script defer="" src="../assets/attribution.js?v=1"></script>
+<script defer="" src="../assets/analytics.js?v=1"></script>
+<script defer="" src="../assets/kb.js?v=1"></script>
+<script defer="" src="../assets/chat.js?v=1"></script>
+</body>
+</html>

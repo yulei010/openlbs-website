@@ -1,0 +1,1374 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="hi-IN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="pc,mobile" name="applicable-device"/>
+<meta content="no-transform" http-equiv="Cache-Control"/>
+<meta content="no-siteapp" http-equiv="Cache-Control"/>
+<title>OpenLBS｜एलबीएस बेस · जीपीएस बेस · बेइदौ बेस प्लेटफॉर्म</title>
+<meta content="OpenLBS एक एलबीएस बेस, जीपीएस बेस और बेइदौ बेस प्लेटफॉर्म है, साथ ही एक जीपीएस प्लेटफॉर्म, वीडियो प्लेटफॉर्म, पोजिशनिंग प्लेटफॉर्म और मॉनिटरिंग प्लेटफॉर्म है: एक पोर्ट 318 प्रोटोकॉल तक पहुंचता है, और एक सिस्टम निजी तैनाती का समर्थन करते हुए वास्तविक समय की निगरानी, ​​​​अलार्म, वर्क ऑर्डर, स्पेयर पार्ट्स, अनुबंध और बिलिंग निपटान को पूरा करता है।" name="description"/>
+<link href="https://openlbs.zwlbs.com:8444/hi/" rel="canonical"/>
+<meta content="एलबीएस बेस, एलबीएस प्लेटफॉर्म, जीपीएस बेस, जीपीएस प्लेटफॉर्म, बेइदौ बेस, बेइदौ प्लेटफॉर्म, जीपीएस वाहन मॉनिटरिंग प्लेटफॉर्म, वीडियो प्लेटफॉर्म, वीडियो मॉनिटरिंग प्लेटफॉर्म, पोजिशनिंग प्लेटफॉर्म, मॉनिटरिंग प्लेटफॉर्म, रियल-टाइम मॉनिटरिंग प्लेटफॉर्म, वाहन मॉनिटरिंग प्लेटफॉर्म, फोर्कलिफ्ट प्लेटफॉर्म, आधिकारिक वाहन प्लेटफॉर्म, इंटरकॉम प्लेटफॉर्म, इंटरनेट ऑफ व्हीकल्स बेस प्लेटफॉर्म" name="keywords"/>
+<meta content="OpenLBS｜एलबीएस बेस · जीपीएस बेस · बेइदौ बेस प्लेटफॉर्म" property="og:title"/>
+<meta content="एलबीएस/जीपीएस/बीडौ बेस प्लेटफॉर्म एक जीपीएस प्लेटफॉर्म, वीडियो प्लेटफॉर्म, पोजिशनिंग प्लेटफॉर्म और मॉनिटरिंग प्लेटफॉर्म भी है: एक सिस्टम जो टर्मिनल एक्सेस से वर्क ऑर्डर सेटलमेंट तक चलता है, निजी तैनाती का समर्थन करता है।" property="og:description"/>
+<style>
+:root{
+  --blue:#1366ec;
+  --blue-d:#0b57d0;
+  --ink:#191c21;
+  --muted:#5b6472;
+  --line:#e7ebf1;
+  --bg:#fafafa;
+  --radius:12px;
+}
+html{scroll-behavior:smooth}
+html,body{margin:0;background:#fff;color:var(--ink);font:16px/1.7 -apple-system,"PingFang SC","Helvetica Neue",Arial,"Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+h1,h2,h3,h4,p{margin:0}
+a{color:inherit;text-decoration:none}
+button,select{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid #eb7211;outline-offset:3px;border-radius:4px}
+section{scroll-margin-top:72px}
+.container{width:min(1280px,100% - 48px);margin-inline:auto}
+.skip{position:absolute;left:12px;top:-64px;z-index:200;background:#fff;color:var(--blue-d);padding:8px 14px;border-radius:8px;border:1px solid #cfe0fa;box-shadow:0 8px 24px rgba(9,78,189,.18)}
+.skip:focus{top:10px}
+
+/* Header */
+.site-head{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(25,28,33,.06)}
+.head-in{display:flex;align-items:center;height:64px;gap:18px}
+.brand{display:inline-flex;align-items:center;gap:9px;flex:none}
+.brand-name{font:700 22px/1 Arial,"PingFang SC",sans-serif;letter-spacing:-.02em}
+.brand-sub{font-size:12px;color:var(--muted);padding-left:10px;border-left:1px solid #d9dee7;white-space:nowrap;line-height:1.2}
+.nav{display:flex;align-items:center;gap:2px;margin-left:8px}
+.nav a{display:inline-flex;align-items:center;font-size:14px;font-weight:500;color:#181818;padding:8px 11px;border-radius:8px;line-height:1;min-height:36px;white-space:nowrap}
+.nav a:hover{color:var(--blue-d);background:#f2f6fd}
+.head-actions{margin-left:auto;display:flex;align-items:center;gap:14px}
+.head-phone{font-size:14px;color:var(--muted);white-space:nowrap}
+.head-phone:hover{color:var(--blue-d)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--blue);color:#fff;border:0;border-radius:8px;min-height:48px;padding:0 24px;font-size:16px;font-weight:500;box-shadow:inset 0 0 12px -6px rgba(255,255,255,.6),inset 0 8px 32px -16px rgba(255,255,255,.8);transition:background .2s,transform .2s;cursor:pointer}
+.btn:hover{background:#0f5cd8;color:#fff}
+.btn:active{transform:translateY(1px)}
+.btn-sm{min-height:36px;padding:0 18px;font-size:14px}
+.btn-ghost{background:#fff;color:var(--ink);border:1px solid #e2e9f5;box-shadow:0 20px 40px -20px rgba(48,128,255,.25),0 2px 12px rgba(9,78,189,.06),inset 0 0 32px rgba(255,255,255,.5)}
+.btn-ghost:hover{background:#f7faff;color:var(--blue-d)}
+.btn-light{background:#fff;color:var(--blue-d);box-shadow:0 16px 32px -18px rgba(0,0,0,.45)}
+.btn-light:hover{background:#eef4ff;color:#083f9e}
+.menu-btn{display:none;width:40px;height:40px;border:1px solid var(--line);background:#fff;border-radius:8px;padding:0;align-items:center;justify-content:center;flex:none}
+.mobile-nav{display:none;border-top:1px solid var(--line);background:#fff;padding:10px 24px 18px}
+.mobile-nav:not([hidden]){display:block}
+.mobile-nav a{display:flex;align-items:center;min-height:44px;font-size:15px;border-bottom:1px solid #f0f2f5;color:#24292f}
+.mobile-nav a:hover{color:var(--blue-d)}
+.mobile-nav .btn{width:100%;margin-top:12px;border-bottom:0}
+
+/* Hero */
+.hero{background:radial-gradient(900px 420px at 84% -8%,#e6f0ff 0%,rgba(230,240,255,0) 68%),linear-gradient(180deg,#f6faff 0%,#fff 72%);padding:64px 0 56px;border-bottom:1px solid #f0f3f8}
+.hero-grid{display:grid;grid-template-columns:1.06fr .94fr;gap:56px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--blue-d);background:#eaf2ff;border:1px solid #d2e2ff;border-radius:999px;padding:5px 12px}
+.eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--blue);display:inline-block}
+h1{font-size:clamp(34px,3.9vw,54px);line-height:1.18;font-weight:600;letter-spacing:-.025em;margin:20px 0 18px}
+h1 em{font-style:normal;color:var(--blue)}
+.lead{font-size:17px;line-height:1.75;color:var(--muted);max-width:560px;margin-bottom:28px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:34px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;border-top:1px solid #e5ebf3;padding-top:22px}
+.stats b{display:block;font-size:26px;line-height:1.2;font-weight:600;letter-spacing:-.02em}
+.stats span{display:block;font-size:13px;color:var(--muted);margin-top:4px;line-height:1.5}
+
+/* Demo */
+.demo{background:#fff;border:1px solid #dfe8f4;border-radius:14px;box-shadow:0 28px 60px -28px rgba(9,78,189,.28),0 2px 12px rgba(9,78,189,.05);overflow:hidden}
+.demo-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px;border-bottom:1px solid #eef2f7}
+.demo-head strong{font-size:15px;font-weight:600}
+.chip-sim{font-size:12px;color:var(--muted);background:#f2f5f9;border-radius:999px;padding:3px 10px;white-space:nowrap}
+.demo-scenes{display:flex;gap:6px;padding:10px 14px 0;flex-wrap:wrap}
+.demo-scenes button{border:1px solid #e2e8f1;background:#fff;color:var(--muted);font-size:13px;padding:5px 12px;border-radius:999px;min-height:32px}
+.demo-scenes button[aria-pressed=true]{background:#e9f1ff;border-color:#c5dafb;color:var(--blue-d);font-weight:600}
+.demo-map{position:relative;margin:10px 12px 0;border:1px solid #edf1f7;border-radius:10px;overflow:hidden;background:#eef4fc}
+.demo-map svg{display:block;width:100%;height:auto}
+.tag{position:absolute;right:10px;bottom:10px;background:#102748;color:#fff;font-size:13px;font-weight:600;border-radius:6px;padding:5px 10px}
+.demo-times{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:12px}
+.demo-times button{border:1px solid transparent;background:#f6f8fb;border-radius:8px;padding:7px 4px;min-height:56px;color:#334;display:flex;flex-direction:column;gap:1px;align-items:center;justify-content:center}
+.demo-times button b{font:600 14px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--ink)}
+.demo-times button span{font-size:12px;color:var(--muted);line-height:1.3;text-align:center}
+.demo-times button[aria-pressed=true]{background:#eef4ff;border-color:#bcd5fb}
+.demo-times button[aria-pressed=true] b{color:var(--blue-d)}
+.demo-foot{font-size:12px;color:#66707d;padding:0 14px 12px}
+
+/* Sections */
+.section{padding:80px 0}
+.section.gray{background:var(--bg)}
+.sec-head{max-width:760px;margin-bottom:36px}
+.sec-head h2{font-size:clamp(28px,3vw,40px);line-height:1.3;font-weight:600;letter-spacing:-.02em}
+.sec-head p{font-size:16px;color:var(--muted);margin-top:12px;line-height:1.75}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.tabs button{border:1px solid transparent;background:#f4f6fa;color:#4d5866;font-size:14px;font-weight:500;border-radius:8px;padding:8px 16px;min-height:36px}
+.tabs button[aria-pressed=true]{background:#e9f1ff;color:var(--blue-d);border-color:#c5dafb;font-weight:600}
+.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.pcard{border:1px solid var(--line);background:#fff;border-radius:12px;padding:24px;display:flex;flex-direction:column;transition:box-shadow .22s,border-color .22s,transform .22s}
+.pcard:hover{box-shadow:0 22px 44px -26px rgba(9,78,189,.28);border-color:#cfe0fa;transform:translateY(-2px)}
+.pcard[hidden]{display:none}
+.picon{display:inline-flex;align-items:center;justify-content:center;min-width:46px;height:40px;padding:0 10px;border-radius:10px;background:#eef4ff;color:var(--blue-d);font-size:14px;font-weight:700;letter-spacing:.02em;align-self:flex-start}
+.pcard h3{font-size:18px;font-weight:600;margin:16px 0 8px;line-height:1.45}
+.pcard p{font-size:14px;color:var(--muted);line-height:1.75;margin-bottom:14px;flex:1}
+.plink{font-size:14px;font-weight:500;color:var(--blue-d);display:inline-flex;align-items:center;min-height:44px;align-self:flex-start}
+.plink:hover{text-decoration:underline}
+
+.sol-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.sol-card{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .22s,transform .22s}
+.sol-card:hover{box-shadow:0 22px 44px -26px rgba(9,78,189,.28);transform:translateY(-2px)}
+.sol-art{height:168px;position:relative;overflow:hidden}
+.sol-art svg{width:100%;height:100%;display:block}
+.sol-body{padding:22px 24px 20px;display:flex;flex-direction:column;flex:1}
+.sol-body h3{font-size:19px;font-weight:600;margin-bottom:8px}
+.sol-body p{font-size:14px;color:var(--muted);line-height:1.75;margin-bottom:12px;flex:1}
+
+.verticals{margin-top:30px;padding-top:28px;border-top:1px solid #e2eaf6}
+.vhead{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:18px}
+.vhead h3{font-size:22px;font-weight:600;margin:10px 0 7px}
+.vhead p{font-size:14px;line-height:1.75;color:var(--muted);max-width:760px}
+.vgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.vcard{display:flex;flex-direction:column;gap:7px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 20px;text-decoration:none;color:var(--ink);transition:box-shadow .22s,transform .22s}
+.vcard:hover{box-shadow:0 22px 44px -26px rgba(9,78,189,.28);transform:translateY(-2px)}
+.vtop{display:flex;justify-content:space-between;gap:10px;font-size:11px;letter-spacing:.05em;color:#7b8798}
+.vtop span:last-child{color:var(--blue-d);font-weight:600;letter-spacing:0}
+.vcard strong{font-size:17px;line-height:1.45;font-weight:600}
+.vdesc{font-size:13px;line-height:1.7;color:var(--muted)}
+.vgo{margin-top:auto;padding-top:8px;font-size:13px;font-weight:600;color:var(--blue-d)}
+
+.dgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
+.dgroup{border:1px solid var(--line);border-radius:12px;padding:20px 24px;background:#fff}
+.dlabel{font-size:12px;font-weight:600;color:var(--blue-d);letter-spacing:.04em;margin-bottom:4px}
+.dgroup h3{font-size:18px;font-weight:600;margin-bottom:10px;line-height:1.45}
+.dgroup ul{list-style:none;margin:0;padding:0}
+.dgroup li{position:relative;padding-left:15px;font-size:14px;line-height:1.75;color:var(--muted);margin:5px 0}
+.dgroup li:before{content:"";position:absolute;left:0;top:.72em;width:5px;height:5px;border-radius:50%;background:var(--blue)}
+.dnote{font-size:13px;color:#66707d;margin-top:18px}
+
+/* Cooperation modes */
+.mgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.mcard{border:1px solid var(--line);background:#fff;border-radius:12px;padding:24px;display:flex;flex-direction:column}
+.mcard .mtag{display:inline-flex;align-self:flex-start;font-size:12px;font-weight:600;color:var(--blue-d);background:#eef4ff;border:1px solid #d6e4fc;border-radius:999px;padding:3px 10px;margin-bottom:12px}
+.mcard h3{font-size:18px;font-weight:600;margin-bottom:8px;line-height:1.45}
+.mcard p{font-size:14px;color:var(--muted);line-height:1.75;flex:1;margin-bottom:12px}
+.mlink{font-size:14px;font-weight:500;color:var(--blue-d);display:inline-flex;align-items:center;min-height:44px;align-self:flex-start}
+.mlink:hover{text-decoration:underline}
+.mcard.promo{background:linear-gradient(135deg,#0d3a86 0%,#1366ec 100%);border-color:transparent;color:#fff}
+.mcard.promo .mtag{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.28);color:#fff}
+.mcard.promo h3{color:#fff}
+.mcard.promo p{color:#f0f6ff}
+.promo-title{font-size:30px;font-weight:600;line-height:1.25;letter-spacing:-.02em;margin:2px 0 10px;color:#fff}
+.promo-title small{font-size:13px;font-weight:400;color:#f0f6ff}
+.promo-btn{background:#fff;color:var(--blue-d);margin-top:8px;box-shadow:0 16px 32px -18px rgba(0,0,0,.45);align-self:flex-start}
+.promo-btn:hover{background:#eef4ff;color:#083f9e}
+
+/* AI */
+.ai{background:linear-gradient(120deg,#0a2247 0%,#0d3a86 58%,#1259d4 100%);color:#fff;padding:76px 0}
+.ai-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.ai h2{font-size:clamp(28px,3vw,40px);line-height:1.3;font-weight:600;letter-spacing:-.02em;margin-bottom:14px}
+.ai p{color:#d3e1f7;font-size:16px;line-height:1.8;margin-bottom:20px;max-width:560px}
+.achips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.achips span{border:1px solid rgba(255,255,255,.24);background:rgba(255,255,255,.06);border-radius:999px;padding:5px 12px;font-size:13px;color:#e6f0ff}
+.ai-card{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:18px;box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
+.ai-card-head{display:flex;justify-content:space-between;font-size:12px;color:#eaf2ff;margin-bottom:10px}
+.ai-msg{background:#fff;color:#1f2733;border-radius:10px;padding:12px 14px;font-size:14px;line-height:1.65;box-shadow:0 8px 20px -12px rgba(0,0,0,.4)}
+.ai-msg small{display:block;font-size:11px;color:#66707d;margin-bottom:4px}
+.ai-result{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.ai-result span{font-size:12px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.18);color:#eaf2ff;border-radius:6px;padding:4px 9px}
+.ai-done{display:flex;align-items:center;gap:8px;font-size:13px;color:#d9f7e5;background:rgba(40,170,100,.18);border:1px solid rgba(120,230,170,.28);border-radius:8px;padding:9px 12px}
+.dot-ok{width:7px;height:7px;border-radius:50%;background:#52d68a;flex:none}
+.ai-note{font-size:11px;color:#eaf2ff;margin-top:10px}
+
+/* Deploy */
+.deploy-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.checklist{list-style:none;margin:22px 0 26px;padding:0}
+.checklist li{position:relative;padding-left:28px;font-size:15px;color:#3d4755;line-height:1.75;margin:10px 0}
+.checklist li:before{content:"✓";position:absolute;left:0;top:.32em;width:18px;height:18px;border-radius:50%;background:#e8f1ff;color:var(--blue-d);font-size:11px;line-height:18px;text-align:center;font-weight:700}
+.arch{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:0 24px 50px -30px rgba(9,78,189,.22)}
+.arch-head{font-size:13px;color:#6b7480;margin-bottom:12px;display:flex;justify-content:space-between;gap:12px}
+.layer{border:1px solid #e2e9f2;background:#f7f9fc;border-radius:9px;padding:10px 12px;display:flex;gap:12px;align-items:flex-start}
+.layer + .layer{margin-top:8px}
+.layer-label{font-size:12px;font-weight:600;color:var(--blue-d);white-space:nowrap;flex:none;padding-top:2px}
+.layer-items{display:flex;flex-wrap:wrap;gap:6px}
+.layer-items span{font-size:12px;color:#4d5866;background:#fff;border:1px solid #e3e9f1;border-radius:6px;padding:2px 8px}
+.layer.data{background:#f1faf5;border-color:#d6ecdf}
+.layer.data .layer-label{color:#18794e}
+.arch-foot{font-size:12px;color:#66707d;margin-top:12px}
+
+/* Simulator */
+.sim{padding:0 0 80px;background:#fff}
+.sim-band{background:linear-gradient(110deg,#eef5ff 0%,#e4efff 60%,#eaf3ff 100%);border:1px solid #d9e7fb;border-radius:16px;padding:34px 40px;display:flex;align-items:center;justify-content:space-between;gap:28px}
+.sim-band h3{font-size:24px;font-weight:600;margin-bottom:8px}
+.sim-band p{font-size:14px;color:var(--muted);line-height:1.75;max-width:720px}
+
+/* Contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.contact-list{margin-top:24px;display:flex;flex-direction:column;gap:8px}
+.contact-list a{display:inline-flex;flex-direction:column;align-items:flex-start;font-size:18px;font-weight:600;color:var(--ink);width:fit-content;min-height:44px;justify-content:center}
+.contact-list a:hover{color:var(--blue-d)}
+.contact-list small{font-size:12px;color:#66707d;font-weight:400}
+.form-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px;box-shadow:0 24px 50px -30px rgba(9,78,189,.2)}
+.form-card label{display:block;font-size:14px;font-weight:600;margin-bottom:8px}
+.form-card input,.form-card select,.form-card textarea{width:100%;border:1px solid #d7dfe9;border-radius:8px;padding:0 12px;background:#fff;font-size:16px;color:var(--ink);font-family:inherit}
+.form-card input,.form-card select{height:48px}
+.form-card textarea{min-height:88px;padding:10px 12px;line-height:1.6;resize:vertical}
+.form-card input:focus,.form-card select:focus,.form-card textarea:focus{outline:2px solid #9cc2ff;outline-offset:1px;border-color:#7aaef5}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.field{margin-bottom:12px}
+.form-intro{font-size:14px;color:var(--muted);margin:0 0 16px}
+.form-card input::placeholder,.form-card textarea::placeholder{color:#98a2b3}
+.form-card .btn{width:100%;margin-top:12px}
+.form-note{font-size:12px;color:#66707d;line-height:1.7;margin-top:14px}
+.form-fallback{display:inline-flex;align-items:center;min-height:44px;margin-top:4px;font-size:13px;color:var(--blue-d);text-decoration:underline}
+.form-fallback:hover{color:#0f5cd8}
+.form-status{font-size:14px;line-height:1.6;margin:10px 0 0}
+.form-status.success{color:#18794e}
+.form-status.error{color:#b42318}
+.hp-field{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.form-card .btn:disabled{opacity:.65;cursor:wait}
+
+/* Footer */
+.foot{background:#fff;border-top:1px solid var(--line)}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px;padding:48px 0 32px}
+.foot-brand p{font-size:13px;color:#66707d;line-height:1.75;margin-top:12px;max-width:340px}
+.foot h4{font-size:14px;font-weight:600;margin-bottom:10px}
+.foot-col a{display:block;font-size:13px;color:#5b6472;padding:5px 0;min-height:32px}
+.foot-col a:hover{color:var(--blue-d)}
+.foot-bottom{border-top:1px solid #eef2f7;padding:18px 0;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font-size:12px;color:#66707d}
+.foot-bottom a{color:#66707d}
+
+
+.eyebrow-light{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.28);color:#fff}
+.eyebrow-light i{background:#fff}
+.launch{background:#fff;padding:36px 0 0}
+.launch-card{display:grid;grid-template-columns:1.3fr .7fr;gap:32px;align-items:center;background:linear-gradient(115deg,#0b2247 0%,#0d3a86 55%,#1259d4 100%);border-radius:16px;padding:36px 40px;color:#fff;box-shadow:0 28px 60px -34px rgba(9,78,189,.55)}
+.launch-card h2{font-size:clamp(26px,2.8vw,36px);line-height:1.3;font-weight:600;letter-spacing:-.02em;margin:14px 0 10px;color:#fff}
+.launch-card p{font-size:15px;line-height:1.75;color:#d3e1f7;margin:0 0 18px;max-width:650px}
+.creds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 10px;margin-bottom:20px}
+.cred{display:flex;align-items:center;justify-content:space-between;gap:8px;min-width:0;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:8px;padding:8px 10px;font-size:12px;color:#eaf2ff}
+.cred span{font-weight:500;white-space:nowrap}
+.cred code{font:600 14px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;color:#fff;letter-spacing:.01em;white-space:nowrap}
+.launch-url{font:600 15px/1.55 ui-monospace,SFMono-Regular,Menlo,monospace;color:#fff;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:10px;padding:16px;word-break:break-all}
+.launch-note{font-size:12px;color:#eaf2ff;line-height:1.7;margin-top:12px}
+
+@media (max-width:1200px){
+  .brand-sub{display:none}
+}
+@media (max-width:1120px){
+  .head-phone{display:none}
+}
+@media (max-width:1180px){
+  .sol-grid{grid-template-columns:repeat(2,1fr)}
+  .vgrid{grid-template-columns:repeat(2,1fr)}
+  .vhead{align-items:flex-start;flex-direction:column;gap:8px}
+}
+@media (max-width:1100px){
+  .pgrid{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{gap:36px}
+  .brand-sub{display:none}
+}
+@media (max-width:1080px){
+  .nav,.head-phone{display:none}
+  .menu-btn{display:inline-flex}
+  .head-actions{gap:8px}
+  .head-actions .btn{display:none}
+  .mgrid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:900px){
+  .hero-grid,.ai-grid,.deploy-grid,.contact-grid{grid-template-columns:1fr;gap:32px}
+  .launch-card{grid-template-columns:1fr;gap:24px;padding:28px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .dgrid{grid-template-columns:1fr}
+  .sim-band{flex-direction:column;align-items:flex-start}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .hero{padding:40px 0 44px}
+  .section{padding:56px 0}
+  .ai{padding:56px 0}
+  .sim{padding:0 0 56px}
+}
+@media (max-width:600px){
+  .pgrid{grid-template-columns:1fr}
+  .container{width:min(1280px,100% - 32px)}
+  .mobile-nav{padding:10px 16px 18px}
+  .sim-band{padding:24px 20px}
+  .demo-head{padding:12px 14px}
+  .brand-name{font-size:20px}
+  .foot-grid{grid-template-columns:1fr}
+  .mgrid{grid-template-columns:1fr}
+  .sol-grid{grid-template-columns:1fr}
+  .vgrid{grid-template-columns:1fr}
+  .btn{padding:0 18px}
+  .launch{padding:24px 0 0}
+  .launch-card{padding:24px 20px}
+  .launch-url{font-size:13px}
+  .field-row{grid-template-columns:1fr}
+  .creds{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*:before,*:after{transition:none!important;animation:none!important}
+}
+
+
+.screens{background:radial-gradient(800px 380px at 86% 0%,#184ca8 0%,rgba(24,76,168,0) 68%),linear-gradient(150deg,#06152d 0%,#0b264d 58%,#0d356f 100%);color:#fff;padding:80px 0}
+.screen-kicker{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:600;letter-spacing:.08em;color:#9ec6ff}
+.screen-kicker:before{content:"";width:6px;height:6px;border-radius:50%;background:#6eb4ff}
+.screens h2{color:#fff;margin:12px 0}
+.screens-sub{color:#b9c8dd;font-size:16px;line-height:1.75;max-width:760px;margin-bottom:30px}
+.screen-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:20px;align-items:start}
+.screen-card{margin:0;border:1px solid rgba(255,255,255,.14);border-radius:14px;overflow:hidden;background:#0b1220;box-shadow:0 22px 50px rgba(0,0,0,.28)}
+.screen-card img{display:block;width:100%;height:auto}
+.screen-card figcaption{padding:14px 16px;font-size:13px;line-height:1.5;color:#b6c6dc;border-top:1px solid rgba(255,255,255,.08);background:rgba(3,10,22,.55)}
+.screens-cta{font-size:14px;margin-top:18px}
+.screens-cta a{color:#9dc5ff;text-decoration:underline}
+.screens-cta span{color:#567091;margin:0 8px}
+@media(max-width:800px){.screen-grid{grid-template-columns:1fr}}
+
+</style>
+<link href="assets/chat.css?v=1" rel="stylesheet"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "name": "OpenLBS", "alternateName": "OpenLBS LBS/GPS/Beidou बेस प्लेटफॉर्म", "url": "https://openlbs.zwlbs.com:8444/", "description": "एलबीएस बेस, जीपीएस बेस और बेइदौ बेस प्लेटफॉर्म सिस्टम इंटीग्रेटर्स, टर्मिनल निर्माताओं और उद्योग सॉफ्टवेयर विक्रेताओं पर लक्षित हैं, जो वास्तविक समय की निगरानी, ​​​​इंटरकॉम डिस्पैचिंग, आधिकारिक वाहन और अन्य परिदृश्यों को कवर करते हैं।"}, {"@type": "SoftwareApplication", "name": "OpenLBS इंटरनेट ऑफ व्हीकल्स बेस प्लेटफॉर्म", "applicationCategory": "BusinessApplication", "operatingSystem": "Web, Linux", "url": "https://openlbs.zwlbs.com:8444/", "description": "एक सिस्टम 318 प्रोटोकॉल से जुड़ा है, जो पोजिशनिंग, वीडियो, इंटरकॉम, अलार्म, वर्क ऑर्डर, अनुबंध और बिलिंग को कवर करता है और निजी तैनाती का समर्थन करता है।", "inLanguage": "hi-IN"}]}</script>
+<link href="assets/i18n.css" rel="stylesheet"/><link href="https://openlbs.zwlbs.com:8444/" hreflang="zh-CN" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/en/" hreflang="en-US" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/es/" hreflang="es-ES" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/hi/" hreflang="hi-IN" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ar/" hreflang="ar-SA" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/pt/" hreflang="pt-BR" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ru/" hreflang="ru-RU" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ja/" hreflang="ja-JP" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/de/" hreflang="de-DE" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/fr/" hreflang="fr-FR" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/" hreflang="x-default" rel="alternate"/><meta content="hi_IN" property="og:locale"/><script src="../assets/static-mirror.js"></script></head>
+<body>
+<a class="skip" href="#main">मुख्य सामग्री पर जाएँ</a>
+<header class="site-head">
+<div class="container head-in">
+<a aria-label="OpenLBS होम पेज" class="brand" href="#top">
+<svg aria-hidden="true" height="34" viewbox="0 0 32 36" width="30"><path d="M16 35Q1 23 1 15a15 15 0 1 1 30 0Q31 23 16 35" fill="#1366ec"></path><circle cx="16" cy="15" fill="#fff" r="8"></circle><circle cx="16" cy="15" fill="#09b9be" r="4"></circle></svg>
+<span class="brand-name">OpenLBS</span>
+<span class="brand-sub">एलबीएस / जीपीएस / बेइदौ बेस</span>
+</a>
+<nav aria-label="मुख्य नेविगेशन" class="nav">
+<a href="#product">क्षमताएँ</a>
+<a href="#demo-platform">डेमो</a>
+<a href="#cases">समाधान</a>
+<a href="insights/index.html">इनसाइट्स</a>
+<a href="#verticals">वर्टिकल</a>
+<a href="#modes">पार्टनर</a>
+<a href="#ai">एआई</a>
+<a href="#deploy">ऑन-प्रिमाइस</a>
+<a href="#talk">संपर्क</a>
+</nav>
+<div class="head-actions">
+<a class="head-phone" href="tel:4001515400">400-1515-400</a>
+<a class="btn btn-sm" href="https://voice.zwlbs.com:8433/" rel="noopener noreferrer" target="_blank">लॉगिन</a>
+<details class="lang-switch"><summary aria-label="Language: हिन्दी"><span aria-hidden="true" class="lang-globe">🌐</span><span class="lang-code">HI</span></summary><ul class="lang-menu"><li><a href="../" hreflang="zh-CN" lang="zh-CN">简体中文</a></li><li><a href="../en/" hreflang="en-US" lang="en-US">English</a></li><li><a href="../es/" hreflang="es-ES" lang="es-ES">Español</a></li><li><a aria-current="page" href="./" hreflang="hi-IN" lang="hi-IN">हिन्दी</a></li><li><a href="../ar/" hreflang="ar-SA" lang="ar-SA">العربية</a></li><li><a href="../pt/" hreflang="pt-BR" lang="pt-BR">Português</a></li><li><a href="../ru/" hreflang="ru-RU" lang="ru-RU">Русский</a></li><li><a href="../ja/" hreflang="ja-JP" lang="ja-JP">日本語</a></li><li><a href="../de/" hreflang="de-DE" lang="de-DE">Deutsch</a></li><li><a href="../fr/" hreflang="fr-FR" lang="fr-FR">Français</a></li></ul></details><button aria-controls="mobileNav" aria-expanded="false" aria-label="नेविगेशन मेनू खोलें" class="menu-btn" id="menuBtn" type="button">
+<svg aria-hidden="true" height="20" viewbox="0 0 20 20" width="20"><path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path></svg>
+</button>
+</div>
+</div>
+<nav aria-label="मोबाइल नेविगेशन" class="mobile-nav" hidden="" id="mobileNav">
+<a href="#product">क्षमताएँ</a>
+<a href="#demo-platform">डेमो</a>
+<a href="#cases">समाधान</a>
+<a href="insights/index.html">इनसाइट्स</a>
+<a href="#verticals">वर्टिकल</a>
+<a href="#modes">पार्टनर</a>
+<a href="#ai">एआई</a>
+<a href="#deploy">ऑन-प्रिमाइस</a>
+<a href="#talk">संपर्क</a>
+<a href="tel:4001515400">400-1515-400</a>
+<a class="btn" href="https://voice.zwlbs.com:8433/" rel="noopener noreferrer" target="_blank">लॉगिन</a>
+</nav>
+</header>
+<main id="main">
+<section class="hero" id="top">
+<div class="container hero-grid">
+<div class="hero-copy">
+<span class="eyebrow"><i></i>इंटरनेट ऑफ व्हीकल्स बेस प्लेटफॉर्म · एक पोर्ट 318 प्रोटोकॉल</span>
+<h1>OpenLBS <em>एक LBS बेस, GPS बेस और Beidou बेस प्लेटफॉर्म</em> है</h1>
+<p class="lead">GPS/Beidou वाहन की निगरानी से लेकर वर्क ऑर्डर सेटलमेंट तक, एक सिस्टम पूरी प्रक्रिया चलाता है: एक पोर्ट 318 प्रोटोकॉल से जुड़ा है, और वास्तविक समय की निगरानी, ​​वीडियो, अलार्म, वर्क ऑर्डर, स्पेयर पार्ट्स, अनुबंध और बिलिंग सभी एक सिस्टम में हैं; जीपीएस वाहन मॉनिटरिंग प्लेटफॉर्म, वीडियो मॉनिटरिंग प्लेटफॉर्म, पोजिशनिंग प्लेटफॉर्म और मॉनिटरिंग प्लेटफॉर्म जिसके बारे में ग्राहक अक्सर बात करते हैं, वे सभी इसी बेस पर चलते हैं। निजी परिनियोजन का समर्थन करता है और डेटा को आपके अपने सर्वर कक्ष और डेटाबेस में रखता है।</p>
+<div class="hero-cta">
+<a class="btn" href="https://voice.zwlbs.com:8433/" rel="noopener noreferrer" target="_blank">लॉगिन</a>
+<a class="btn btn-ghost" href="solutions/monitor.html">मॉनिटरिंग</a>
+</div>
+<div class="stats">
+<div><b>318</b><span>प्रोटोकॉल, एक पोर्ट एक्सेस</span></div>
+<div><b>16</b><span>व्यवसाय डोमेन, एक प्रणाली</span></div>
+<div><b>12</b><span>एआई एजेंट</span></div>
+<div><b>33</b><span>डिवाइस गियर सिम्युलेटर</span></div>
+</div>
+</div>
+<div class="hero-visual">
+<div class="demo" id="demo">
+<div class="demo-head">
+<strong id="demoTitle">कोल्ड चेन परिवहन · यात्रा कार्यक्रम की समीक्षा</strong>
+<span class="chip-sim">सिम्युलेटेड डेटा</span>
+</div>
+<div aria-label="व्यावसायिक परिदृश्य चुनें" class="demo-scenes" role="group">
+<button aria-pressed="true" data-scene="cold" type="button">कोल्ड चेन</button>
+<button aria-pressed="false" data-scene="fuel" type="button">निर्माण मशीनरी</button>
+<button aria-pressed="false" data-scene="fleet" type="button">काफिले</button>
+</div>
+<div class="demo-map">
+<svg aria-label="काल्पनिक पड़ोस मार्ग मानचित्र, डिवाइस की स्थिति देखने के लिए नीचे समय बिंदु का चयन करें" role="img" viewbox="0 0 600 310">
+<defs>
+<pattern height="94" id="blocks" patterntransform="rotate(-14)" patternunits="userSpaceOnUse" width="134">
+<rect fill="#fbfdff" height="94" width="134"></rect>
+<path d="M4 4h72v41H4zM80 4h48v41H80zM4 49h36v39H4zM44 49h84v39H44z" fill="#e0e9f6"></path>
+<path d="M8 9h57v20H8zM85 10h34v26H85zM49 56h56v23H49z" fill="#d6e2f3"></path>
+</pattern>
+<path d="M65 253L176 225Q184 223 182 215L169 163Q167 155 175 153L299 122L377 102Q386 100 389 110L406 177Q409 186 418 184L487 167Q496 164 493 154L474 80Q472 72 481 70L540 55" id="route"></path>
+</defs>
+<rect fill="url(#blocks)" height="310" width="600"></rect>
+<path d="M345 -10C278 55 401 154 288 211S228 277 160 330" fill="none" stroke="#b2d8fa" stroke-width="40"></path>
+<path d="M22 116l87-22 21 83-87 22zM424 247l112-28 12 48-112 28z" fill="#bce5d6"></path>
+<g fill="none" stroke="#fff" stroke-width="11">
+<path d="M-5 271L610 117M88 -20L180 345M410 -20L498 330M-30 201L620 35"></path>
+<use href="#route" stroke-width="13"></use>
+<use href="#route" stroke="#1366ec" stroke-width="7"></use>
+</g>
+<g fill="#fff" stroke="#0b57d0" stroke-width="5">
+<circle cx="65" cy="253" r="8"></circle><circle cx="299" cy="122" r="8"></circle><circle cx="540" cy="55" r="8"></circle>
+</g>
+<g fill="#425e80" font-size="16" font-weight="600">
+<text x="43" y="285">प्रस्थान बिंदू</text><text x="525" y="91">अंत</text>
+</g>
+<g id="pin" transform="translate(299 122)">
+<circle fill="#ff732e" opacity=".23" r="31"></circle>
+<circle fill="#ed600c" r="14" stroke="#fff" stroke-width="5"></circle>
+</g>
+</svg>
+<div aria-live="polite" class="tag" id="status">09:45 · 9.6°C</div>
+</div>
+<div aria-label="यात्रा का समय चुनें" class="demo-times" role="group">
+<button aria-pressed="false" data-time="0" type="button"><b>09:10</b><span>4.2°C</span></button>
+<button aria-pressed="true" data-time="1" type="button"><b>09:45</b><span>9.6°C</span></button>
+<button aria-pressed="false" data-time="2" type="button"><b>10:30</b><span>5.1°C</span></button>
+</div>
+<p class="demo-foot">संबंधित स्थिति और रीडिंग देखने के लिए दृश्य और समय बिंदु पर क्लिक करें; यह केवल इंटरैक्टिव उद्देश्यों के लिए है।</p>
+</div>
+</div>
+</div>
+</section>
+<section class="launch" id="demo-platform">
+<div class="container">
+<div class="launch-card">
+<div>
+<span class="eyebrow eyebrow-light"><i></i>लाइव डेमो</span>
+<h2>सीधे OpenLBS प्रदर्शन मंच में प्रवेश करें</h2>
+<p>वाहन निगरानी, ​​​​अलार्म हैंडलिंग, वर्क ऑर्डर और इंटरकॉम डिस्पैचिंग के वास्तविक संचालन को देखने के लिए लॉग इन करने के लिए संबंधित भूमिका खाते का चयन करें और योजना को संप्रेषित करने से पहले प्रक्रिया का अनुभव करें।</p>
+<div class="creds">
+<div class="cred"><span>प्लेटफार्म प्रशासक</span><code>13800138000 / 123456</code></div>
+<div class="cred"><span>ग्राहक सेवा</span><code>13800138001 / 123456</code></div>
+<div class="cred"><span>अभियंता</span><code>13800138003 / 123456</code></div>
+</div>
+<a class="btn btn-light" href="https://voice.zwlbs.com:8433/" rel="noopener noreferrer" target="_blank">प्लेटफ़ॉर्म पर सीधे लॉग इन करें↗</a>
+</div>
+<div>
+<div class="launch-url">https://voice.zwlbs.com:8433/</div>
+<p class="launch-note">डेमो वातावरण में, कृपया अनुभव की जाने वाली भूमिका के अनुसार एक खाता चुनें; कृपया वास्तविक उपकरण, वाहन प्रक्षेप पथ और व्यक्तिगत संवेदनशील डेटा दर्ज न करें।</p>
+</div>
+</div>
+</div>
+</section>
+<section class="section" id="product">
+<div class="container">
+<div class="sec-head">
+<h2>वाहनों का एक पुन: प्रयोज्य इंटरनेट आधार, पहुंच से लेकर निपटान तक सब कुछ कवर करता है</h2>
+<p>बाज़ार में इंटरनेट ऑफ़ व्हीकल प्लेटफ़ॉर्म या तो केवल कारों और व्यवसाय की परवाह करते हैं, लेकिन उन्हें कई अतिरिक्त सिस्टम खरीदने की भी आवश्यकता होती है, या वे केवल अपने स्वयं के टर्मिनलों को पहचानते हैं। OpenLBS एक पुन: प्रयोज्य कार नेटवर्किंग बेस में प्रोटोकॉल एक्सेस, वाहन निगरानी, ​​अलार्म, कार्य ऑर्डर, स्पेयर पार्ट्स, इन्वेंट्री, अनुबंध और बिलिंग को जोड़ता है।</p>
+<p>सिस्टम इंटीग्रेटर्स, टर्मिनल निर्माता और उद्योग सॉफ्टवेयर विक्रेता खरोंच से अंतर्निहित क्षमताओं का निर्माण किए बिना इस आधार पर अपने स्वयं के उद्योग समाधान प्रदान कर सकते हैं।</p>
+</div>
+<div aria-label="योग्यता श्रेणी के अनुसार फ़िल्टर करें" class="tabs" role="group">
+<button aria-pressed="true" data-filter="all" type="button">सभी</button>
+<button aria-pressed="false" data-filter="connect" type="button">पहुंच और निगरानी</button>
+<button aria-pressed="false" data-filter="schedule" type="button">शेड्यूलिंग और सहयोग</button>
+<button aria-pressed="false" data-filter="ops" type="button">संचालन एवं तैनाती</button>
+</div>
+<div class="pgrid" id="pgrid">
+<article class="pcard" data-cat="connect">
+<span class="picon">शिष्टाचार</span>
+<h3>318 प्रोटोकॉल, एक पोर्ट एक्सेस</h3>
+<p>मल्टी-ब्रांड टर्मिनलों तक एकीकृत तरीके से पहुंच और प्रबंधन किया जाता है; टर्मिनल डिफ़ॉल्ट रूप से स्वचालित पंजीकरण को अस्वीकार करते हैं और सुरक्षा को ध्यान में रखकर डिज़ाइन किए गए हैं।</p>
+<a class="plink" href="#details">क्षमताओं को समझें→</a>
+</article>
+<article class="pcard" data-cat="connect">
+<span class="picon">पद</span>
+<h3>असामान्यताएं स्वचालित रूप से चुनी जाती हैं और गंभीरता के आधार पर हल की जाती हैं</h3>
+<p>तेज़ गति, अचानक ब्रेक लगाना, कहाँ कितनी देर रुकना है, और लिंक का कौन सा भाग खो गया है, इसकी स्वचालित रूप से पहचान की जाती है, और आप एक क्लिक से सीधे उस क्षण तक जा सकते हैं; फ़्लीट ट्री को तीन स्तरों में विभाजित किया गया है: ऑनलाइन, ऑफ़लाइन और अनलोकेटेड।</p>
+<a class="plink" href="#details">क्षमताओं को समझें→</a>
+</article>
+<article class="pcard" data-cat="connect">
+<span class="picon">प्रक्षेपवक्र</span>
+<h3>प्रक्षेपवक्र प्लेबैक और तीन-वाहन सुपरपोजिशन की तुलना</h3>
+<p>ट्रैक प्लेबैक स्वचालित रूप से 5 प्रकार की विसंगतियों को चिह्नित करता है, और विसंगतियों, अलार्म और बाड़ को एक पैनोरमिक सूची में संयोजित किया जाता है; रियर-एंड टकराव की जिम्मेदारी निर्धारित करने और मार्गों को अनुकूलित करने के लिए 3 वाहनों के प्रक्षेप पथ को तीन रंगों में सुपरइम्पोज़ किया गया है।</p>
+<a class="plink" href="#details">क्षमताओं को समझें→</a>
+</article>
+<article class="pcard" data-cat="connect">
+<span class="picon">बाह्य उपकरणों</span>
+<h3>श्रेणी 15 सेंसर परिधीय</h3>
+<p>वाहन की वास्तविक स्थापना के अनुसार तेल की मात्रा, तापमान, आर्द्रता, आगे और पीछे का घुमाव, भार, टायर का दबाव, काम के घंटे, बैटरी आदि प्रदर्शित किए जाते हैं। यदि यह स्थापित नहीं है, तो ऐसा दिखावा न करें कि यह स्थापित है; कॉन्फ़िगरेशन का बैच वितरण समर्थित है।</p>
+<a class="plink" href="#details">क्षमताओं को समझें→</a>
+</article>
+<article class="pcard" data-cat="schedule">
+<span class="picon">वीडियो</span>
+<h3>जेटी/टी 1078 और जीबी/टी 28181 दोहरा चैनल</h3>
+<p>वाहन में वीडियो और राष्ट्रीय मानक वीडियो के दोहरे चैनल; फंसने पर स्वचालित गियर शिफ्टिंग, कोई काली स्क्रीन नहीं; वीडियो रिकॉर्डिंग की जांच दैनिक आधार पर वाहन की हार्ड ड्राइव पर की जाती है, और बैंडविड्थ और भंडारण लागत कैमरों की संख्या के साथ नहीं बढ़ती है।</p>
+<a class="plink" href="#details">क्षमताओं को समझें→</a>
+</article>
+<article class="pcard" data-cat="schedule">
+<span class="picon">इण्टरकॉम</span>
+<h3>क्लस्टर इंटरकॉम, मौजूदा उपकरणों का बैच एक्सेस</h3>
+<p>मौजूदा वॉकी-टॉकीज़ को एप्लिकेशन परत पर कोड की एक पंक्ति को बदलने और कार्यों को बनाए रखने के बिना, फ़ाइल को बदलकर एक्सेस किया जा सकता है; जबरन प्रविष्टि, निगरानी, ​​ध्वनि अधिकार प्रबंधन, एन्क्रिप्टेड रिले और रिकॉर्डिंग निशान।</p>
+<a class="plink" href="#details">क्षमताओं को समझें→</a>
+</article>
+<article class="pcard" data-cat="schedule">
+<span class="picon">कार्य - आदेश</span>
+<h3>एक क्लिक से वर्क ऑर्डर में अलार्म ट्रांसफर</h3>
+<p>अलार्म जेटी/टी 808, जेटी/टी 1078 और सु बियाओ को कवर करता है, और कोई भी नहीं छूटता। इसे एक-एक करके चालू और बंद किया जा सकता है और एक क्लिक से कार्य ऑर्डर में स्थानांतरित किया जा सकता है; कार्य ऑर्डर की पूरी प्रक्रिया की कल्पना की गई है और एआई बुद्धिमान प्रेषण उपलब्ध है।</p>
+<a class="plink" href="#details">क्षमताओं को समझें→</a>
+</article>
+<article class="pcard" data-cat="ops">
+<span class="picon">परिचालन</span>
+<h3>16 बिजनेस डोमेन, एक सिस्टम</h3>
+<p>कार्य ऑर्डर, ग्राहक, स्पेयर पार्ट्स, इन्वेंट्री, सिम कार्ड और बिलिंग को एक सेट में प्रबंधित किया जाता है, और एसएलए की स्वचालित रूप से गणना की जाती है, जिससे कई अलग-अलग सिस्टम खरीदने की आवश्यकता समाप्त हो जाती है।</p>
+<a class="plink" href="#details">क्षमताओं को समझें→</a>
+</article>
+<article class="pcard" data-cat="ops">
+<span class="picon">AI</span>
+<h3>DeepSeek 12 एआई एजेंट</h3>
+<p>एक वाक्य में एक ऑर्डर बनाएं, स्वचालित रूप से इकाइयां निकालें, ग्राहकों से मिलान करें, बुद्धिमान निर्णय लें, एक क्लिक के साथ एक ऑर्डर बनाएं और स्वचालित रूप से इसे स्थानांतरित करें; एजेंट ग्राहक सेवा, ऑर्डर प्रेषण, निदान, ज्ञान, सुरक्षा और विश्लेषण को कवर करता है।</p>
+<a class="plink" href="#ai">एआई क्षमताओं के बारे में जानें→</a>
+</article>
+<article class="pcard" data-cat="ops">
+<span class="picon">तैनात करना</span>
+<h3>इंट्रानेट का निजीकरण और पृथक किया जा सकता है।</h3>
+<p>भौतिक रूप से पृथक आंतरिक नेटवर्क में शून्य सार्वजनिक नेटवर्क अनुरोध हैं, और सभी बेस मैप टाइलें आंतरिक नेटवर्क सर्वर से आती हैं; Amap और OSM को कई स्रोतों से स्विच किया जा सकता है, और स्थानीय सड़क नेटवर्क की गति सीमा होती है।</p>
+<a class="plink" href="#deploy">सीखें कि कैसे तैनात करें →</a>
+</article>
+<article class="pcard" data-cat="ops">
+<span class="picon">सुरक्षा</span>
+<h3>11 भूमिकाएँ, 149 प्राधिकार अंक</h3>
+<p>ऑपरेशन के निशान और ऑडिट पूरे हो गए हैं; स्वचालित रूप से इंस्टॉल करने के लिए सर्वर आईपी और रूट पासवर्ड दर्ज करें, और पूरी प्रक्रिया का ऑडिट और पता लगाया जाता है।</p>
+<a class="plink" href="#details">क्षमताओं को समझें→</a>
+</article>
+<article class="pcard" data-cat="connect">
+<span class="picon">सिमुलेशन</span>
+<h3>टर्मिनल एमुलेटर के साथ आता है</h3>
+<p>33 उपकरण स्तरों और 9 व्यावसायिक परिदृश्यों को कवर करते हुए, यह जीबी/टी 28181 सिमुलेशन और तनाव परीक्षण इंजन का समर्थन करता है, और प्रदर्शन, संयुक्त डिबगिंग और स्वीकृति के पूरे लिंक को चलाया जा सकता है।</p>
+<a class="plink" href="#talk">टर्मिनल अनुकूलता जांचें→</a>
+</article>
+</div>
+<p class="dnote">उपरोक्त उत्पाद क्षमताओं का विवरण है. विशिष्ट संस्करण समर्थन दायरा, प्रदर्शन संकेतक और तैनाती की शर्तें परियोजना मूल्यांकन के अधीन हैं।</p>
+</div>
+</section>
+<section class="section gray" id="cases">
+<div class="container">
+<div class="sec-head">
+<h2>उद्योग समाधान</h2>
+<p>कोल्ड चेन, निर्माण मशीनरी, फोर्कलिफ्ट सुरक्षा, आधिकारिक वाहन, इंटरकॉम प्रेषण, ऊर्जा प्रबंधन और अन्य परिदृश्यों को कवर करते हुए, यह वाहन निगरानी, ​​प्रेषण सहयोग और संचालन निपटान को एक प्रणाली में रखता है; जो उप-विभाजित सिस्टम जुड़े हुए हैं उन्हें सीधे नीचे दर्ज किया जा सकता है।</p>
+</div>
+<div class="sol-grid">
+<article class="sol-card">
+<div class="sol-art">
+<svg aria-hidden="true" preserveaspectratio="xMidYMid slice" viewbox="0 0 360 168">
+<defs><lineargradient id="g-cold" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0b3b8f"></stop><stop offset="1" stop-color="#2f86ff"></stop></lineargradient></defs>
+<rect fill="url(#g-cold)" height="168" width="360"></rect>
+<path d="M16 128C86 100 146 148 216 112S310 96 348 62" fill="none" stroke="#7eb6ff" stroke-dasharray="3 10" stroke-linecap="round" stroke-width="2"></path>
+<g fill="none" opacity=".92" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M64 104V74a8 8 0 0116 0v30a15 15 0 11-16 0z"></path><path d="M72 82v26"></path>
+<rect height="52" rx="4" width="112" x="140" y="64"></rect><path d="M252 78h32l20 20v18h-52z"></path>
+<circle cx="168" cy="118" r="11"></circle><circle cx="286" cy="118" r="11"></circle>
+<path d="M140 94h112"></path><path d="M52 130h256"></path>
+</g>
+</svg>
+</div>
+<div class="sol-body">
+<h3>कोल्ड चेन परिवहन</h3>
+<p>सड़क के किस भाग में अत्यधिक तापमान हुआ? लोडिंग, अनलोडिंग और परिवहन अवधि की समीक्षा करने के लिए यात्रा प्रक्षेपवक्र के साथ तापमान रीडिंग की तुलना करें; जब ऑन-साइट प्रसंस्करण की आवश्यकता हो, तो अलार्म को सीधे कार्य ऑर्डर पर स्थानांतरित करें।</p>
+<a class="plink" href="?scene=cold#demo">तापमान के उदाहरण देखें →</a>
+</div>
+</article>
+<article class="sol-card">
+<div class="sol-art">
+<svg aria-hidden="true" preserveaspectratio="xMidYMid slice" viewbox="0 0 360 168">
+<defs><lineargradient id="g-fuel" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0e3f78"></stop><stop offset="1" stop-color="#1b83c9"></stop></lineargradient></defs>
+<rect fill="url(#g-fuel)" height="168" width="360"></rect>
+<g fill="none" opacity=".92" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M40 128h186v-30H40zM226 98h60l22 30H226z"></path>
+<circle cx="86" cy="128" r="14"></circle><circle cx="270" cy="128" r="14"></circle>
+<path d="M70 98l40-50 62 18-26 14"></path>
+<path d="M110 48l-10 36"></path>
+<path d="M172 66l20 8-6 22-22-6z" fill="rgba(255,255,255,.16)"></path>
+<path d="M18 146h324"></path>
+</g>
+</svg>
+</div>
+<div class="sol-body">
+<h3>निर्माण मशीनरी</h3>
+<p>क्या तेल का स्तर गिरने पर उपकरण चल रहा है? उपकरण के स्थान, काम के घंटे और तेल के स्तर की जाँच करें, और साइट पर समीक्षा के लिए इंजीनियरों को भेजें; जब सेंसर को बदलने की आवश्यकता होती है, तो स्पेयर पार्ट्स और इन्वेंट्री को एक साथ प्रबंधित किया जाता है।</p>
+<a class="plink" href="?scene=fuel#demo">तेल स्तर का उदाहरण देखें →</a>
+</div>
+</article>
+<article class="sol-card">
+<div class="sol-art">
+<svg aria-hidden="true" preserveaspectratio="xMidYMid slice" viewbox="0 0 360 168">
+<defs><lineargradient id="g-fleet" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#12305f"></stop><stop offset="1" stop-color="#3b6fe0"></stop></lineargradient></defs>
+<rect fill="url(#g-fleet)" height="168" width="360"></rect>
+<g fill="none" opacity=".95" stroke-linecap="round" stroke-linejoin="round">
+<path d="M24 126C84 86 124 116 174 76S264 56 328 34" stroke="#7ee0ff" stroke-width="3"></path>
+<path d="M30 96C90 56 140 92 190 62S270 44 336 70" stroke="#ffd37a" stroke-dasharray="4 8" stroke-width="3"></path>
+<path d="M34 140C94 108 150 138 204 102S286 86 340 100" stroke="#a9f0c0" stroke-dasharray="2 7" stroke-width="3"></path>
+<circle cx="73" cy="63" fill="#7ee0ff" r="6"></circle><circle cx="190" cy="62" fill="#ffd37a" r="6"></circle><circle cx="264" cy="114" fill="#a9f0c0" r="6"></circle>
+</g>
+</svg>
+</div>
+<div class="sol-body">
+<h3>बेड़ा प्रबंधन</h3>
+<p>गाड़ी कितनी देर तक कहां रुकी? ठहरने और खोई हुई संपर्क अवधि की जाँच करें, और संयुक्त रूप से ऑन-बोर्ड वीडियो की जाँच करें; डिलीवरी में देरी की समीक्षा के लिए डिस्पैचर क्लस्टर इंटरकॉम के माध्यम से ड्राइवर से संपर्क कर सकता है।</p>
+<a class="plink" href="?scene=fleet#demo">ठहरने के उदाहरण देखें →</a>
+</div>
+</article>
+<article class="sol-card">
+<div class="sol-art">
+<svg aria-hidden="true" preserveaspectratio="xMidYMid slice" viewbox="0 0 360 168">
+<defs><lineargradient id="g-forklift" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#7a4b00"></stop><stop offset="1" stop-color="#f0a11a"></stop></lineargradient></defs>
+<rect fill="url(#g-forklift)" height="168" width="360"></rect>
+<g fill="none" opacity=".94" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<rect height="42" rx="6" width="108" x="78" y="80"></rect>
+<path d="M112 80V56h38v24"></path>
+<path d="M186 80h20v50h-20"></path>
+<path d="M206 108h50M206 122h50"></path>
+<circle cx="106" cy="128" r="13"></circle><circle cx="168" cy="128" r="13"></circle>
+<rect fill="rgba(255,255,255,.15)" height="26" rx="3" width="32" x="224" y="86"></rect>
+<path d="M30 146h300" opacity=".65" stroke-width="2"></path>
+</g>
+</svg>
+</div>
+<div class="sol-body">
+<h3>फोर्कलिफ्ट सुरक्षा</h3>
+<p>क्या फोर्कलिफ्ट तेज़ गति से चल रही है, अचानक ब्रेक लगा रही है या लंबे समय तक रुक रही है? असामान्यताओं की समीक्षा करने के लिए स्थान, वाहन वीडियो और फोर्कलिफ्ट मॉड्यूल को मिलाकर, यदि समस्याएं पाई जाती हैं, तो उन्हें एक क्लिक के साथ कार्य आदेशों में स्थानांतरित किया जा सकता है।</p>
+<a class="plink" href="solutions/forklift.html">फोर्कलिफ्ट सुरक्षा योजना देखें→</a>
+</div>
+</article>
+<article class="sol-card">
+<div class="sol-art">
+<svg aria-hidden="true" preserveaspectratio="xMidYMid slice" viewbox="0 0 360 168">
+<defs><lineargradient id="g-official" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#1d355f"></stop><stop offset="1" stop-color="#4f6fe0"></stop></lineargradient></defs>
+<rect fill="url(#g-official)" height="168" width="360"></rect>
+<path d="M76 64c34-24 62 2 92-14s36-20 68-8" fill="none" stroke="#9db9ff" stroke-dasharray="4 8" stroke-linecap="round" stroke-width="2.5"></path>
+<g fill="none" opacity=".94" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<rect height="36" rx="9" width="120" x="92" y="78"></rect>
+<path d="M112 78l20-24h42l22 24"></path>
+<circle cx="130" cy="120" r="12"></circle><circle cx="232" cy="120" r="12"></circle>
+<path d="M52 144h256" opacity=".65" stroke-width="2"></path>
+<path d="M306 52c-8 0-14 6-14 14 0 10 14 23 14 23s14-13 14-23c0-8-6-14-14-14z" fill="rgba(255,255,255,.16)"></path>
+</g>
+</svg>
+</div>
+<div class="sol-body">
+<h3>आधिकारिक कार</h3>
+<p>वाहन कहां गया, कितनी देर रुका और क्या कोई असामान्यताएं थीं? वाहन यात्रा कार्यक्रम की जांच करने के लिए स्थिति, ट्रैक प्लेबैक और अलार्म सूची का संयोजन, और आवश्यक होने पर अनुवर्ती कार्रवाई के लिए कार्य आदेश स्थानांतरित करना।</p>
+<a class="plink" href="solutions/official.html">आधिकारिक कार योजनाएँ देखें→</a>
+</div>
+</article>
+<article class="sol-card">
+<div class="sol-art">
+<svg aria-hidden="true" preserveaspectratio="xMidYMid slice" viewbox="0 0 360 168">
+<defs><lineargradient id="g-ptt" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0b3f52"></stop><stop offset="1" stop-color="#1286a0"></stop></lineargradient></defs>
+<rect fill="url(#g-ptt)" height="168" width="360"></rect>
+<g fill="none" opacity=".94" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M108 58c-18 22-18 50 0 72M82 46c-28 30-28 68 0 96"></path>
+<path d="M252 58c18 22 18 50 0 72M278 46c28 30 28 68 0 96"></path>
+<rect height="74" rx="9" width="72" x="144" y="62"></rect>
+<circle cx="166" cy="88" r="9"></circle>
+<path d="M184 82h20M184 96h14"></path>
+<path d="M160 120h40"></path>
+</g>
+</svg>
+</div>
+<div class="sol-body">
+<h3>इंटरकॉम प्रेषण</h3>
+<p>फ्रंट-लाइन इंटरकॉम पीटीटी डिस्पैचर डेस्कटॉप के साथ सहयोग करता है; मौजूदा इंटरकॉम को एक फ़ाइल को बदलकर, जबरन प्रविष्टि, निगरानी, ​​आवाज प्रबंधन, एन्क्रिप्टेड रिले, एआई शोर में कमी और रिकॉर्डिंग ट्रेस का समर्थन करके एक्सेस किया जा सकता है।</p>
+<a class="plink" href="solutions/ptt.html">इंटरकॉम शेड्यूलिंग योजना देखें →</a>
+</div>
+</article>
+<article class="sol-card">
+<div class="sol-art">
+<svg aria-hidden="true" preserveaspectratio="xMidYMid slice" viewbox="0 0 360 168">
+<defs><lineargradient id="g-energy" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0b3b2d"></stop><stop offset="1" stop-color="#1f9b6a"></stop></lineargradient></defs>
+<rect fill="url(#g-energy)" height="168" width="360"></rect>
+<g fill="none" opacity=".94" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<rect height="76" rx="11" width="126" x="116" y="56"></rect>
+<path d="M242 78h18v32h-18"></path>
+<path d="M168 66l-28 38h26l-10 28 36-44h-26z" fill="rgba(255,255,255,.2)"></path>
+<path d="M52 148h256" opacity=".65" stroke-width="2"></path>
+</g>
+</svg>
+</div>
+<div class="sol-body">
+<h3>ऊर्जा प्रबंधन</h3>
+<p>वाहन की वास्तविक स्थापना के अनुसार ईंधन की मात्रा, बिजली और काम के घंटे एकत्र किए जाते हैं, और स्थान और परिचालन अवधि के साथ देखा जाता है; कार्य ऑर्डर स्थानांतरित करने के लिए ऑन-साइट सत्यापन आवश्यक है।</p>
+<a class="plink" href="solutions/energy.html">ऊर्जा प्रबंधन विकल्प देखें →</a>
+</div>
+</article>
+<article class="sol-card">
+<div class="sol-art">
+<svg aria-hidden="true" preserveaspectratio="xMidYMid slice" viewbox="0 0 360 168">
+<defs><lineargradient id="g-cta" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f2f7ff"></stop><stop offset="1" stop-color="#dfeeff"></stop></lineargradient></defs>
+<rect fill="url(#g-cta)" height="168" width="360"></rect>
+<g fill="none" opacity=".58" stroke="#1366ec" stroke-linecap="round" stroke-width="3">
+<circle cx="180" cy="84" r="40"></circle>
+<path d="M180 62v44M158 84h44"></path>
+<path d="M62 54h38M81 35v38M262 114h28M276 100v28"></path>
+<path d="M68 126c28-18 44 12 72-4M246 42c-28-18-44 12-72-4" stroke-dasharray="3 8"></path>
+</g>
+</svg>
+</div>
+<div class="sol-body">
+<h3>अनुकूलित उद्योग समाधान की आवश्यकता है?</h3>
+<p>पहुंच के दायरे, वितरण पद्धति और चक्र का मूल्यांकन करने के लिए हमें अपनी टर्मिनल सूची, व्यावसायिक प्रक्रियाएं और मौजूदा सिस्टम भेजें।</p>
+<a class="plink" href="#talk">परामर्श योजना मूल्यांकन→</a>
+</div>
+</article>
+</div>
+<div class="verticals" id="verticals">
+<div class="vhead">
+<div>
+<span class="eyebrow"><i></i>उपखंड प्रणाली तक सीधी पहुंच</span>
+<h3>चार जुड़े हुए उपखंड सिस्टम</h3>
+<p>फोर्कलिफ्ट सुरक्षा, कोल्ड चेन परिवहन, ऊर्जा प्रबंधन, सुरक्षा हेलमेट। संबंधित सिस्टम के वास्तविक इंटरफ़ेस में प्रवेश करने के लिए वर्तमान पृष्ठ पर क्लिक करें, और आधिकारिक वेबसाइट पर लौटने के लिए ब्राउज़र का रिटर्न बटन दबाएँ; क्षमताओं और वितरण सीमाओं की तुलना की सुविधा के लिए आधिकारिक वेबसाइट योजना पृष्ठ को बरकरार रखा जाएगा।</p>
+</div>
+<a class="plink" href="#details">योग्यता के दस पहलू देखें→</a>
+</div>
+<div class="vgrid">
+<a class="vcard" href="https://voice.zwlbs.com:8433/solutions/forklift#overview"><span class="vtop"><span>वर्टिकल 01</span> <span>फोर्कलिफ्ट सुरक्षा</span></span> <strong>प्रत्येक फोर्कलिफ्ट और प्रत्येक ऑपरेशन की एक सुरक्षा सीमा होती है।</strong> <span class="vdesc">फोर्कलिफ्ट लेजर, वास्तविक समय अलार्म, चालक व्यवहार और संचालन क्षेत्र</span> <span class="vgo">फोर्कलिफ्ट सुरक्षा प्रणाली में प्रवेश करते हैं →</span></a>
+<a class="vcard" href="https://voice.zwlbs.com:8433/solutions/cold-chain#overview"><span class="vtop"><span>वर्टिकल 02</span> <span>कोल्ड चेन परिवहन के</span> प्रत्येक डिग्री में</span> <strong>तापमान और</strong> <span class="vdesc">आर्द्रता, कोल्ड मशीन की स्थिति, अधिक तापमान अलार्म और</span> <span class="vgo">कोल्ड चेन परिवहन प्रणाली में प्रवेश करने वाले इलेक्ट्रॉनिक तापमान नियंत्रण आदेश होते हैं →</span></a>
+<a class="vcard" href="https://voice.zwlbs.com:8433/solutions/energy#overview"><span class="vtop"><span>वर्टिकल 03</span> <span>ऊर्जा प्रबंधन</span></span> <strong>प्रत्येक लीटर तेल और प्रत्येक किलोवाट घंटे बिजली की गणना</strong> <span class="vdesc">तेल, बिजली, काम के घंटे, लागत और कार्य आदेशों</span> के ऑडिट योग्य खाते में की जाती है <span class="vgo">और ऊर्जा प्रबंधन प्रणाली में दर्ज की जाती है →</span></a>
+<a class="vcard" href="https://voice.zwlbs.com:8433/solutions/safety-helmet#overview"><span class="vtop"><span>वर्टिकल 04</span> <span>सुरक्षा हेलमेट</span></span> <strong>प्रत्येक सुरक्षा हेलमेट और प्रत्येक अलार्म एक सुरक्षा श्रृंखला में शामिल हैं।</strong> <span class="vdesc">मानव टोपी बांधना, ऑनलाइन पहनना, एसओएस और टीम शेड्यूलिंग</span> <span class="vgo">सुरक्षा हेलमेट प्रणाली में प्रवेश करते हैं →</span></a>
+</div>
+</div>
+</div>
+</section>
+<section class="screens" id="interface">
+<div class="container">
+<span class="screen-kicker">वास्तविक कार्यात्मक इंटरफ़ेस</span>
+<h2>आइए पहले इंटरफ़ेस देखें, फिर प्रोजेक्ट के बारे में बात करें</h2>
+<p class="screens-sub">प्रदर्शन परिवेश के वास्तविक शॉट्स: बड़ी ऑपरेशन मॉनिटरिंग स्क्रीन और अलार्म प्रोसेसिंग कतार। कुछ प्रदर्शन लोगो को असंवेदनशील बना दिया गया है, और वास्तविक इंटरफ़ेस प्रदर्शन मंच के अधीन होगा।</p>
+<div class="screen-grid">
+<figure class="screen-card"><img alt="OpenLBS बड़ी ऑपरेशन मॉनिटरिंग स्क्रीन ऑनलाइन दर, माइलेज, अलार्म और रुझान प्रदर्शित करती है" height="1000" loading="lazy" src="images/screens/monitor-dashboard.webp" width="1600"/><figcaption>ऑपरेशन मॉनिटरिंग बड़ी स्क्रीन: ऑनलाइन दर, माइलेज, अलार्म और रुझान</figcaption></figure>
+<figure class="screen-card"><img alt="OpenLBS अलार्म केंद्र, अलार्म कतार और स्थान मानचित्र प्रदर्शित करता है" height="1000" loading="lazy" src="images/screens/alarm-center.webp" width="1600"/><figcaption>अलार्म केंद्र: अलार्म कतार, स्थान और निपटान समय सीमा</figcaption></figure>
+</div>
+<p class="screens-cta"><a href="https://voice.zwlbs.com:8433/" rel="noopener noreferrer" target="_blank">संपूर्ण इंटरफ़ेस देखने के लिए सीधे प्लेटफ़ॉर्म पर लॉग इन करें ↗</a> <span>·</span> <a href="solutions/monitor.html">वास्तविक समय निगरानी प्लेटफ़ॉर्म विशेष विषय देखें →</a></p>
+</div>
+</section>
+<section class="section" id="details">
+<div class="container">
+<div class="sec-head">
+<h2>स्थिति से लेकर निपटान तक, आइटम दर आइटम विवरण देखें</h2>
+<p>दस क्षमता पहलुओं में वाहन, उपकरण, वीडियो, इंटरकॉम, मानचित्र, मल्टी-टर्मिनल, संचालन, एआई, सुरक्षा और स्वीकृति शामिल हैं।</p>
+</div>
+<div class="dgrid">
+<article class="dgroup">
+<div class="dlabel">पोजिशनिंग / "कार कहाँ है" से अधिक</div>
+<h3>असामान्यताएं स्वचालित रूप से चुनी जाती हैं, और आप एक क्लिक से सीधे उस क्षण तक जा सकते हैं।</h3>
+<ul>
+<li>तेज़ गति, अचानक ब्रेक लगाना, आप कहाँ कितनी देर तक रुके, और सड़क के किस हिस्से से संपर्क टूट गया, यह स्वचालित रूप से चुना जाता है और गंभीरता के अनुसार क्रमबद्ध किया जाता है। घटना के क्षण पर सीधे जाने के लिए क्लिक करें।</li>
+<li>फ़्लीट ट्री को तीन स्तरों में विभाजित किया गया है: ऑनलाइन, ऑफ़लाइन और अनलोकेटेड। खोए हुए और अज्ञात को स्पष्ट रूप से पहचाना जा सकता है।</li>
+<li>ट्रैक प्लेबैक स्वचालित रूप से 5 प्रकार की विसंगतियों को चिह्नित करता है, और विसंगतियों, अलार्म और बाड़ को एक पैनोरमिक सूची में संयोजित किया जाता है।</li>
+<li>तीन वाहन प्रक्षेपवक्रों के तीन-रंग सुपरपोजिशन और कंट्रास्ट का उपयोग रियर-एंड टकरावों की जिम्मेदारी निर्धारित करने और मार्गों को अनुकूलित करने के लिए किया जाता है।</li>
+<li>अलार्म जेटी/टी 808, जेटी/टी 1078 और सु बियाओ को कवर करता है, जिनमें से सभी छूटे नहीं हैं, और इन्हें एक-एक करके चालू और बंद किया जा सकता है और एक क्लिक के साथ कार्य ऑर्डर में स्थानांतरित किया जा सकता है।</li>
+<li>कोल्ड चेन, नई ऊर्जा, फोर्कलिफ्ट और ड्राइवर वर्टिकल मॉड्यूल सिस्टम पर कूदने के बिना सीधे कार्यक्षेत्र पर स्थापित किए जाते हैं।</li>
+</ul>
+</article>
+<article class="dgroup">
+<div class="dlabel">सेंसर / स्थापित होने पर क्या देखना है</div>
+<h3>वाहन की वास्तविक स्थापना के अनुसार प्रदर्शित किया गया है, इसका दिखावा न करें</h3>
+<ul>
+<li>तेल की मात्रा, तापमान, आर्द्रता, आगे और पीछे का घुमाव, भार, टायर का दबाव, काम के घंटे, बिजली आदि सहित 15 प्रकार के परिधीय उपकरण हैं।</li>
+<li>इस कार पर वास्तव में स्थापित बाह्य उपकरणों को प्रदर्शित किया गया है, और जो स्थापित नहीं हैं उन्हें प्रदर्शित नहीं किया गया है।</li>
+<li>बाएं कॉलम में एक कार का चयन करें और दाएं कॉलम में बाह्य उपकरणों को कॉन्फ़िगर करें, सभी एक ही स्क्रीन पर।</li>
+<li>परिधीय कॉन्फ़िगरेशन के समान सेट की बैच डिलीवरी का समर्थन करता है।</li>
+</ul>
+</article>
+<article class="dgroup">
+<div class="dlabel">वीडियो/चित्र देखने के लिए क्लिक करें</div>
+<h3>दोहरी चैनल वीडियो, कोई काली स्क्रीन नहीं</h3>
+<ul>
+<li>जेटी/टी 1078 वाहन वीडियो और जीबी/टी 28181 राष्ट्रीय मानक वीडियो दोहरे चैनल।</li>
+<li>फंसने पर स्वचालित गियर शिफ्टिंग, कोई काली स्क्रीन नहीं; पहला फ़्रेम वार्म-अप 1 सेकंड के स्तर पर पहुंच गया।</li>
+<li>वाहन की हार्ड ड्राइव पर दैनिक आधार पर वीडियो रिकॉर्डिंग की जाँच की जाती है, और कैमरों की संख्या के साथ बैंडविड्थ और भंडारण लागत में वृद्धि नहीं होती है।</li>
+</ul>
+</article>
+<article class="dgroup">
+<div class="dlabel">इंटरकॉम/ चिल्ला सकता है और मौजूदा मशीनों से भी जुड़ सकता है</div>
+<h3>फ़ाइल बदलें और मौजूदा इंटरकॉम को सर्वर से कनेक्ट करें</h3>
+<ul>
+<li>जिन ग्राहकों के पास पहले से ही वॉकी-टॉकी है, वे एप्लिकेशन परत पर कोड की एक भी पंक्ति बदले बिना और कार्यक्षमता बनाए रखते हुए, फ़ाइल को बदलकर इसे एक्सेस कर सकते हैं।</li>
+<li>डिस्पैच कंसोल जबरन प्रविष्टि, निगरानी, ​​आवाज प्रबंधन, एन्क्रिप्टेड रिले, वॉयसप्रिंट पहचान, एआई शोर में कमी और रिकॉर्डिंग निशान का समर्थन करता है।</li>
+</ul>
+</article>
+<article class="dgroup">
+<div class="dlabel">मानचित्र/इंट्रानेट का भी उपयोग किया जा सकता है</div>
+<h3>शून्य सार्वजनिक नेटवर्क अनुरोधों के साथ भौतिक रूप से पृथक इंट्रानेट</h3>
+<ul>
+<li>सभी आधार मानचित्र टाइलें इंट्रानेट सर्वर से आती हैं, इसलिए आप इंट्रानेट से अलग होने पर भी मानचित्र देख सकते हैं।</li>
+<li>प्रारंभिक स्क्रीन एक 3डी डिजिटल ट्विन है जो "अंतरिक्ष से आयोजन स्थल तक गिरती है"।</li>
+<li>AutoNavi और OSM कई स्रोतों से उपलब्ध हैं, स्थानीय सड़क नेटवर्क की गति सीमाएँ हैं, और बेस स्टेशन लाइब्रेरी 60 देशों को कवर करती है।</li>
+</ul>
+</article>
+<article class="dgroup">
+<div class="dlabel">मल्टी-पोर्ट प्रवेश/सात-पोर्ट प्रणाली</div>
+<h3>प्रत्येक भूमिका का अपना प्रवेश द्वार होता है</h3>
+<ul>
+<li>बेड़े के मालिकों के लिए मॉनिटरिंग ऐप, फ्रंटलाइन स्टाफ के लिए इंटरकॉम पीटीटी और डिस्पैच डेस्क के लिए डेस्कटॉप प्रोग्राम।</li>
+<li>कुल मिलाकर सात टर्मिनल हैं, जिनमें इंजीनियर का ऑन-साइट ऐप और प्रशासक का मोबाइल निर्णय लेना शामिल है, सभी एक ही सिस्टम साझा करते हैं।</li>
+</ul>
+</article>
+<article class="dgroup">
+<div class="dlabel">ऑपरेशन सेंटर / 16 बिजनेस डोमेन</div>
+<h3>वाहनों और व्यापार का इंटरनेट एक प्रणाली है</h3>
+<ul>
+<li>संपूर्ण कार्य ऑर्डर प्रक्रिया की कल्पना की जाती है, और ग्राहकों, स्पेयर पार्ट्स, इन्वेंट्री, सिम कार्ड और बिलिंग को एक सेट में प्रबंधित किया जाता है।</li>
+<li>एआई समझदारी से ऑर्डर भेजता है और स्वचालित रूप से एसएलए की गणना करता है, जिससे कई अतिरिक्त सिस्टम खरीदने की आवश्यकता समाप्त हो जाती है।</li>
+</ul>
+</article>
+<article class="dgroup">
+<div class="dlabel">AI/DeepSeek 12 एजेंट</div>
+<h3>एक वाक्य में एक ऑर्डर बनाएं और इसे स्वचालित रूप से स्थानांतरित करें</h3>
+<ul>
+<li>"झांग सैन 138****5678 फोर्कलिफ्ट शुरू नहीं हो सकती, आपातकालीन स्थिति" दर्ज करें, स्वचालित रूप से संस्थाओं को निकालें, ग्राहकों से मिलान करें, बुद्धिमान निर्णय लें, एक क्लिक से ऑर्डर बनाएं और स्वचालित रूप से उन्हें स्थानांतरित करें।</li>
+<li>12 एआई एजेंट ग्राहक सेवा, ऑर्डर प्रेषण, निदान, ज्ञान, सुरक्षा और विश्लेषण को कवर करते हैं।</li>
+</ul>
+</article>
+<article class="dgroup">
+<div class="dlabel">सुरक्षा और तैनाती/डेटा आपके अपने हाथ में है</div>
+<h3>अपना सर्वर कक्ष, अपना डेटाबेस</h3>
+<ul>
+<li>डेटा उसके अपने सर्वर कक्ष और डेटाबेस में है और किसी तीसरे पक्ष के सर्वर द्वारा नियंत्रित नहीं किया जाता है।</li>
+<li>11 भूमिकाएँ, 149 प्राधिकार बिंदु, संपूर्ण ऑपरेशन निशान और ऑडिट।</li>
+<li>टर्मिनल डिफ़ॉल्ट रूप से स्वचालित पंजीकरण को अस्वीकार कर देता है; यह सर्वर आईपी और रूट पासवर्ड दर्ज करके स्वचालित इंस्टॉलेशन का समर्थन करता है, जिससे पूरी प्रक्रिया के निशान ऑडिट हो जाते हैं।</li>
+</ul>
+</article>
+<article class="dgroup">
+<div class="dlabel">स्वीकृति / अपना स्वयं का टर्मिनल एमुलेटर लाएँ</div>
+<h3>वास्तविक मशीन के बिना भी, आप पहले पूरे लिंक को चला सकते हैं</h3>
+<ul>
+<li>33 उपकरण स्तर और 9 व्यावसायिक परिदृश्यों को कवर करना।</li>
+<li>जीबी/टी 28181 सिमुलेशन और तनाव परीक्षण इंजन का समर्थन करता है, और प्रदर्शन, संयुक्त डिबगिंग और स्वीकृति के पूरे लिंक को चलाया जा सकता है।</li>
+</ul>
+</article>
+</div>
+<p class="dnote">उपरोक्त उत्पाद क्षमताओं का विवरण है. विशिष्ट संस्करण समर्थन दायरा, प्रदर्शन संकेतक और तैनाती की शर्तें परियोजना मूल्यांकन के अधीन हैं।</p>
+</div>
+</section>
+<section class="section gray" id="modes">
+<div class="container">
+<div class="sec-head">
+<h2>सहयोग के पाँच तरीके, वह स्टार्टअप पथ चुनें जो आपके लिए उपयुक्त हो</h2>
+<p>चाहे आप इसे अपने सर्वर कक्ष में तैनात करें, अपना खुद का ब्रांड बनाएं, या प्लेटफ़ॉर्म और हार्डवेयर को एक साथ वितरित करें, एक संबंधित मॉडल है। विशिष्ट दायरे, वितरण पद्धति और योजना की पुष्टि परियोजना-दर-परियोजना के आधार पर की जाती है। <a class="plink" href="solutions/partner.html">चैनल पार्टनर सहयोग देखें→</a></p>
+</div>
+<div class="mgrid">
+<article class="mcard">
+<span class="mtag">तैनात करना</span>
+<h3>ऑन-प्रिमाइस</h3>
+<p>ग्राहक के अपने सर्वर कक्ष और डेटाबेस में तैनात, यह इंट्रानेट के भौतिक अलगाव का समर्थन करता है, और डेटा स्वायत्त रूप से नियंत्रणीय है; इसे सर्वर आईपी और रूट पासवर्ड दर्ज करके स्वचालित रूप से इंस्टॉल किया जा सकता है।</p>
+<a class="mlink" href="?scene=private#talk">निजीकरण परिनियोजन पर परामर्श →</a>
+</article>
+<article class="mcard">
+<span class="mtag">सोर्स कोड</span>
+<h3>स्रोत कोड लाइसेंसिंग</h3>
+<p>स्व-स्वामित्व वाली परियोजनाओं के द्वितीयक विकास और दीर्घकालिक रखरखाव के लिए मानकीकृत उत्पादों के लिए स्रोत कोड प्राधिकरण प्रदान करें; प्राधिकरण का दायरा, परियोजनाओं की संख्या और पुनर्वितरण प्रतिबंध अनुबंध के अधीन हैं।</p>
+<a class="mlink" href="?scene=oem#talk">स्रोत कोड प्राधिकरण से परामर्श लें →</a>
+</article>
+<article class="mcard">
+<span class="mtag">ब्रांड</span>
+<h3>OEM सहयोग</h3>
+<p>भागीदार का ब्रांड उसके स्वयं के उत्पादों या प्लेटफ़ॉर्म में एकीकृत होता है, और भागीदार इसे ग्राहकों तक वितरित करता है; ब्रांड, प्राधिकरण और व्यापार साझाकरण समझौते में निर्धारित हैं।</p>
+<a class="mlink" href="?scene=oem#talk">OEM सहयोग से परामर्श लें →</a>
+</article>
+<article class="mcard">
+<span class="mtag">पसंद के अनुसार निर्मित</span>
+<h3>परियोजना कस्टम विकास</h3>
+<p>उद्योग प्रक्रियाओं के आसपास मॉड्यूल अनुकूलन, इंटरफ़ेस डॉकिंग और ऑन-साइट प्रक्रिया कॉन्फ़िगरेशन को पूरा करें, और दायरे और निर्माण अवधि के आधार पर व्यक्तिगत मूल्यांकन करें।</p>
+<a class="mlink" href="?scene=custom#talk">परामर्श परियोजना अनुकूलन→</a>
+</article>
+<article class="mcard">
+<span class="mtag">सॉफ्टवेयर और हार्डवेयर</span>
+<h3>सॉफ्टवेयर और हार्डवेयर एकीकरण</h3>
+<p>प्लेटफ़ॉर्म, टर्मिनल, सेंसर और अन्य हार्डवेयर को एक टुकड़े में वितरित और संयुक्त रूप से डीबग किया जाता है, जिससे ग्राहकों को इसे स्वयं इकट्ठा करने की आवश्यकता कम हो जाती है; हार्डवेयर और सॉफ़्टवेयर लागत अलग-अलग सूचीबद्ध हैं।</p>
+<a class="mlink" href="?scene=hw#talk">सॉफ़्टवेयर और हार्डवेयर समाधानों से परामर्श लें →</a>
+</article>
+<article class="mcard promo">
+<span class="mtag">हल्का बूट</span>
+<h3>पहले एक परिदृश्य से गुजरें, और फिर अधिक व्यावसायिक डोमेन तक विस्तार करें</h3>
+<div class="promo-title">मानक पैकेज<small> /दूरस्थ वितरण</small></div>
+<p>मानक निजी परिनियोजन या हल्के सॉफ्टवेयर और हार्डवेयर संयोजन के लिए उपयुक्त: दूरस्थ वितरण, त्वरित स्वीकृति, पहले एक व्यावसायिक समस्या का समाधान करें, और फिर व्यवसाय डोमेन और परियोजनाओं की संख्या का विस्तार करें।</p>
+<a class="btn promo-btn" href="#talk">उपयुक्त समाधानों पर परामर्श लें</a>
+</article>
+</div>
+<p class="dnote">उपरोक्त सहयोग मॉडल, वितरण का दायरा और कोटेशन की पुष्टि परियोजना के आधार पर की जानी चाहिए, और विशिष्ट योजना परियोजना मूल्यांकन के अधीन होगी।</p>
+</div>
+</section>
+<section class="section" id="insights">
+<div class="container">
+<div class="sec-head">
+<h2>ग्राहक वास्तव में क्या खरीद रहे हैं?</h2>
+<p>सार्वजनिक बोली और खरीद घोषणाओं से, हम जीपीएस/बीडौ, आधिकारिक वाहनों और इंटरकॉम प्रेषण की वास्तविक तकनीकी आवश्यकताओं और खरीद सीमाओं को अलग करते हैं। <a class="plink" href="insights/what-is-lbs-gps-beidou-base-platform.html">LBS/GPS/Beidou आधार क्या है?</a> <a class="plink" href="insights/index.html">सभी आवश्यकताओं का पालन किया गया →</a></p>
+</div>
+<div class="mgrid">
+<article class="mcard">
+<span class="mtag">जीपीएस/बीडौ/वीडियो</span>
+<h3>2026 Beidou वाहन निगरानी खरीद आवश्यकताएँ</h3>
+<p>सिंगल बेइदौ, जेटी/टी 808/1078, ब्लाइंड स्पॉट सप्लीमेंट्री ट्रांसमिशन, एफओटीए और वीडियो एक्सेस मौजूदा प्लेटफॉर्म के साथ एकीकृत हैं।</p>
+<a class="mlink" href="insights/gps-beidou-procurement-2026.html">पढ़ने की आवश्यकताएँ अवलोकन→</a>
+</article>
+<article class="mcard">
+<span class="mtag">आधिकारिक कार</span>
+<h3>बस प्लेटफार्म सिर्फ पोजिशनिंग नहीं हैं</h3>
+<p>आवेदन अनुमोदन, कार प्रेषण आदेश, ट्रैक बाड़, एकाधिक मानचित्र, वीचैट एप्लेट, अधिसूचना और बड़ी स्क्रीन।</p>
+<a class="mlink" href="insights/official-vehicle-procurement-2026.html">पढ़ने की आवश्यकताएँ अवलोकन→</a>
+</article>
+<article class="mcard">
+<span class="mtag">इंटरकॉम प्रेषण</span>
+<h3>आवाज/ऑडियो और वीडियो शेड्यूलिंग खरीद सीमा</h3>
+<p>पुराना सिस्टम कैस्केडिंग, WebRTC, हॉट बैकअप, स्थानीयकरण, 5G और प्रांतों, शहरों और काउंटी में बहु-स्तरीय नोड्स।</p>
+<a class="mlink" href="insights/voice-dispatch-procurement-2026.html">पढ़ने की आवश्यकताएँ अवलोकन→</a>
+</article>
+</div>
+</div>
+</section>
+<section class="ai" id="ai">
+<div class="container ai-grid">
+<div>
+<h2>एआई: उत्तर DeepSeek है, ऑर्डर निर्माण को एक वाक्य में पूरा करें</h2>
+<p>ग्राहक सेवा, ऑर्डर प्रेषण, निदान, ज्ञान, सुरक्षा, विश्लेषण, 12 एआई एजेंट ऑपरेशन में भाग लेते हैं। मरम्मत की रिपोर्ट करने के लिए एक वाक्य दर्ज करें, और सिस्टम स्वचालित रूप से संस्थाओं को निकालता है, ग्राहकों से मेल खाता है, बुद्धिमान निर्णय लेता है, एक क्लिक के साथ ऑर्डर बनाता है और स्वचालित रूप से उन्हें स्थानांतरित करता है।</p>
+<div class="achips">
+<span>ग्राहक सेवा</span><span>प्रेषण आदेश</span><span>निदान</span><span>ज्ञान</span><span>सुरक्षा</span><span>विश्लेषण करें</span>
+</div>
+<a class="btn btn-light" href="https://voice.zwlbs.com:8433/" rel="noopener noreferrer" target="_blank">लॉगिन</a>
+</div>
+<div aria-label="एक वाक्य में ऑर्डर इंटरफ़ेस बनाने के निर्देश" class="ai-card">
+<div class="ai-card-head"><span>एक वाक्य में ऑर्डर बनाएं · इंटरफ़ेस निर्देश</span><span>सिम्युलेटेड डेटा</span></div>
+<div class="ai-msg">
+<small>फ्रंटलाइन स्टाफ द्वारा भेजा गया</small>
+        झांग सैन 138****5678 फोर्कलिफ्ट शुरू नहीं किया जा सकता, आपातकालीन स्थिति
+      </div>
+<div class="ai-result">
+<span>ग्राहक का मिलान कर लिया गया है</span><span>उपकरण: फोर्कलिफ्ट</span><span>प्राथमिकता: अत्यावश्यक</span>
+</div>
+<div class="ai-done"><i class="dot-ok"></i>कार्य आदेश उत्पन्न हो गए हैं और स्वचालित रूप से स्थानांतरित हो गए हैं</div>
+<p class="ai-note">इंटरफ़ेस आरेख वास्तविक सिस्टम का स्क्रीनशॉट नहीं है; विशिष्ट एआई क्षमताएं और परिनियोजन विधियां परियोजना मूल्यांकन के अधीन हैं।</p>
+</div>
+</div>
+</section>
+<section class="section gray" id="deploy">
+<div class="container deploy-grid">
+<div>
+<div class="sec-head" style="margin-bottom:0">
+<h2>निजी तैनाती, डेटा अपने हाथ में रखें</h2>
+<p>स्वचालित रूप से इंस्टॉल करने के लिए सर्वर आईपी और रूट पासवर्ड दर्ज करें, जिससे ऑडिट की गई पूरी प्रक्रिया के निशान निकल जाएं। ग्राहक, उपकरण, कार्य ऑर्डर और बिलिंग डेटा सभी इसके अपने डेटाबेस में हैं।</p>
+</div>
+<ul class="checklist">
+<li>इसका अपना सर्वर कक्ष और डेटाबेस है, और यह किसी तीसरे पक्ष के सर्वर द्वारा नियंत्रित नहीं है।</li>
+<li>भौतिक रूप से पृथक इंट्रानेट उपलब्ध: सभी बेसमैप टाइलें शून्य सार्वजनिक नेटवर्क अनुरोधों के साथ इंट्रानेट सर्वर से आती हैं।</li>
+<li>सात टर्मिनल, एक सिस्टम: बॉस मॉनिटरिंग ऐप, फ्रंटलाइन पीटीटी, डिस्पैच डेस्क डेस्कटॉप प्रोग्राम, इंजीनियर ऑन-साइट ऐप, एडमिनिस्ट्रेटर मोबाइल निर्णय लेने आदि।</li>
+<li>11 भूमिकाएँ, 149 अनुमति बिंदु, संपूर्ण संचालन निशान और ऑडिट; टर्मिनल डिफ़ॉल्ट रूप से स्वचालित पंजीकरण को अस्वीकार कर देता है।</li>
+<li>यह एक टर्मिनल सिम्युलेटर के साथ आता है, जो 33 डिवाइस स्तरों और 9 व्यावसायिक परिदृश्यों को कवर करता है।</li>
+</ul>
+<a class="btn" href="#talk">तैनाती मूल्यांकन प्राप्त करें</a>
+</div>
+<div aria-label="OpenLBS निजी परिनियोजन संरचना आरेख" class="arch">
+<div class="arch-head"><span>परिनियोजन संरचना आरेख</span><span>ग्राहक के स्वामित्व वाला मशीन कक्ष</span></div>
+<div class="layer"><span class="layer-label">टर्मिनल परत</span><span class="layer-items"><span>जीपीएस / बेइदौ टर्मिनल</span><span>सेंसर</span><span>वॉकी टॉकी</span><span>कैमरा</span></span></div>
+<div class="layer"><span class="layer-label">पहुँच परत</span><span class="layer-items"><span>318 प्रोटोकॉल</span><span>स्वचालित पंजीकरण डिफ़ॉल्ट रूप से अस्वीकृत है</span></span></div>
+<div class="layer"><span class="layer-label">योग्यता स्तर</span><span class="layer-items"><span>स्थिति निर्धारण और प्रक्षेपवक्र</span><span>वीडियो</span><span>इण्टरकॉम</span><span>पुलिस को बुलाओ</span><span>इंट्रानेट मानचित्र टाइलें</span></span></div>
+<div class="layer"><span class="layer-label">संचालन परत</span><span class="layer-items"><span>कार्य - आदेश</span><span>ग्राहक</span><span>स्पेयर पार्ट्स और इन्वेंट्री</span><span>सिम और बिलिंग</span><span>SLA</span></span></div>
+<div class="layer data"><span class="layer-label">डेटा परत</span><span class="layer-items"><span>ग्राहक का अपना डेटाबेस</span><span>परिचालन लेखापरीक्षा</span></span></div>
+<p class="arch-foot">संरचनात्मक आरेख, विशिष्ट सर्वर कॉन्फ़िगरेशन, आश्रित घटक और नेटवर्क स्थितियां परियोजना मूल्यांकन के अधीन हैं।</p>
+</div>
+</div>
+</section>
+<section class="sim">
+<div class="container">
+<div class="sim-band">
+<div>
+<h3>यहां तक ​​कि अगर आपके पास असली मशीन नहीं है, तो भी आप पहले पूरी प्रक्रिया की जांच कर सकते हैं और उसे स्वीकार कर सकते हैं।</h3>
+<p>अंतर्निहित टर्मिनल सिम्युलेटर 33 उपकरण स्तरों और 9 व्यावसायिक परिदृश्यों को कवर करता है, जीबी/टी 28181 सिमुलेशन और तनाव परीक्षण इंजन का समर्थन करता है, और प्रदर्शन, संयुक्त डिबगिंग और स्वीकृति के पूरे लिंक के माध्यम से चल सकता है।</p>
+</div>
+<a class="btn" href="?scene=other#talk">टर्मिनल संगतता की जाँच करें</a>
+</div>
+</div>
+</section>
+<section class="section gray" id="talk">
+<div class="container contact-grid">
+<div>
+<div class="sec-head" style="margin-bottom:0">
+<h2>अपनी टर्मिनल सूची लाएँ और परियोजना योजनाओं के बारे में बात करें</h2>
+<p>पहले अलार्म, प्रेषण और निपटान से गुजरने के लिए एक सिम्युलेटेड टर्मिनल का उपयोग करें, और फिर अपने टर्मिनल मॉडल, समवर्ती और तैनाती वातावरण की जांच करें। विशिष्ट अनुकूलता और सर्वर कॉन्फ़िगरेशन परियोजना मूल्यांकन के अधीन हैं।</p>
+</div>
+<div class="contact-list">
+<a href="tel:4001515400">400-1515-400 <small>सेवा हॉटलाइन</small></a>
+<a href="mailto:yulei010@163.com">yulei010@163.com <small>बिजनेस ईमेल</small></a>
+</div>
+</div>
+<div class="form-card">
+<form action="mailto:yulei010@163.com" enctype="text/plain" id="leadForm" method="post" novalidate="">
+<p class="form-intro">आवश्यकताओं को भरें, और जमा करने के बाद, वेबसाइट इसे सीधे OpenLBS व्यावसायिक ईमेल पर भेज देगी; आप सीधे भी कॉल कर सकते हैं.</p>
+<div class="field-row">
+<div class="field">
+<label for="leadName">पुकारना</label>
+<input aria-required="true" autocomplete="name" id="leadName" name="name" placeholder="आपको कैसे कॉल करें" required="" type="text"/>
+</div>
+<div class="field">
+<label for="leadCompany">कंपनी/इकाई</label>
+<input autocomplete="organization" id="leadCompany" name="company" placeholder="कंपनी या इकाई का नाम" type="text"/>
+</div>
+</div>
+<div class="field">
+<label for="leadContact">मोबाइल फ़ोन या ईमेल</label>
+<input aria-required="true" autocomplete="email" id="leadContact" name="contact" placeholder="ताकि हम आपको रिप्लाई कर सकें" required="" type="text"/>
+</div>
+<div class="field">
+<label for="scene">प्रोजेक्ट परिदृश्य चुनें</label>
+<select id="scene">
+<option value="cold">कोल्ड चेन परिवहन</option>
+<option value="fuel">निर्माण मशीनरी</option>
+<option value="fleet">बेड़ा प्रबंधन</option>
+<option value="forklift">फोर्कलिफ्ट सुरक्षा</option>
+<option value="official">आधिकारिक कार</option>
+<option value="ptt">इंटरकॉम प्रेषण</option>
+<option value="monitor">मॉनिटरिंग</option>
+<option value="energy">ऊर्जा प्रबंधन</option>
+<option value="other">टर्मिनल प्रोटोकॉल सत्यापन</option>
+<option value="ops">संचालन एवं निपटान</option>
+<option value="private">इंट्रानेट निजी परिनियोजन</option>
+<option value="oem">स्रोत कोड लाइसेंसिंग/ओईएम सहयोग</option>
+<option value="custom">परियोजना कस्टम विकास</option>
+<option value="hw">सॉफ्टवेयर और हार्डवेयर एकीकरण</option>
+</select>
+</div>
+<div class="field">
+<label for="leadNeed">समस्या का समाधान करना होगा</label>
+<textarea id="leadNeed" name="need" placeholder="टर्मिनल मॉडल/प्रोटोकॉल, परिनियोजन वातावरण, क्षमताएँ जिनके बारे में आप जानना चाहते हैं" rows="3"></textarea>
+</div>
+<div aria-hidden="true" class="hp-field">
+<label for="website">वेबसाइट</label>
+<input autocomplete="off" id="website" name="website" tabindex="-1" type="text"/>
+</div>
+<button class="btn" id="leadSubmit" type="submit">पूछताछ सबमिट करें</button>
+<a class="form-fallback" href="mailto:yulei010@163.com" id="mail">इसके बजाय ईमेल से भेजें</a>
+<p aria-live="polite" class="form-status" id="leadStatus" role="status"></p>
+<p class="form-note">सबमिट करने पर हमें एक अधिसूचना प्राप्त होगी। कृपया वास्तविक ट्रैक या व्यक्तिगत संवेदनशील डेटा सबमिट न करें। आप ईमेल क्लाइंट के बिना सीधे सबमिट कर सकते हैं, या हमें फ़ोन द्वारा कॉल कर सकते हैं।</p>
+</form>
+</div>
+</div>
+</section>
+</main>
+<footer class="foot">
+<div class="container">
+<div class="foot-grid">
+<div class="foot-brand">
+<a aria-label="OpenLBS होम पेज" class="brand" href="#top">
+<svg aria-hidden="true" height="32" viewbox="0 0 32 36" width="28"><path d="M16 35Q1 23 1 15a15 15 0 1 1 30 0Q31 23 16 35" fill="#1366ec"></path><circle cx="16" cy="15" fill="#fff" r="8"></circle><circle cx="16" cy="15" fill="#09b9be" r="4"></circle></svg>
+<span class="brand-name">OpenLBS</span>
+</a>
+<p>OpenLBS सिस्टम इंटीग्रेटर्स, टर्मिनल निर्माताओं और उद्योग सॉफ्टवेयर विक्रेताओं के लिए एक एलबीएस बेस, जीपीएस बेस और बेइदौ बेस प्लेटफॉर्म है। एक सिस्टम 318 प्रकार के उपकरणों को संभाल सकता है; एक सर्वर एक व्यवसाय पूरा कर सकता है; आपके अपने सर्वर कक्ष में तैनात, डेटा आपके अपने हाथों में है।</p>
+</div>
+<div class="foot-col">
+<h4>उत्पाद क्षमताएं</h4>
+<a href="#product">क्षमताएँ</a>
+<a href="solutions/monitor.html">मॉनिटरिंग</a>
+<a href="insights/index.html">खरीद मांग अंतर्दृष्टि</a>
+<a href="#verticals">वर्टिकल</a>
+<a href="#details">विभाजन क्षमता</a>
+<a href="#modes">पार्टनर</a>
+<a href="#ai">एआई</a>
+<a href="#deploy">ऑन-प्रिमाइस</a>
+</div>
+<div class="foot-col">
+<h4>उद्योग दृश्य</h4>
+<a href="?scene=cold#demo">कोल्ड चेन परिवहन</a>
+<a href="?scene=fuel#demo">निर्माण मशीनरी</a>
+<a href="?scene=fleet#demo">बेड़ा प्रबंधन</a>
+<a href="solutions/forklift.html">फोर्कलिफ्ट सुरक्षा</a>
+<a href="solutions/official.html">आधिकारिक कार</a>
+<a href="solutions/ptt.html">इंटरकॉम प्रेषण</a>
+<a href="solutions/energy.html">ऊर्जा प्रबंधन</a>
+<a href="solutions/partner.html">चैनल पार्टनर सहयोग</a>
+<a href="?scene=other#talk">टर्मिनल प्रोटोकॉल सत्यापन</a>
+</div>
+<div class="foot-col">
+<h4>हमसे संपर्क करें</h4>
+<a href="tel:4001515400">400-1515-400</a>
+<a href="mailto:yulei010@163.com">yulei010@163.com</a>
+<a href="https://www.zwlbs.com/" rel="noopener" target="_blank">झोंगवेई प्रौद्योगिकी आधिकारिक वेबसाइट↗</a>
+<a href="https://voice.zwlbs.com:8433/" rel="noopener noreferrer" target="_blank">प्रदर्शन मंच↗</a>
+<a href="https://voice.zwlbs.com:8433/" rel="noopener noreferrer" target="_blank">लॉगिन</a>
+</div>
+</div>
+<div class="foot-bottom">
+<span>© 2026 OpenLBS LBS / GPS / Beidou बेस प्लेटफ़ॉर्म</span>
+<span>पेज डेटा उत्पाद जानकारी विवरण और सिमुलेशन डिस्प्ले से आता है, और विशिष्टताएं परियोजना मूल्यांकन के अधीन हैं।</span>
+</div>
+</div>
+</footer>
+<script>(function () {
+  "use strict";
+
+  var $ = function (s) {
+    return document.querySelector(s);
+  };
+  var $$ = function (s) {
+    return Array.prototype.slice.call(document.querySelectorAll(s));
+  };
+
+  /* Event tracking: only event name, path and scenario; never lead field values. */
+  function track(name, extra) {
+    try {
+      if (window.OPENLBS_ANALYTICS && window.OPENLBS_ANALYTICS.track) window.OPENLBS_ANALYTICS.track(name, extra);
+    } catch (e) {}
+    try {
+      var u = '/track?event=' + encodeURIComponent(name) + '&path=' + encodeURIComponent(location.pathname);
+      if (extra) {
+        Object.keys(extra).forEach(function (k) {
+          u += '&' + encodeURIComponent(k) + '=' + encodeURIComponent(String(extra[k]));
+        });
+      }
+      if (navigator.sendBeacon) {
+        navigator.sendBeacon(u, '');
+      } else {
+        var img = new Image();
+        img.src = u;
+      }
+    } catch (e) {}
+  }
+  document.addEventListener('click', function (e) {
+    var t = e.target,
+      a = null;
+    while (t && t !== document) {
+      if (t.tagName === 'A') {
+        a = t;
+        break;
+      }
+      t = t.parentNode;
+    }
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    if (href.indexOf('voice.zwlbs.com') >= 0) {
+      track('demo_click', {
+        where: a.id || a.className || 'link'
+      });
+    } else if (href.indexOf('tel:') === 0) {
+      track('phone_click');
+    } else if (href.indexOf('mailto:') === 0) {
+      track('email_click');
+    } else if (href.indexOf('#talk') >= 0) {
+      track('contact_click', {
+        page: location.pathname
+      });
+    }
+  });
+
+  /* Mobile menu */
+  var menuBtn = $('#menuBtn'),
+    mobileNav = $('#mobileNav');
+  function closeMenu() {
+    if (!mobileNav || mobileNav.hidden) return;
+    mobileNav.hidden = true;
+    menuBtn.setAttribute('aria-expanded', 'false');
+    menuBtn.setAttribute('aria-label', "\u0928\u0947\u0935\u093F\u0917\u0947\u0936\u0928 \u092E\u0947\u0928\u0942 \u0916\u094B\u0932\u0947\u0902");
+  }
+  if (menuBtn && mobileNav) {
+    menuBtn.addEventListener('click', function () {
+      var open = mobileNav.hidden;
+      mobileNav.hidden = !open;
+      menuBtn.setAttribute('aria-expanded', String(open));
+      menuBtn.setAttribute('aria-label', open ? "\u0928\u0947\u0935\u093F\u0917\u0947\u0936\u0928 \u092E\u0947\u0928\u0942 \u092C\u0902\u0926 \u0915\u0930\u0947\u0902" : "\u0928\u0947\u0935\u093F\u0917\u0947\u0936\u0928 \u092E\u0947\u0928\u0942 \u0916\u094B\u0932\u0947\u0902");
+    });
+    $$('#mobileNav a').forEach(function (a) {
+      a.addEventListener('click', closeMenu);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') closeMenu();
+    });
+  }
+
+  /* Interactive trip demo */
+  var samples = {
+    cold: {
+      name: "\u0915\u094B\u0932\u094D\u0921 \u091A\u0947\u0928 \u092A\u0930\u093F\u0935\u0939\u0928",
+      vals: ['4.2°C', '9.6°C', '5.1°C'],
+      title: "\u0915\u094B\u0932\u094D\u0921 \u091A\u0947\u0928 \u092A\u0930\u093F\u0935\u0939\u0928 \xB7 \u092F\u093E\u0924\u094D\u0930\u093E \u0915\u093E\u0930\u094D\u092F\u0915\u094D\u0930\u092E \u0915\u0940 \u0938\u092E\u0940\u0915\u094D\u0937\u093E"
+    },
+    fuel: {
+      name: "\u0928\u093F\u0930\u094D\u092E\u093E\u0923 \u092E\u0936\u0940\u0928\u0930\u0940",
+      vals: ['86 L', '68 L', '66 L'],
+      title: "\u0928\u093F\u0930\u094D\u092E\u093E\u0923 \u092E\u0936\u0940\u0928\u0930\u0940 \xB7 \u092F\u093E\u0924\u094D\u0930\u093E \u0938\u092E\u0940\u0915\u094D\u0937\u093E"
+    },
+    fleet: {
+      name: "\u092C\u0947\u0921\u093C\u093E \u092A\u094D\u0930\u092C\u0902\u0927\u0928",
+      vals: ["\u091A\u0932\u093E \u091C\u093E\u0928\u093E", "18 \u092E\u093F\u0928\u091F \u0924\u0915 \u0930\u0941\u0915\u0947\u0902", "\u0906\u0928\u093E"],
+      title: "\u092C\u0947\u0921\u093C\u093E \u092A\u094D\u0930\u092C\u0902\u0927\u0928 \xB7 \u092F\u093E\u0924\u094D\u0930\u093E \u0938\u092E\u0940\u0915\u094D\u0937\u093E"
+    }
+  };
+  var times = ['09:10', '09:45', '10:30'];
+  var pins = ['translate(65 253)', 'translate(299 122)', 'translate(540 55)'];
+  var param = new URLSearchParams(location.search).get('scene');
+  var scene = ['cold', 'fuel', 'fleet'].indexOf(param) >= 0 ? param : 'cold';
+  var timeIndex = 1;
+  var sceneBtns = $$('.demo-scenes button');
+  var timeBtns = $$('.demo-times button');
+  function renderDemo() {
+    var s = samples[scene];
+    $('#demoTitle').textContent = s.title;
+    $('#pin').setAttribute('transform', pins[timeIndex]);
+    $('#status').textContent = times[timeIndex] + ' · ' + s.vals[timeIndex];
+    sceneBtns.forEach(function (b) {
+      b.setAttribute('aria-pressed', String(b.getAttribute('data-scene') === scene));
+    });
+    timeBtns.forEach(function (b, i) {
+      b.setAttribute('aria-pressed', String(i === timeIndex));
+      b.innerHTML = '<b>' + times[i] + '</b><span>' + s.vals[i] + '</span>';
+    });
+  }
+  sceneBtns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      scene = b.getAttribute('data-scene');
+      renderDemo();
+    });
+  });
+  timeBtns.forEach(function (b, i) {
+    b.addEventListener('click', function () {
+      timeIndex = i;
+      renderDemo();
+    });
+  });
+  renderDemo();
+
+  /* Product filter tabs */
+  var tabs = $$('.tabs button');
+  var cards = $$('#pgrid .pcard');
+  tabs.forEach(function (tab) {
+    tab.addEventListener('click', function () {
+      var filter = tab.getAttribute('data-filter');
+      tabs.forEach(function (t) {
+        t.setAttribute('aria-pressed', String(t === tab));
+      });
+      cards.forEach(function (card) {
+        card.hidden = !(filter === 'all' || card.getAttribute('data-cat') === filter);
+      });
+    });
+  });
+
+  /* Contact form submission and mailto fallback */
+  var select = $('#scene'),
+    mail = $('#mail');
+  var validScenes = ['cold', 'fuel', 'fleet', 'forklift', 'official', 'ptt', 'monitor', 'energy', 'other', 'ops', 'private', 'oem', 'custom', 'hw'];
+  if (select && mail) {
+    if (validScenes.indexOf(param) >= 0) {
+      select.value = param;
+    }
+    var leadName = $('#leadName'),
+      leadCompany = $('#leadCompany'),
+      leadContact = $('#leadContact'),
+      leadNeed = $('#leadNeed');
+    var leadForm = $('#leadForm'),
+      leadSubmit = $('#leadSubmit'),
+      leadStatus = $('#leadStatus');
+    var valueOf = function (el) {
+      return el ? el.value.trim() : '';
+    };
+    var setStatus = function (text, cls) {
+      if (!leadStatus) return;
+      leadStatus.textContent = text;
+      leadStatus.className = 'form-status' + (cls ? ' ' + cls : '');
+    };
+    var draft = function () {
+      var topic = select.options[select.selectedIndex].text;
+      var subject = "OpenLBS \u0906\u0927\u093F\u0915\u093E\u0930\u093F\u0915 \u0935\u0947\u092C\u0938\u093E\u0907\u091F \u092A\u0930\u093E\u092E\u0930\u094D\u0936\uFF5C" + topic;
+      var body = "\u0928\u092E\u0938\u094D\u0924\u0947, \u091C\u093E\u0928\u0928\u093E \u091A\u093E\u0939\u0947\u0902\u0917\u0947" + topic + "\u092A\u094D\u0930\u094B\u091C\u0947\u0915\u094D\u091F, \u092E\u0948\u0902 OpenLBS \u0915\u0947 \u092C\u093E\u0930\u0947 \u092E\u0947\u0902 \u091C\u093E\u0928\u0928\u093E \u091A\u093E\u0939\u0924\u093E \u0939\u0942\u0902\u0964" + "\u092A\u0941\u0915\u093E\u0930\u0928\u093E:" + (valueOf(leadName) || "\u0928\u0939\u0940\u0902 \u092D\u0930\u093E \u0917\u092F\u093E") + '\n' + "\u0915\u0902\u092A\u0928\u0940/\u0907\u0915\u093E\u0908:" + (valueOf(leadCompany) || "\u0928\u0939\u0940\u0902 \u092D\u0930\u093E \u0917\u092F\u093E") + '\n' + "\u0938\u0902\u092A\u0930\u094D\u0915 \u091C\u093E\u0928\u0915\u093E\u0930\u0940:" + (valueOf(leadContact) || "\u0928\u0939\u0940\u0902 \u092D\u0930\u093E \u0917\u092F\u093E") + '\n' + "\u0935\u0947 \u0938\u092E\u0938\u094D\u092F\u093E\u090F\u0901 \u091C\u093F\u0928\u094D\u0939\u0947\u0902 \u0906\u092A \u0939\u0932 \u0915\u0930\u0928\u093E \u091A\u093E\u0939\u0924\u0947 \u0939\u0948\u0902:" + (valueOf(leadNeed) || "\u0928\u0939\u0940\u0902 \u092D\u0930\u093E \u0917\u092F\u093E") + '\n';
+      mail.href = 'mailto:yulei010@163.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+    };
+    [select, leadName, leadCompany, leadContact, leadNeed].forEach(function (el) {
+      if (el) {
+        el.addEventListener('input', draft);
+        el.addEventListener('change', draft);
+      }
+    });
+    mail.addEventListener('click', function () {
+      track('contact_submit', {
+        scene: select.value
+      });
+    });
+    if (leadForm && leadSubmit) {
+      leadForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var name = valueOf(leadName),
+          company = valueOf(leadCompany),
+          contact = valueOf(leadContact),
+          need = valueOf(leadNeed);
+        var website = $('#website') ? valueOf($('#website')) : '';
+        setStatus('', '');
+        if (!name || !contact) {
+          setStatus("\u0915\u0943\u092A\u092F\u093E \u0905\u092A\u0928\u093E \u0928\u093E\u092E \u0914\u0930 \u092E\u094B\u092C\u093E\u0907\u0932 \u092B\u094B\u0928 \u092F\u093E \u0908\u092E\u0947\u0932 \u092A\u0924\u093E \u092D\u0930\u0947\u0902\u0964", 'error');
+          (name ? leadContact : leadName).focus();
+          return;
+        }
+        if (website) {
+          return;
+        }
+        if (!window.fetch) {
+          setStatus("\u0935\u0930\u094D\u0924\u092E\u093E\u0928 \u092C\u094D\u0930\u093E\u0909\u091C\u093C\u0930 \u0911\u0928\u0932\u093E\u0907\u0928 \u0938\u092C\u092E\u093F\u0936\u0928 \u0915\u093E \u0938\u092E\u0930\u094D\u0925\u0928 \u0928\u0939\u0940\u0902 \u0915\u0930\u0924\u093E \u0939\u0948, \u0915\u0943\u092A\u092F\u093E &quot;\u0907\u0938\u0915\u0947 \u092C\u091C\u093E\u092F \u0908\u092E\u0947\u0932 \u0926\u094D\u0935\u093E\u0930\u093E \u092D\u0947\u091C\u0947\u0902&quot; \u092A\u0930 \u0915\u094D\u0932\u093F\u0915 \u0915\u0930\u0947\u0902\u0964", 'error');
+          return;
+        }
+        var attr = window.OPENLBS_ATTR || {};
+        var payload = {
+          name: name,
+          company: company,
+          contact: contact,
+          scene: select.value,
+          need: need,
+          website: website,
+          page: location.pathname,
+          source: attr.source || '',
+          utm_source: attr.utm_source || '',
+          utm_medium: attr.utm_medium || '',
+          utm_campaign: attr.utm_campaign || '',
+          utm_term: attr.utm_term || '',
+          utm_content: attr.utm_content || '',
+          landing: attr.landing || '',
+          referrer: attr.referrer || '',
+          click_id: attr.gclid || attr.bd_vid || attr.msclkid || '',
+          session_id: window.OPENLBS_ANALYTICS && window.OPENLBS_ANALYTICS.sessionId && window.OPENLBS_ANALYTICS.sessionId() || ''
+        };
+        leadSubmit.disabled = true;
+        leadSubmit.textContent = "\u0938\u092C\u092E\u093F\u091F \u0915\u093F\u092F\u093E \u091C\u093E \u0930\u0939\u093E \u0939\u0948...";
+        fetch('/api/lead', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json'
+          },
+          body: JSON.stringify(payload)
+        }).then(function (resp) {
+          return resp.json().catch(function () {
+            return {};
+          }).then(function (data) {
+            if (!resp.ok || !data.ok) {
+              throw new Error(data.error || "\u0938\u092C\u092E\u093F\u0936\u0928 \u0935\u093F\u092B\u0932");
+            }
+            return data;
+          });
+        }).then(function () {
+          setStatus("\u092A\u094D\u0930\u093E\u092A\u094D\u0924 \u0939\u0941\u0906, \u0939\u092E \u092F\u0925\u093E\u0936\u0940\u0918\u094D\u0930 \u0906\u092A\u0938\u0947 \u0938\u0902\u092A\u0930\u094D\u0915 \u0915\u0930\u0947\u0902\u0917\u0947\u0964", 'success');
+          [leadName, leadCompany, leadContact, leadNeed].forEach(function (el) {
+            if (el) el.value = '';
+          });
+          draft();
+          track('lead_submit', {
+            scene: select.value
+          });
+        }).catch(function () {
+          setStatus("\u0911\u0928\u0932\u093E\u0907\u0928 \u0938\u092C\u092E\u093F\u0936\u0928 \u0935\u093F\u092B\u0932 \u0930\u0939\u093E, \u0915\u0943\u092A\u092F\u093E &quot;\u0907\u0938\u0915\u0947 \u092C\u091C\u093E\u092F \u0908\u092E\u0947\u0932 \u0926\u094D\u0935\u093E\u0930\u093E \u092D\u0947\u091C\u0947\u0902&quot; \u0915\u093E \u0909\u092A\u092F\u094B\u0917 \u0915\u0930\u0947\u0902 \u092F\u093E \u0939\u092E\u0947\u0902 \u0915\u0949\u0932 \u0915\u0930\u0947\u0902\u0964", 'error');
+        }).then(function () {
+          leadSubmit.disabled = false;
+          leadSubmit.textContent = "\u092A\u0942\u091B\u0924\u093E\u091B \u0938\u092C\u092E\u093F\u091F \u0915\u0930\u0947\u0902";
+        });
+      });
+    }
+    draft();
+  }
+})();</script>
+<script defer="" src="assets/attribution.js?v=1"></script>
+<script defer="" src="assets/analytics.js?v=1"></script>
+<script defer="" src="assets/kb.js?v=1"></script>
+<script defer="" src="assets/chat.js?v=1"></script>
+</body>
+</html>

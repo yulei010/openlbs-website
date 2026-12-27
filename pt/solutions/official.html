@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="pc,mobile" name="applicable-device"/>
+<meta content="no-transform" http-equiv="Cache-Control"/>
+<meta content="no-siteapp" http-equiv="Cache-Control"/>
+<title>Plataforma oficial de carros｜Plataforma oficial de gerenciamento de veículos｜OpenLBS</title>
+<meta content="A plataforma oficial de veículos OpenLBS é destinada a agências governamentais, empresas e instituições, prestadores de serviços de operação de veículos e integradores de sistemas. Integra posicionamento de veículos, reprodução de trajetória, alarme anormal, vídeo, interfone e ordens de serviço em um único sistema." name="description"/>
+<link href="https://openlbs.zwlbs.com:8444/pt/solutions/official.html" rel="canonical"/>
+<meta content="Plataforma oficial de carros｜Plataforma oficial de gerenciamento de veículos｜OpenLBS" property="og:title"/>
+<meta content="A plataforma oficial do veículo OpenLBS integra posicionamento do veículo, trajetória, alarme, vídeo, interfone e ordens de serviço em um sistema." property="og:description"/>
+<style>
+:root{--blue:#1366ec;--blue-d:#0b57d0;--ink:#191c21;--muted:#5b6472;--line:#e7ebf1}
+*{box-sizing:border-box}
+html,body{margin:0;background:#fff;color:var(--ink);font:16px/1.75 -apple-system,"PingFang SC","Helvetica Neue",Arial,"Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,p{margin:0}
+.container{width:min(1120px,100% - 48px);margin:auto}
+.head{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.head-in{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.brand{display:inline-flex;align-items:center;gap:9px;font:700 21px/1 Arial,"PingFang SC",sans-serif;letter-spacing:-.02em}
+.brand small{font-size:12px;font-weight:400;color:var(--muted);border-left:1px solid #d9dee7;padding-left:9px;white-space:nowrap}
+.nav{display:flex;align-items:center;gap:20px;font-size:14px}
+.nav a:hover{color:var(--blue-d)}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--blue);color:#fff;border-radius:8px;min-height:44px;padding:0 20px;font-size:15px;font-weight:500;white-space:nowrap}
+.btn:hover{background:#0f5cd8;color:#fff}
+.btn-ghost{background:#fff;color:var(--ink);border:1px solid #dfe7f2}
+.btn-ghost:hover{background:#f7faff;color:var(--blue-d)}
+.hero{background:radial-gradient(760px 360px at 86% -10%,#e5f0ff 0%,rgba(229,240,255,0) 70%),linear-gradient(180deg,#f7faff 0%,#fff 76%);border-bottom:1px solid #eff3f8;padding:64px 0 56px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--blue-d);background:#eaf2ff;border:1px solid #d2e2ff;border-radius:999px;padding:5px 12px}
+.eyebrow:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--blue)}
+h1{font-size:clamp(34px,4.1vw,52px);line-height:1.18;font-weight:600;letter-spacing:-.03em;margin:20px 0 18px;max-width:900px}
+.lead{font-size:17px;line-height:1.8;color:var(--muted);max-width:760px;margin-bottom:24px}
+.audience{font-size:13px;color:var(--blue-d);background:#f1f6ff;border:1px solid #dce9fd;border-radius:8px;padding:10px 14px;display:inline-block;margin-bottom:24px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.section{padding:64px 0}
+.section.gray{background:#fafafa}
+h2{font-size:clamp(28px,3vw,38px);line-height:1.3;font-weight:600;letter-spacing:-.02em;margin-bottom:12px}
+.sub{font-size:16px;color:var(--muted);line-height:1.75;max-width:760px;margin-bottom:30px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{border:1px solid var(--line);border-radius:12px;padding:24px;background:#fff}
+.card h3{font-size:18px;line-height:1.45;margin-bottom:8px}
+.card p{font-size:14px;line-height:1.75;color:var(--muted)}
+.cap-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px 36px}
+.cap{border-top:2px solid #c5d9f6;padding:18px 0 4px}
+.cap h3{font-size:18px;line-height:1.45;margin-bottom:8px}
+.cap p{font-size:14px;line-height:1.75;color:var(--muted)}
+.band{background:linear-gradient(115deg,#0b2247 0%,#0d3a86 55%,#1259d4 100%);border-radius:16px;padding:36px 40px;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:32px}
+.band h2{font-size:clamp(24px,2.5vw,32px);color:#fff;margin-bottom:8px}
+.band p{font-size:15px;line-height:1.75;color:#d3e1f7;max-width:700px}
+.band .btn{background:#fff;color:var(--blue-d);flex:none}
+.band .btn:hover{background:#eef4ff;color:#083f9e}
+.foot{border-top:1px solid var(--line);padding:26px 0;background:#fff;color:#66707d;font-size:13px}
+.foot-in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.foot a{color:#5b6472}
+.foot a:hover{color:var(--blue-d)}
+@media(max-width:800px){.cards,.cap-grid{grid-template-columns:1fr}.nav{display:none}.hero{padding:40px 0}.section{padding:48px 0}.band{flex-direction:column;align-items:flex-start;padding:28px 24px}.container{width:min(1120px,100% - 32px)}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+<link href="../assets/chat.css?v=1" rel="stylesheet"/>
+<link href="../assets/i18n.css" rel="stylesheet"/><link href="https://openlbs.zwlbs.com:8444/solutions/official.html" hreflang="zh-CN" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/en/solutions/official.html" hreflang="en-US" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/es/solutions/official.html" hreflang="es-ES" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/hi/solutions/official.html" hreflang="hi-IN" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ar/solutions/official.html" hreflang="ar-SA" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/pt/solutions/official.html" hreflang="pt-BR" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ru/solutions/official.html" hreflang="ru-RU" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ja/solutions/official.html" hreflang="ja-JP" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/de/solutions/official.html" hreflang="de-DE" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/fr/solutions/official.html" hreflang="fr-FR" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/solutions/official.html" hreflang="x-default" rel="alternate"/><meta content="pt_BR" property="og:locale"/><script src="../../assets/static-mirror.js"></script></head>
+<body data-lang-layout="inner">
+<header class="head">
+<div class="container head-in">
+<a aria-label="Página inicial OpenLBS" class="brand" href="../index.html">
+<svg aria-hidden="true" height="32" viewbox="0 0 32 36" width="28"><path d="M16 35Q1 23 1 15a15 15 0 1 1 30 0Q31 23 16 35" fill="#1366ec"></path><circle cx="16" cy="15" fill="#fff" r="8"></circle><circle cx="16" cy="15" fill="#09b9be" r="4"></circle></svg>
+      OpenLBS <small>Plataforma base LBS/GPS/Beidou</small>
+</a>
+<nav aria-label="Navegação na página" class="nav">
+<a href="../index.html">Voltar</a>
+<a href="../index.html#demo-platform">Demo</a>
+<a class="btn" href="https://voice.zwlbs.com:8433/" rel="noopener noreferrer" target="_blank">Entrar</a>
+</nav>
+<details class="lang-switch"><summary aria-label="Language: Português"><span aria-hidden="true" class="lang-globe">🌐</span><span class="lang-code">PT</span></summary><ul class="lang-menu"><li><a href="../../solutions/official.html" hreflang="zh-CN" lang="zh-CN">简体中文</a></li><li><a href="../../en/solutions/official.html" hreflang="en-US" lang="en-US">English</a></li><li><a href="../../es/solutions/official.html" hreflang="es-ES" lang="es-ES">Español</a></li><li><a href="../../hi/solutions/official.html" hreflang="hi-IN" lang="hi-IN">हिन्दी</a></li><li><a href="../../ar/solutions/official.html" hreflang="ar-SA" lang="ar-SA">العربية</a></li><li><a aria-current="page" href="official.html" hreflang="pt-BR" lang="pt-BR">Português</a></li><li><a href="../../ru/solutions/official.html" hreflang="ru-RU" lang="ru-RU">Русский</a></li><li><a href="../../ja/solutions/official.html" hreflang="ja-JP" lang="ja-JP">日本語</a></li><li><a href="../../de/solutions/official.html" hreflang="de-DE" lang="de-DE">Deutsch</a></li><li><a href="../../fr/solutions/official.html" hreflang="fr-FR" lang="fr-FR">Français</a></li></ul></details></div>
+</header>
+<main>
+<section class="hero">
+<div class="container">
+<span class="eyebrow">Plataforma oficial do veículo · Veículo oficial · Base LBS/GPS/Beidou</span>
+<h1>Plataforma oficial do carro,<br/> Coloque itinerário, exceções e tratamento em uma linha</h1>
+<p class="lead">A plataforma oficial de gerenciamento de veículos OpenLBS coloca onde o veículo está, há quanto tempo está estacionado e se há alguma anormalidade em um sistema: posicionamento, reprodução de trilha, lista de alarmes, vídeo, interfone e vinculação de ordem de serviço.</p>
+<p class="audience">Adequado para: frotas de agências governamentais, empresas e instituições, prestadores de serviços de operação de veículos, integradores de sistemas</p>
+<div class="cta">
+<a class="btn" href="https://voice.zwlbs.com:8433/" rel="noopener noreferrer" target="_blank">Entrar</a>
+<a class="btn btn-ghost" href="../index.html?scene=official#talk">Plano de consultoria</a>
+</div>
+</div>
+</section>
+<section class="section">
+<div class="container">
+<h2>Perguntas frequentes no site</h2>
+<p class="sub">As respostas a essas perguntas não estão em um determinado dispositivo, mas em um conjunto de bases de Internet de Veículos que podem receber dados de terminais, localização, vídeo, interfone e negócios.</p>
+<div class="cards">
+<article class="card"><h3>A verificação do itinerário depende de vários sistemas</h3><p>O posicionamento, a trajetória, a permanência e a lista de alarmes podem ser visualizados de maneira centralizada para reduzir a alternância entre vários fundos.</p></article>
+<article class="card"><h3>Falta de acompanhamento após descoberta anormal</h3><p>Informações como excesso de velocidade, frenagem brusca, estacionamento e perda de contato podem ser transferidas para ordens de serviço, deixando rastros do processo de processamento.</p></article>
+<article class="card"><h3>Há uma desconexão entre a cena e o fundo</h3><p>O vídeo montado no veículo e o intercomunicador de cluster podem ser chamados sob demanda, e a estação de despacho colabora com o pessoal da linha de frente.</p></article>
+</div>
+</div>
+</section>
+<section class="section gray">
+<div class="container">
+<h2>Na base OpenLBS, os recursos podem ser reutilizados</h2>
+<p class="sub">Integradores de sistemas, fabricantes de terminais e fornecedores de software industrial podem combinar suas próprias soluções industriais na mesma base, sem precisar criar capacidades subjacentes do zero.</p>
+<div class="cap-grid">
+<article class="cap"><h3>Posicionamento e trajetória</h3><p>Posição em tempo real, tempo de permanência e perda de julgamento de contato; a reprodução de trajetória marca 5 tipos de anomalias e pode ser usada para comparação sobreposta das trajetórias de 3 veículos.</p></article>
+<article class="cap"><h3>Exceções e alarmes</h3><p>O alarme abrange JT/T 808, JT/T 1078 e Su Biao, todos imperdíveis e podem ser ligados e desligados um por um e transferidos para ordens de serviço com um clique.</p></article>
+<article class="cap"><h3>Vídeo e interfone</h3><p>Vídeo de veículo JT/T 1078 e canais duplos de vídeo de padrão nacional GB/T 28181; o console de despacho suporta monitoramento, inserção forçada e gravação de rastreamentos.</p></article>
+<article class="cap"><h3>Ingressos e SLAs</h3><p>Todo o processo de ordem de serviço é visualizado, envio inteligente de pedidos por IA, cálculo automático de SLA; clientes, contratos, estoque e faturamento são gerenciados em um único conjunto.</p></article>
+<article class="cap"><h3>Colaboração de sete terminais</h3><p>Existem sete terminais, incluindo aplicativo de monitoramento de proprietário de frota, intercomunicador de linha de frente PTT, programa de desktop de despacho, aplicativo de engenheiro no local e tomada de decisão móvel de administrador.</p></article>
+<article class="cap"><h3>On-premise</h3><p>A intranet fisicamente isolada está disponível e os blocos do mapa base vêm do servidor da intranet; os dados estão em sua própria sala de informática e em seu próprio banco de dados.</p></article>
+</div>
+</div>
+</section>
+<section class="section">
+<div class="container">
+<div class="band">
+<div>
+<h2>Primeiro analise um cenário e depois expanda para mais domínios de negócios</h2>
+<p>Usando seu inventário de endpoint e processos de negócios, comece verificando os protocolos, métodos de implantação e caminhos de demonstração. Expandir para mais áreas de negócios, mais projetos ou cooperação OEM/código-fonte quando necessário.</p>
+</div>
+<a class="btn" href="../index.html?scene=official#talk">Plano de consultoria</a>
+</div>
+</div>
+</section>
+</main>
+<footer class="foot">
+<div class="container foot-in">
+<span>© 2026 OpenLBS Plataforma Base LBS/GPS/Beidou · Capacidades específicas e escopo de suporte de versão estão sujeitos à avaliação do projeto.</span>
+<span><a href="../index.html">Voltar</a> · <a href="../insights/index.html">Insights</a> · <a href="tel:4001515400">400-1515-400</a> · <a href="mailto:yulei010@163.com">yulei010@163.com</a></span>
+</div>
+</footer>
+<script>
+(function(){
+  function track(name, extra){
+    try { if (window.OPENLBS_ANALYTICS && window.OPENLBS_ANALYTICS.track) window.OPENLBS_ANALYTICS.track(name, extra); } catch (e) {}
+    try{
+      var u = '/track?event=' + encodeURIComponent(name) + '&path=' + encodeURIComponent(location.pathname);
+      if(extra){ Object.keys(extra).forEach(function(k){ u += '&' + encodeURIComponent(k) + '=' + encodeURIComponent(String(extra[k])); }); }
+      if(navigator.sendBeacon){ navigator.sendBeacon(u, ''); } else { var img = new Image(); img.src = u; }
+    }catch(e){}
+  }
+  document.addEventListener('click', function(e){
+    var t = e.target, a = null;
+    while(t && t !== document){ if(t.tagName === 'A'){ a = t; break; } t = t.parentNode; }
+    if(!a) return;
+    var href = a.getAttribute('href') || '';
+    if(href.indexOf('voice.zwlbs.com') >= 0 || href.indexOf('#demo-platform') >= 0){ track('demo_click', {page: location.pathname}); }
+    else if(href.indexOf('#talk') >= 0){ track('contact_click', {page: location.pathname, scene: 'official'}); }
+  });
+})();
+</script>
+<script defer="" src="../assets/attribution.js?v=1"></script>
+<script defer="" src="../assets/analytics.js?v=1"></script>
+<script defer="" src="../assets/kb.js?v=1"></script>
+<script defer="" src="../assets/chat.js?v=1"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://openlbs.zwlbs.com:8444/sitemap.xml
+Disallow: /admin/

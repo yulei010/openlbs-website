@@ -1,0 +1,41 @@
+/* Language switch + RTL support */
+.lang-switch{position:relative;flex:0 0 auto;font-family:inherit;line-height:1}
+.lang-switch>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:3px;height:36px;min-width:40px;padding:0 6px;border:1px solid #d9e2ef;border-radius:9px;background:#fff;color:#2b3a4d;font-size:12px;font-weight:600;user-select:none}
+.lang-switch>summary::-webkit-details-marker{display:none}
+.lang-switch>summary::marker{content:''}
+.lang-switch>summary:hover{border-color:#9fc0f5;background:#f7faff;color:#0b57d0}
+.lang-globe{font-size:15px;line-height:1}
+.lang-code{font-size:10px;letter-spacing:.02em}
+.lang-menu{position:absolute;inset-inline-end:0;top:calc(100% + 8px);min-width:170px;max-height:380px;overflow:auto;background:#fff;border:1px solid #dce6f3;border-radius:10px;box-shadow:0 18px 44px -20px rgba(14,40,78,.35);padding:6px;z-index:90;margin:0;list-style:none}
+.lang-menu li{margin:0}
+.lang-menu a{display:block;padding:8px 10px;border-radius:6px;color:#223145;font-size:13px;text-decoration:none;white-space:nowrap}
+.lang-menu a:hover{background:#f2f7ff;color:#0b57d0}
+.lang-menu a[aria-current=page]{background:#eaf2ff;color:#0b57d0;font-weight:600}
+.head-actions .lang-switch{flex:0 0 auto}
+body[data-lang-layout="inner"] .head-in>.nav{margin-inline-start:auto}
+body[data-lang-layout="inner"] .head-in>.lang-switch{margin-inline-start:10px}
+@media(max-width:1366px){.head-phone{display:none}}
+@media(max-width:800px){body[data-lang-layout="inner"] .head-in>.nav{display:none}}
+html[dir="rtl"] .head-in,html[dir="rtl"] .head-actions,html[dir="rtl"] .nav,html[dir="rtl"] .foot-in,html[dir="rtl"] .hero-copy,html[dir="rtl"] .lead{text-align:right}
+@media(max-width:560px){.lang-switch>summary{min-width:36px;height:34px;padding:0 5px}.lang-code{display:none}}
+/* keep header controls compact on translated pages */
+.head-actions{flex-shrink:0}
+.head-actions .btn{white-space:nowrap;flex-shrink:0}
+html:not([lang="zh-CN"]) .nav a{padding-left:9px;padding-right:9px}
+/* Avoid RTL scrollWidth blowout from off-screen honeypot fields */
+.hp-field{left:auto !important;top:auto !important;width:1px !important;height:1px !important;overflow:hidden !important;clip:rect(0 0 0 0) !important;clip-path:inset(50%) !important;white-space:nowrap !important;margin:-1px !important;padding:0 !important;border:0 !important}
+/* Keep the chat launcher compact on small screens where translated labels are long */
+@media(max-width:560px){
+  .lbs-chat-launcher{padding:0!important;width:48px!important;height:48px!important;min-height:48px!important;justify-content:center!important;border-radius:50%!important}
+  .lbs-chat-launcher span{display:none!important}
+}
+/* Mobile wrapping for long translations */
+@media(max-width:800px){
+  .brand small{display:none !important}
+  .btn{white-space:normal !important;max-width:100%;text-align:center;line-height:1.35}
+  body{overflow-wrap:anywhere}
+  h1,h2,h3,h4,h5,h6,p,li,dt,dd,td,th,.lead,.band p{overflow-wrap:anywhere;word-break:break-word}
+  .cred{flex-wrap:wrap}
+  .cred span,.cred code{white-space:normal}
+  .cred code{overflow-wrap:anywhere}
+}

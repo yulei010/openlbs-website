@@ -1,0 +1,1294 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="pc,mobile" name="applicable-device"/>
+<meta content="no-transform" http-equiv="Cache-Control"/>
+<meta content="no-siteapp" http-equiv="Cache-Control"/>
+<title>OpenLBS｜LBS底座 · GPS底座 · 北斗底座平台</title>
+<meta content="OpenLBS 是 LBS 底座、GPS 底座、北斗底座平台，也是 GPS平台、视频平台、定位平台、监控平台：一个端口接入 318 种协议，一套系统完成实时监控、报警、工单、备件、合同与计费结算，支持私有化部署。" name="description"/>
+<link href="https://openlbs.zwlbs.com:8444/" rel="canonical"/>
+<meta content="LBS底座,LBS平台,GPS底座,GPS平台,北斗底座,北斗平台,GPS车辆监控平台,视频平台,视频监控平台,定位平台,监控平台,实时监控平台,车辆监控平台,叉车平台,公务车平台,对讲平台,车联网底座平台" name="keywords"/>
+<meta content="OpenLBS｜LBS底座 · GPS底座 · 北斗底座平台" property="og:title"/>
+<meta content="LBS / GPS / 北斗底座平台，也是 GPS平台、视频平台、定位平台、监控平台：一套系统从终端接入跑到工单结算，支持私有化部署。" property="og:description"/>
+<style>
+:root{
+  --blue:#1366ec;
+  --blue-d:#0b57d0;
+  --ink:#191c21;
+  --muted:#5b6472;
+  --line:#e7ebf1;
+  --bg:#fafafa;
+  --radius:12px;
+}
+html{scroll-behavior:smooth}
+html,body{margin:0;background:#fff;color:var(--ink);font:16px/1.7 -apple-system,"PingFang SC","Helvetica Neue",Arial,"Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+h1,h2,h3,h4,p{margin:0}
+a{color:inherit;text-decoration:none}
+button,select{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid #eb7211;outline-offset:3px;border-radius:4px}
+section{scroll-margin-top:72px}
+.container{width:min(1280px,100% - 48px);margin-inline:auto}
+.skip{position:absolute;left:12px;top:-64px;z-index:200;background:#fff;color:var(--blue-d);padding:8px 14px;border-radius:8px;border:1px solid #cfe0fa;box-shadow:0 8px 24px rgba(9,78,189,.18)}
+.skip:focus{top:10px}
+
+/* Header */
+.site-head{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(25,28,33,.06)}
+.head-in{display:flex;align-items:center;height:64px;gap:18px}
+.brand{display:inline-flex;align-items:center;gap:9px;flex:none}
+.brand-name{font:700 22px/1 Arial,"PingFang SC",sans-serif;letter-spacing:-.02em}
+.brand-sub{font-size:12px;color:var(--muted);padding-left:10px;border-left:1px solid #d9dee7;white-space:nowrap;line-height:1.2}
+.nav{display:flex;align-items:center;gap:2px;margin-left:8px}
+.nav a{display:inline-flex;align-items:center;font-size:14px;font-weight:500;color:#181818;padding:8px 11px;border-radius:8px;line-height:1;min-height:36px;white-space:nowrap}
+.nav a:hover{color:var(--blue-d);background:#f2f6fd}
+.head-actions{margin-left:auto;display:flex;align-items:center;gap:14px}
+.head-phone{font-size:14px;color:var(--muted);white-space:nowrap}
+.head-phone:hover{color:var(--blue-d)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--blue);color:#fff;border:0;border-radius:8px;min-height:48px;padding:0 24px;font-size:16px;font-weight:500;box-shadow:inset 0 0 12px -6px rgba(255,255,255,.6),inset 0 8px 32px -16px rgba(255,255,255,.8);transition:background .2s,transform .2s;cursor:pointer}
+.btn:hover{background:#0f5cd8;color:#fff}
+.btn:active{transform:translateY(1px)}
+.btn-sm{min-height:36px;padding:0 18px;font-size:14px}
+.btn-ghost{background:#fff;color:var(--ink);border:1px solid #e2e9f5;box-shadow:0 20px 40px -20px rgba(48,128,255,.25),0 2px 12px rgba(9,78,189,.06),inset 0 0 32px rgba(255,255,255,.5)}
+.btn-ghost:hover{background:#f7faff;color:var(--blue-d)}
+.btn-light{background:#fff;color:var(--blue-d);box-shadow:0 16px 32px -18px rgba(0,0,0,.45)}
+.btn-light:hover{background:#eef4ff;color:#083f9e}
+.menu-btn{display:none;width:40px;height:40px;border:1px solid var(--line);background:#fff;border-radius:8px;padding:0;align-items:center;justify-content:center;flex:none}
+.mobile-nav{display:none;border-top:1px solid var(--line);background:#fff;padding:10px 24px 18px}
+.mobile-nav:not([hidden]){display:block}
+.mobile-nav a{display:flex;align-items:center;min-height:44px;font-size:15px;border-bottom:1px solid #f0f2f5;color:#24292f}
+.mobile-nav a:hover{color:var(--blue-d)}
+.mobile-nav .btn{width:100%;margin-top:12px;border-bottom:0}
+
+/* Hero */
+.hero{background:radial-gradient(900px 420px at 84% -8%,#e6f0ff 0%,rgba(230,240,255,0) 68%),linear-gradient(180deg,#f6faff 0%,#fff 72%);padding:64px 0 56px;border-bottom:1px solid #f0f3f8}
+.hero-grid{display:grid;grid-template-columns:1.06fr .94fr;gap:56px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--blue-d);background:#eaf2ff;border:1px solid #d2e2ff;border-radius:999px;padding:5px 12px}
+.eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--blue);display:inline-block}
+h1{font-size:clamp(34px,3.9vw,54px);line-height:1.18;font-weight:600;letter-spacing:-.025em;margin:20px 0 18px}
+h1 em{font-style:normal;color:var(--blue)}
+.lead{font-size:17px;line-height:1.75;color:var(--muted);max-width:560px;margin-bottom:28px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:34px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;border-top:1px solid #e5ebf3;padding-top:22px}
+.stats b{display:block;font-size:26px;line-height:1.2;font-weight:600;letter-spacing:-.02em}
+.stats span{display:block;font-size:13px;color:var(--muted);margin-top:4px;line-height:1.5}
+
+/* Demo */
+.demo{background:#fff;border:1px solid #dfe8f4;border-radius:14px;box-shadow:0 28px 60px -28px rgba(9,78,189,.28),0 2px 12px rgba(9,78,189,.05);overflow:hidden}
+.demo-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px;border-bottom:1px solid #eef2f7}
+.demo-head strong{font-size:15px;font-weight:600}
+.chip-sim{font-size:12px;color:var(--muted);background:#f2f5f9;border-radius:999px;padding:3px 10px;white-space:nowrap}
+.demo-scenes{display:flex;gap:6px;padding:10px 14px 0;flex-wrap:wrap}
+.demo-scenes button{border:1px solid #e2e8f1;background:#fff;color:var(--muted);font-size:13px;padding:5px 12px;border-radius:999px;min-height:32px}
+.demo-scenes button[aria-pressed=true]{background:#e9f1ff;border-color:#c5dafb;color:var(--blue-d);font-weight:600}
+.demo-map{position:relative;margin:10px 12px 0;border:1px solid #edf1f7;border-radius:10px;overflow:hidden;background:#eef4fc}
+.demo-map svg{display:block;width:100%;height:auto}
+.tag{position:absolute;right:10px;bottom:10px;background:#102748;color:#fff;font-size:13px;font-weight:600;border-radius:6px;padding:5px 10px}
+.demo-times{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:12px}
+.demo-times button{border:1px solid transparent;background:#f6f8fb;border-radius:8px;padding:7px 4px;min-height:56px;color:#334;display:flex;flex-direction:column;gap:1px;align-items:center;justify-content:center}
+.demo-times button b{font:600 14px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--ink)}
+.demo-times button span{font-size:12px;color:var(--muted);line-height:1.3;text-align:center}
+.demo-times button[aria-pressed=true]{background:#eef4ff;border-color:#bcd5fb}
+.demo-times button[aria-pressed=true] b{color:var(--blue-d)}
+.demo-foot{font-size:12px;color:#66707d;padding:0 14px 12px}
+
+/* Sections */
+.section{padding:80px 0}
+.section.gray{background:var(--bg)}
+.sec-head{max-width:760px;margin-bottom:36px}
+.sec-head h2{font-size:clamp(28px,3vw,40px);line-height:1.3;font-weight:600;letter-spacing:-.02em}
+.sec-head p{font-size:16px;color:var(--muted);margin-top:12px;line-height:1.75}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.tabs button{border:1px solid transparent;background:#f4f6fa;color:#4d5866;font-size:14px;font-weight:500;border-radius:8px;padding:8px 16px;min-height:36px}
+.tabs button[aria-pressed=true]{background:#e9f1ff;color:var(--blue-d);border-color:#c5dafb;font-weight:600}
+.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.pcard{border:1px solid var(--line);background:#fff;border-radius:12px;padding:24px;display:flex;flex-direction:column;transition:box-shadow .22s,border-color .22s,transform .22s}
+.pcard:hover{box-shadow:0 22px 44px -26px rgba(9,78,189,.28);border-color:#cfe0fa;transform:translateY(-2px)}
+.pcard[hidden]{display:none}
+.picon{display:inline-flex;align-items:center;justify-content:center;min-width:46px;height:40px;padding:0 10px;border-radius:10px;background:#eef4ff;color:var(--blue-d);font-size:14px;font-weight:700;letter-spacing:.02em;align-self:flex-start}
+.pcard h3{font-size:18px;font-weight:600;margin:16px 0 8px;line-height:1.45}
+.pcard p{font-size:14px;color:var(--muted);line-height:1.75;margin-bottom:14px;flex:1}
+.plink{font-size:14px;font-weight:500;color:var(--blue-d);display:inline-flex;align-items:center;min-height:44px;align-self:flex-start}
+.plink:hover{text-decoration:underline}
+
+.sol-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.sol-card{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .22s,transform .22s}
+.sol-card:hover{box-shadow:0 22px 44px -26px rgba(9,78,189,.28);transform:translateY(-2px)}
+.sol-art{height:168px;position:relative;overflow:hidden}
+.sol-art svg{width:100%;height:100%;display:block}
+.sol-body{padding:22px 24px 20px;display:flex;flex-direction:column;flex:1}
+.sol-body h3{font-size:19px;font-weight:600;margin-bottom:8px}
+.sol-body p{font-size:14px;color:var(--muted);line-height:1.75;margin-bottom:12px;flex:1}
+
+.verticals{margin-top:30px;padding-top:28px;border-top:1px solid #e2eaf6}
+.vhead{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:18px}
+.vhead h3{font-size:22px;font-weight:600;margin:10px 0 7px}
+.vhead p{font-size:14px;line-height:1.75;color:var(--muted);max-width:760px}
+.vgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.vcard{display:flex;flex-direction:column;gap:7px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 20px;text-decoration:none;color:var(--ink);transition:box-shadow .22s,transform .22s}
+.vcard:hover{box-shadow:0 22px 44px -26px rgba(9,78,189,.28);transform:translateY(-2px)}
+.vtop{display:flex;justify-content:space-between;gap:10px;font-size:11px;letter-spacing:.05em;color:#7b8798}
+.vtop span:last-child{color:var(--blue-d);font-weight:600;letter-spacing:0}
+.vcard strong{font-size:17px;line-height:1.45;font-weight:600}
+.vdesc{font-size:13px;line-height:1.7;color:var(--muted)}
+.vgo{margin-top:auto;padding-top:8px;font-size:13px;font-weight:600;color:var(--blue-d)}
+
+.dgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
+.dgroup{border:1px solid var(--line);border-radius:12px;padding:20px 24px;background:#fff}
+.dlabel{font-size:12px;font-weight:600;color:var(--blue-d);letter-spacing:.04em;margin-bottom:4px}
+.dgroup h3{font-size:18px;font-weight:600;margin-bottom:10px;line-height:1.45}
+.dgroup ul{list-style:none;margin:0;padding:0}
+.dgroup li{position:relative;padding-left:15px;font-size:14px;line-height:1.75;color:var(--muted);margin:5px 0}
+.dgroup li:before{content:"";position:absolute;left:0;top:.72em;width:5px;height:5px;border-radius:50%;background:var(--blue)}
+.dnote{font-size:13px;color:#66707d;margin-top:18px}
+
+/* Cooperation modes */
+.mgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.mcard{border:1px solid var(--line);background:#fff;border-radius:12px;padding:24px;display:flex;flex-direction:column}
+.mcard .mtag{display:inline-flex;align-self:flex-start;font-size:12px;font-weight:600;color:var(--blue-d);background:#eef4ff;border:1px solid #d6e4fc;border-radius:999px;padding:3px 10px;margin-bottom:12px}
+.mcard h3{font-size:18px;font-weight:600;margin-bottom:8px;line-height:1.45}
+.mcard p{font-size:14px;color:var(--muted);line-height:1.75;flex:1;margin-bottom:12px}
+.mlink{font-size:14px;font-weight:500;color:var(--blue-d);display:inline-flex;align-items:center;min-height:44px;align-self:flex-start}
+.mlink:hover{text-decoration:underline}
+.mcard.promo{background:linear-gradient(135deg,#0d3a86 0%,#1366ec 100%);border-color:transparent;color:#fff}
+.mcard.promo .mtag{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.28);color:#fff}
+.mcard.promo h3{color:#fff}
+.mcard.promo p{color:#f0f6ff}
+.promo-title{font-size:30px;font-weight:600;line-height:1.25;letter-spacing:-.02em;margin:2px 0 10px;color:#fff}
+.promo-title small{font-size:13px;font-weight:400;color:#f0f6ff}
+.promo-btn{background:#fff;color:var(--blue-d);margin-top:8px;box-shadow:0 16px 32px -18px rgba(0,0,0,.45);align-self:flex-start}
+.promo-btn:hover{background:#eef4ff;color:#083f9e}
+
+/* AI */
+.ai{background:linear-gradient(120deg,#0a2247 0%,#0d3a86 58%,#1259d4 100%);color:#fff;padding:76px 0}
+.ai-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.ai h2{font-size:clamp(28px,3vw,40px);line-height:1.3;font-weight:600;letter-spacing:-.02em;margin-bottom:14px}
+.ai p{color:#d3e1f7;font-size:16px;line-height:1.8;margin-bottom:20px;max-width:560px}
+.achips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.achips span{border:1px solid rgba(255,255,255,.24);background:rgba(255,255,255,.06);border-radius:999px;padding:5px 12px;font-size:13px;color:#e6f0ff}
+.ai-card{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:18px;box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
+.ai-card-head{display:flex;justify-content:space-between;font-size:12px;color:#eaf2ff;margin-bottom:10px}
+.ai-msg{background:#fff;color:#1f2733;border-radius:10px;padding:12px 14px;font-size:14px;line-height:1.65;box-shadow:0 8px 20px -12px rgba(0,0,0,.4)}
+.ai-msg small{display:block;font-size:11px;color:#66707d;margin-bottom:4px}
+.ai-result{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.ai-result span{font-size:12px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.18);color:#eaf2ff;border-radius:6px;padding:4px 9px}
+.ai-done{display:flex;align-items:center;gap:8px;font-size:13px;color:#d9f7e5;background:rgba(40,170,100,.18);border:1px solid rgba(120,230,170,.28);border-radius:8px;padding:9px 12px}
+.dot-ok{width:7px;height:7px;border-radius:50%;background:#52d68a;flex:none}
+.ai-note{font-size:11px;color:#eaf2ff;margin-top:10px}
+
+/* Deploy */
+.deploy-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.checklist{list-style:none;margin:22px 0 26px;padding:0}
+.checklist li{position:relative;padding-left:28px;font-size:15px;color:#3d4755;line-height:1.75;margin:10px 0}
+.checklist li:before{content:"✓";position:absolute;left:0;top:.32em;width:18px;height:18px;border-radius:50%;background:#e8f1ff;color:var(--blue-d);font-size:11px;line-height:18px;text-align:center;font-weight:700}
+.arch{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:0 24px 50px -30px rgba(9,78,189,.22)}
+.arch-head{font-size:13px;color:#6b7480;margin-bottom:12px;display:flex;justify-content:space-between;gap:12px}
+.layer{border:1px solid #e2e9f2;background:#f7f9fc;border-radius:9px;padding:10px 12px;display:flex;gap:12px;align-items:flex-start}
+.layer + .layer{margin-top:8px}
+.layer-label{font-size:12px;font-weight:600;color:var(--blue-d);white-space:nowrap;flex:none;padding-top:2px}
+.layer-items{display:flex;flex-wrap:wrap;gap:6px}
+.layer-items span{font-size:12px;color:#4d5866;background:#fff;border:1px solid #e3e9f1;border-radius:6px;padding:2px 8px}
+.layer.data{background:#f1faf5;border-color:#d6ecdf}
+.layer.data .layer-label{color:#18794e}
+.arch-foot{font-size:12px;color:#66707d;margin-top:12px}
+
+/* Simulator */
+.sim{padding:0 0 80px;background:#fff}
+.sim-band{background:linear-gradient(110deg,#eef5ff 0%,#e4efff 60%,#eaf3ff 100%);border:1px solid #d9e7fb;border-radius:16px;padding:34px 40px;display:flex;align-items:center;justify-content:space-between;gap:28px}
+.sim-band h3{font-size:24px;font-weight:600;margin-bottom:8px}
+.sim-band p{font-size:14px;color:var(--muted);line-height:1.75;max-width:720px}
+
+/* Contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.contact-list{margin-top:24px;display:flex;flex-direction:column;gap:8px}
+.contact-list a{display:inline-flex;flex-direction:column;align-items:flex-start;font-size:18px;font-weight:600;color:var(--ink);width:fit-content;min-height:44px;justify-content:center}
+.contact-list a:hover{color:var(--blue-d)}
+.contact-list small{font-size:12px;color:#66707d;font-weight:400}
+.form-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px;box-shadow:0 24px 50px -30px rgba(9,78,189,.2)}
+.form-card label{display:block;font-size:14px;font-weight:600;margin-bottom:8px}
+.form-card input,.form-card select,.form-card textarea{width:100%;border:1px solid #d7dfe9;border-radius:8px;padding:0 12px;background:#fff;font-size:16px;color:var(--ink);font-family:inherit}
+.form-card input,.form-card select{height:48px}
+.form-card textarea{min-height:88px;padding:10px 12px;line-height:1.6;resize:vertical}
+.form-card input:focus,.form-card select:focus,.form-card textarea:focus{outline:2px solid #9cc2ff;outline-offset:1px;border-color:#7aaef5}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.field{margin-bottom:12px}
+.form-intro{font-size:14px;color:var(--muted);margin:0 0 16px}
+.form-card input::placeholder,.form-card textarea::placeholder{color:#98a2b3}
+.form-card .btn{width:100%;margin-top:12px}
+.form-note{font-size:12px;color:#66707d;line-height:1.7;margin-top:14px}
+.form-fallback{display:inline-flex;align-items:center;min-height:44px;margin-top:4px;font-size:13px;color:var(--blue-d);text-decoration:underline}
+.form-fallback:hover{color:#0f5cd8}
+.form-status{font-size:14px;line-height:1.6;margin:10px 0 0}
+.form-status.success{color:#18794e}
+.form-status.error{color:#b42318}
+.hp-field{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.form-card .btn:disabled{opacity:.65;cursor:wait}
+
+/* Footer */
+.foot{background:#fff;border-top:1px solid var(--line)}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px;padding:48px 0 32px}
+.foot-brand p{font-size:13px;color:#66707d;line-height:1.75;margin-top:12px;max-width:340px}
+.foot h4{font-size:14px;font-weight:600;margin-bottom:10px}
+.foot-col a{display:block;font-size:13px;color:#5b6472;padding:5px 0;min-height:32px}
+.foot-col a:hover{color:var(--blue-d)}
+.foot-bottom{border-top:1px solid #eef2f7;padding:18px 0;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font-size:12px;color:#66707d}
+.foot-bottom a{color:#66707d}
+
+
+.eyebrow-light{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.28);color:#fff}
+.eyebrow-light i{background:#fff}
+.launch{background:#fff;padding:36px 0 0}
+.launch-card{display:grid;grid-template-columns:1.3fr .7fr;gap:32px;align-items:center;background:linear-gradient(115deg,#0b2247 0%,#0d3a86 55%,#1259d4 100%);border-radius:16px;padding:36px 40px;color:#fff;box-shadow:0 28px 60px -34px rgba(9,78,189,.55)}
+.launch-card h2{font-size:clamp(26px,2.8vw,36px);line-height:1.3;font-weight:600;letter-spacing:-.02em;margin:14px 0 10px;color:#fff}
+.launch-card p{font-size:15px;line-height:1.75;color:#d3e1f7;margin:0 0 18px;max-width:650px}
+.creds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 10px;margin-bottom:20px}
+.cred{display:flex;align-items:center;justify-content:space-between;gap:8px;min-width:0;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:8px;padding:8px 10px;font-size:12px;color:#eaf2ff}
+.cred span{font-weight:500;white-space:nowrap}
+.cred code{font:600 14px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;color:#fff;letter-spacing:.01em;white-space:nowrap}
+.launch-url{font:600 15px/1.55 ui-monospace,SFMono-Regular,Menlo,monospace;color:#fff;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:10px;padding:16px;word-break:break-all}
+.launch-note{font-size:12px;color:#eaf2ff;line-height:1.7;margin-top:12px}
+
+@media (max-width:1200px){
+  .brand-sub{display:none}
+}
+@media (max-width:1120px){
+  .head-phone{display:none}
+}
+@media (max-width:1180px){
+  .sol-grid{grid-template-columns:repeat(2,1fr)}
+  .vgrid{grid-template-columns:repeat(2,1fr)}
+  .vhead{align-items:flex-start;flex-direction:column;gap:8px}
+}
+@media (max-width:1100px){
+  .pgrid{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{gap:36px}
+  .brand-sub{display:none}
+}
+@media (max-width:1080px){
+  .nav,.head-phone{display:none}
+  .menu-btn{display:inline-flex}
+  .head-actions{gap:8px}
+  .head-actions .btn{display:none}
+  .mgrid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:900px){
+  .hero-grid,.ai-grid,.deploy-grid,.contact-grid{grid-template-columns:1fr;gap:32px}
+  .launch-card{grid-template-columns:1fr;gap:24px;padding:28px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .dgrid{grid-template-columns:1fr}
+  .sim-band{flex-direction:column;align-items:flex-start}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .hero{padding:40px 0 44px}
+  .section{padding:56px 0}
+  .ai{padding:56px 0}
+  .sim{padding:0 0 56px}
+}
+@media (max-width:600px){
+  .pgrid{grid-template-columns:1fr}
+  .container{width:min(1280px,100% - 32px)}
+  .mobile-nav{padding:10px 16px 18px}
+  .sim-band{padding:24px 20px}
+  .demo-head{padding:12px 14px}
+  .brand-name{font-size:20px}
+  .foot-grid{grid-template-columns:1fr}
+  .mgrid{grid-template-columns:1fr}
+  .sol-grid{grid-template-columns:1fr}
+  .vgrid{grid-template-columns:1fr}
+  .btn{padding:0 18px}
+  .launch{padding:24px 0 0}
+  .launch-card{padding:24px 20px}
+  .launch-url{font-size:13px}
+  .field-row{grid-template-columns:1fr}
+  .creds{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*:before,*:after{transition:none!important;animation:none!important}
+}
+
+
+.screens{background:radial-gradient(800px 380px at 86% 0%,#184ca8 0%,rgba(24,76,168,0) 68%),linear-gradient(150deg,#06152d 0%,#0b264d 58%,#0d356f 100%);color:#fff;padding:80px 0}
+.screen-kicker{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:600;letter-spacing:.08em;color:#9ec6ff}
+.screen-kicker:before{content:"";width:6px;height:6px;border-radius:50%;background:#6eb4ff}
+.screens h2{color:#fff;margin:12px 0}
+.screens-sub{color:#b9c8dd;font-size:16px;line-height:1.75;max-width:760px;margin-bottom:30px}
+.screen-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:20px;align-items:start}
+.screen-card{margin:0;border:1px solid rgba(255,255,255,.14);border-radius:14px;overflow:hidden;background:#0b1220;box-shadow:0 22px 50px rgba(0,0,0,.28)}
+.screen-card img{display:block;width:100%;height:auto}
+.screen-card figcaption{padding:14px 16px;font-size:13px;line-height:1.5;color:#b6c6dc;border-top:1px solid rgba(255,255,255,.08);background:rgba(3,10,22,.55)}
+.screens-cta{font-size:14px;margin-top:18px}
+.screens-cta a{color:#9dc5ff;text-decoration:underline}
+.screens-cta span{color:#567091;margin:0 8px}
+@media(max-width:800px){.screen-grid{grid-template-columns:1fr}}
+
+</style>
+<link href="assets/chat.css?v=1" rel="stylesheet"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "name": "OpenLBS", "alternateName": "OpenLBS LBS/GPS/北斗底座平台", "url": "https://openlbs.zwlbs.com:8444/", "description": "LBS 底座、GPS 底座、北斗底座平台，面向系统集成商、终端厂商和行业软件商，覆盖实时监控、对讲调度、公务用车等场景。"}, {"@type": "SoftwareApplication", "name": "OpenLBS 车联网底座平台", "applicationCategory": "BusinessApplication", "operatingSystem": "Web, Linux", "url": "https://openlbs.zwlbs.com:8444/", "description": "一套系统接入 318 种协议，覆盖定位、视频、对讲、报警、工单、合同与计费，支持私有化部署。", "inLanguage": "zh-CN"}]}</script>
+<link href="assets/i18n.css" rel="stylesheet"/><link href="https://openlbs.zwlbs.com:8444/" hreflang="zh-CN" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/en/" hreflang="en-US" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/es/" hreflang="es-ES" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/hi/" hreflang="hi-IN" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ar/" hreflang="ar-SA" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/pt/" hreflang="pt-BR" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ru/" hreflang="ru-RU" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ja/" hreflang="ja-JP" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/de/" hreflang="de-DE" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/fr/" hreflang="fr-FR" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/" hreflang="x-default" rel="alternate"/><meta content="zh_CN" property="og:locale"/><script src="assets/static-mirror.js"></script></head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+<header class="site-head">
+<div class="container head-in">
+<a aria-label="OpenLBS 首页" class="brand" href="#top">
+<svg aria-hidden="true" height="34" viewbox="0 0 32 36" width="30"><path d="M16 35Q1 23 1 15a15 15 0 1 1 30 0Q31 23 16 35" fill="#1366ec"></path><circle cx="16" cy="15" fill="#fff" r="8"></circle><circle cx="16" cy="15" fill="#09b9be" r="4"></circle></svg>
+<span class="brand-name">OpenLBS</span>
+<span class="brand-sub">LBS / GPS / 北斗底座</span>
+</a>
+<nav aria-label="主导航" class="nav">
+<a href="#product">平台能力</a>
+<a href="#demo-platform">演示平台</a>
+<a href="#cases">行业方案</a>
+<a href="insights/index.html">需求洞察</a>
+<a href="#verticals">细分系统</a>
+<a href="#modes">合作模式</a>
+<a href="#ai">AI 能力</a>
+<a href="#deploy">私有化部署</a>
+<a href="#talk">联系咨询</a>
+</nav>
+<div class="head-actions">
+<a class="head-phone" href="tel:4001515400">400-1515-400</a>
+<a class="btn btn-sm" href="https://voice.zwlbs.com:8433/" rel="noopener noreferrer" target="_blank">直接登录</a>
+<details class="lang-switch"><summary aria-label="Language: 简体中文"><span aria-hidden="true" class="lang-globe">🌐</span><span class="lang-code">中</span></summary><ul class="lang-menu"><li><a aria-current="page" href="./" hreflang="zh-CN" lang="zh-CN">简体中文</a></li><li><a href="en/" hreflang="en-US" lang="en-US">English</a></li><li><a href="es/" hreflang="es-ES" lang="es-ES">Español</a></li><li><a href="hi/" hreflang="hi-IN" lang="hi-IN">हिन्दी</a></li><li><a href="ar/" hreflang="ar-SA" lang="ar-SA">العربية</a></li><li><a href="pt/" hreflang="pt-BR" lang="pt-BR">Português</a></li><li><a href="ru/" hreflang="ru-RU" lang="ru-RU">Русский</a></li><li><a href="ja/" hreflang="ja-JP" lang="ja-JP">日本語</a></li><li><a href="de/" hreflang="de-DE" lang="de-DE">Deutsch</a></li><li><a href="fr/" hreflang="fr-FR" lang="fr-FR">Français</a></li></ul></details><button aria-controls="mobileNav" aria-expanded="false" aria-label="打开导航菜单" class="menu-btn" id="menuBtn" type="button">
+<svg aria-hidden="true" height="20" viewbox="0 0 20 20" width="20"><path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path></svg>
+</button>
+</div>
+</div>
+<nav aria-label="移动端导航" class="mobile-nav" hidden="" id="mobileNav">
+<a href="#product">平台能力</a>
+<a href="#demo-platform">演示平台</a>
+<a href="#cases">行业方案</a>
+<a href="insights/index.html">需求洞察</a>
+<a href="#verticals">细分系统</a>
+<a href="#modes">合作模式</a>
+<a href="#ai">AI 能力</a>
+<a href="#deploy">私有化部署</a>
+<a href="#talk">联系咨询</a>
+<a href="tel:4001515400">400-1515-400</a>
+<a class="btn" href="https://voice.zwlbs.com:8433/" rel="noopener noreferrer" target="_blank">直接登录</a>
+</nav>
+</header>
+<main id="main">
+<section class="hero" id="top">
+<div class="container hero-grid">
+<div class="hero-copy">
+<span class="eyebrow"><i></i>车联网底座平台 · 一个端口 318 种协议</span>
+<h1>OpenLBS 是 <em>LBS 底座、GPS 底座、北斗底座平台</em></h1>
+<p class="lead">从 GPS / 北斗车辆监控到工单结算，一套系统跑完：一个端口接入 318 种协议，实时监控、视频、报警、工单、备件、合同和计费都在一套系统里；客户常说的 GPS车辆监控平台、视频监控平台、定位平台、监控平台，都运行在这套底座上。支持私有化部署，数据留在自己的机房和数据库里。</p>
+<div class="hero-cta">
+<a class="btn" href="https://voice.zwlbs.com:8433/" rel="noopener noreferrer" target="_blank">直接登录平台</a>
+<a class="btn btn-ghost" href="solutions/monitor.html">实时监控平台</a>
+</div>
+<div class="stats">
+<div><b>318</b><span>种协议，一个端口接入</span></div>
+<div><b>16</b><span>个业务域，一套系统</span></div>
+<div><b>12</b><span>个 AI Agent</span></div>
+<div><b>33</b><span>个设备档位模拟器</span></div>
+</div>
+</div>
+<div class="hero-visual">
+<div class="demo" id="demo">
+<div class="demo-head">
+<strong id="demoTitle">冷链运输 · 行程复盘</strong>
+<span class="chip-sim">模拟数据</span>
+</div>
+<div aria-label="选择业务场景" class="demo-scenes" role="group">
+<button aria-pressed="true" data-scene="cold" type="button">冷链</button>
+<button aria-pressed="false" data-scene="fuel" type="button">工程机械</button>
+<button aria-pressed="false" data-scene="fleet" type="button">车队</button>
+</div>
+<div class="demo-map">
+<svg aria-label="虚构街区路线图，选择下方时间点查看设备状态" role="img" viewbox="0 0 600 310">
+<defs>
+<pattern height="94" id="blocks" patterntransform="rotate(-14)" patternunits="userSpaceOnUse" width="134">
+<rect fill="#fbfdff" height="94" width="134"></rect>
+<path d="M4 4h72v41H4zM80 4h48v41H80zM4 49h36v39H4zM44 49h84v39H44z" fill="#e0e9f6"></path>
+<path d="M8 9h57v20H8zM85 10h34v26H85zM49 56h56v23H49z" fill="#d6e2f3"></path>
+</pattern>
+<path d="M65 253L176 225Q184 223 182 215L169 163Q167 155 175 153L299 122L377 102Q386 100 389 110L406 177Q409 186 418 184L487 167Q496 164 493 154L474 80Q472 72 481 70L540 55" id="route"></path>
+</defs>
+<rect fill="url(#blocks)" height="310" width="600"></rect>
+<path d="M345 -10C278 55 401 154 288 211S228 277 160 330" fill="none" stroke="#b2d8fa" stroke-width="40"></path>
+<path d="M22 116l87-22 21 83-87 22zM424 247l112-28 12 48-112 28z" fill="#bce5d6"></path>
+<g fill="none" stroke="#fff" stroke-width="11">
+<path d="M-5 271L610 117M88 -20L180 345M410 -20L498 330M-30 201L620 35"></path>
+<use href="#route" stroke-width="13"></use>
+<use href="#route" stroke="#1366ec" stroke-width="7"></use>
+</g>
+<g fill="#fff" stroke="#0b57d0" stroke-width="5">
+<circle cx="65" cy="253" r="8"></circle><circle cx="299" cy="122" r="8"></circle><circle cx="540" cy="55" r="8"></circle>
+</g>
+<g fill="#425e80" font-size="16" font-weight="600">
+<text x="43" y="285">起点</text><text x="525" y="91">终点</text>
+</g>
+<g id="pin" transform="translate(299 122)">
+<circle fill="#ff732e" opacity=".23" r="31"></circle>
+<circle fill="#ed600c" r="14" stroke="#fff" stroke-width="5"></circle>
+</g>
+</svg>
+<div aria-live="polite" class="tag" id="status">09:45 · 9.6°C</div>
+</div>
+<div aria-label="选择行程时间点" class="demo-times" role="group">
+<button aria-pressed="false" data-time="0" type="button"><b>09:10</b><span>4.2°C</span></button>
+<button aria-pressed="true" data-time="1" type="button"><b>09:45</b><span>9.6°C</span></button>
+<button aria-pressed="false" data-time="2" type="button"><b>10:30</b><span>5.1°C</span></button>
+</div>
+<p class="demo-foot">点击场景与时间点，查看对应位置与读数；仅为交互示意。</p>
+</div>
+</div>
+</div>
+</section>
+<section class="launch" id="demo-platform">
+<div class="container">
+<div class="launch-card">
+<div>
+<span class="eyebrow eyebrow-light"><i></i>在线体验</span>
+<h2>直接进入 OpenLBS 演示平台</h2>
+<p>选择对应角色账号登录，查看车辆监控、报警处置、工单和对讲调度的实际操作，先体验流程再沟通方案。</p>
+<div class="creds">
+<div class="cred"><span>平台管理员</span><code>13800138000 / 123456</code></div>
+<div class="cred"><span>客服</span><code>13800138001 / 123456</code></div>
+<div class="cred"><span>工程师</span><code>13800138003 / 123456</code></div>
+</div>
+<a class="btn btn-light" href="https://voice.zwlbs.com:8433/" rel="noopener noreferrer" target="_blank">直接登录平台 ↗</a>
+</div>
+<div>
+<div class="launch-url">https://voice.zwlbs.com:8433/</div>
+<p class="launch-note">演示环境，请按角色选择账号体验；请勿录入真实设备、车辆轨迹和个人敏感数据。</p>
+</div>
+</div>
+</div>
+</section>
+<section class="section" id="product">
+<div class="container">
+<div class="sec-head">
+<h2>一个可复用的车联网底座，覆盖从接入到结算</h2>
+<p>市面上的车联网平台，要么只管车、业务还要另买几套系统，要么只认自家终端。OpenLBS 把协议接入、车辆监控、报警、工单、备件、库存、合同与计费做成一套可复用的车联网底座。</p>
+<p>系统集成商、终端厂商和行业软件商可以在这个底座上交付自己的行业方案，不必从零搭建底层能力。</p>
+</div>
+<div aria-label="按能力分类筛选" class="tabs" role="group">
+<button aria-pressed="true" data-filter="all" type="button">全部</button>
+<button aria-pressed="false" data-filter="connect" type="button">接入与监控</button>
+<button aria-pressed="false" data-filter="schedule" type="button">调度与协同</button>
+<button aria-pressed="false" data-filter="ops" type="button">运营与部署</button>
+</div>
+<div class="pgrid" id="pgrid">
+<article class="pcard" data-cat="connect">
+<span class="picon">协议</span>
+<h3>318 种协议，一个端口接入</h3>
+<p>多品牌终端统一接入与管理；终端默认拒绝自动注册，安全设计前置。</p>
+<a class="plink" href="#details">了解能力 →</a>
+</article>
+<article class="pcard" data-cat="connect">
+<span class="picon">定位</span>
+<h3>异常自动挑出，按严重度排序</h3>
+<p>超速、急刹、在哪停多久、哪段失联自动识别，点一下直达那一刻；车队树按在线、离线、未定位三档分色。</p>
+<a class="plink" href="#details">了解能力 →</a>
+</article>
+<article class="pcard" data-cat="connect">
+<span class="picon">轨迹</span>
+<h3>轨迹回放与三车叠加对比</h3>
+<p>轨迹回放自动标出 5 类异常，异常、报警和围栏合成一张全景清单；3 台车轨迹三色叠加，用于追尾定责与路线优化。</p>
+<a class="plink" href="#details">了解能力 →</a>
+</article>
+<article class="pcard" data-cat="connect">
+<span class="picon">外设</span>
+<h3>15 类传感器外设</h3>
+<p>油量、温度、湿度、正反转、载重、胎压、工时、电量等，按车辆真实安装显示，没装的不假装有；支持批量下发配置。</p>
+<a class="plink" href="#details">了解能力 →</a>
+</article>
+<article class="pcard" data-cat="schedule">
+<span class="picon">视频</span>
+<h3>JT/T 1078 与 GB/T 28181 双通道</h3>
+<p>车载视频与国标视频双通道；卡住自动换档，不黑屏；录像对着车端硬盘按天查，带宽和存储成本不随摄像头数量膨胀。</p>
+<a class="plink" href="#details">了解能力 →</a>
+</article>
+<article class="pcard" data-cat="schedule">
+<span class="picon">对讲</span>
+<h3>集群对讲，存量设备批量接入</h3>
+<p>存量对讲机换一个文件即可接入，应用层一行代码不改、功能不减；强插、监听、话权管理、加密中继、录音留痕。</p>
+<a class="plink" href="#details">了解能力 →</a>
+</article>
+<article class="pcard" data-cat="schedule">
+<span class="picon">工单</span>
+<h3>报警一键转工单</h3>
+<p>报警覆盖 JT/T 808、JT/T 1078 与苏标，一条不漏，可逐条开关、一键转工单；工单全流程可视化，AI 智能派单。</p>
+<a class="plink" href="#details">了解能力 →</a>
+</article>
+<article class="pcard" data-cat="ops">
+<span class="picon">运营</span>
+<h3>16 个业务域，一套系统</h3>
+<p>工单、客户、备件、库存、SIM 卡与计费一套管理，SLA 自动推算，不用另买几套系统拼起来。</p>
+<a class="plink" href="#details">了解能力 →</a>
+</article>
+<article class="pcard" data-cat="ops">
+<span class="picon">AI</span>
+<h3>DeepSeek 12 个 AI Agent</h3>
+<p>一句话建单，自动提取实体、匹配客户、智能决策，一键建单并自动流转；Agent 覆盖客服、派单、诊断、知识、安全、分析。</p>
+<a class="plink" href="#ai">了解 AI 能力 →</a>
+</article>
+<article class="pcard" data-cat="ops">
+<span class="picon">部署</span>
+<h3>内网私有化，隔离也能用</h3>
+<p>物理隔离内网零公网请求，底图瓦片全部来自内网服务器；高德、OSM 多源可切，本地路网带限速。</p>
+<a class="plink" href="#deploy">了解部署方式 →</a>
+</article>
+<article class="pcard" data-cat="ops">
+<span class="picon">安全</span>
+<h3>11 种角色、149 个权限点</h3>
+<p>操作留痕、审计齐全；输入服务器 IP 与 root 密码即可自动安装，全程审计留痕。</p>
+<a class="plink" href="#details">了解能力 →</a>
+</article>
+<article class="pcard" data-cat="connect">
+<span class="picon">模拟</span>
+<h3>自带终端模拟器</h3>
+<p>覆盖 33 个设备档位、9 个业务场景，支持 GB/T 28181 模拟与压测引擎，演示、联调、验收全链路可跑通。</p>
+<a class="plink" href="#talk">核对终端兼容性 →</a>
+</article>
+</div>
+<p class="dnote">以上为产品能力说明，具体版本支持范围、性能指标和部署条件以项目评估为准。</p>
+</div>
+</section>
+<section class="section gray" id="cases">
+<div class="container">
+<div class="sec-head">
+<h2>行业解决方案</h2>
+<p>覆盖冷链、工程机械、叉车安全、公务用车、对讲调度、能源管理等场景，把车辆监控、调度协同与运营结算放在一套系统里；已接入的细分系统可在下方直接进入。</p>
+</div>
+<div class="sol-grid">
+<article class="sol-card">
+<div class="sol-art">
+<svg aria-hidden="true" preserveaspectratio="xMidYMid slice" viewbox="0 0 360 168">
+<defs><lineargradient id="g-cold" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0b3b8f"></stop><stop offset="1" stop-color="#2f86ff"></stop></lineargradient></defs>
+<rect fill="url(#g-cold)" height="168" width="360"></rect>
+<path d="M16 128C86 100 146 148 216 112S310 96 348 62" fill="none" stroke="#7eb6ff" stroke-dasharray="3 10" stroke-linecap="round" stroke-width="2"></path>
+<g fill="none" opacity=".92" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M64 104V74a8 8 0 0116 0v30a15 15 0 11-16 0z"></path><path d="M72 82v26"></path>
+<rect height="52" rx="4" width="112" x="140" y="64"></rect><path d="M252 78h32l20 20v18h-52z"></path>
+<circle cx="168" cy="118" r="11"></circle><circle cx="286" cy="118" r="11"></circle>
+<path d="M140 94h112"></path><path d="M52 130h256"></path>
+</g>
+</svg>
+</div>
+<div class="sol-body">
+<h3>冷链运输</h3>
+<p>超温发生在哪个路段？对照温度读数与行程轨迹，复核装卸和运输时段；需要现场处理时，从报警直接转工单。</p>
+<a class="plink" href="?scene=cold#demo">查看温度示例 →</a>
+</div>
+</article>
+<article class="sol-card">
+<div class="sol-art">
+<svg aria-hidden="true" preserveaspectratio="xMidYMid slice" viewbox="0 0 360 168">
+<defs><lineargradient id="g-fuel" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0e3f78"></stop><stop offset="1" stop-color="#1b83c9"></stop></lineargradient></defs>
+<rect fill="url(#g-fuel)" height="168" width="360"></rect>
+<g fill="none" opacity=".92" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M40 128h186v-30H40zM226 98h60l22 30H226z"></path>
+<circle cx="86" cy="128" r="14"></circle><circle cx="270" cy="128" r="14"></circle>
+<path d="M70 98l40-50 62 18-26 14"></path>
+<path d="M110 48l-10 36"></path>
+<path d="M172 66l20 8-6 22-22-6z" fill="rgba(255,255,255,.16)"></path>
+<path d="M18 146h324"></path>
+</g>
+</svg>
+</div>
+<div class="sol-body">
+<h3>工程机械</h3>
+<p>油位下降时，设备在动吗？核对设备位置、工时和油位，派工程师现场复查；需要更换传感器时，同步管理备件和库存。</p>
+<a class="plink" href="?scene=fuel#demo">查看油位示例 →</a>
+</div>
+</article>
+<article class="sol-card">
+<div class="sol-art">
+<svg aria-hidden="true" preserveaspectratio="xMidYMid slice" viewbox="0 0 360 168">
+<defs><lineargradient id="g-fleet" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#12305f"></stop><stop offset="1" stop-color="#3b6fe0"></stop></lineargradient></defs>
+<rect fill="url(#g-fleet)" height="168" width="360"></rect>
+<g fill="none" opacity=".95" stroke-linecap="round" stroke-linejoin="round">
+<path d="M24 126C84 86 124 116 174 76S264 56 328 34" stroke="#7ee0ff" stroke-width="3"></path>
+<path d="M30 96C90 56 140 92 190 62S270 44 336 70" stroke="#ffd37a" stroke-dasharray="4 8" stroke-width="3"></path>
+<path d="M34 140C94 108 150 138 204 102S286 86 340 100" stroke="#a9f0c0" stroke-dasharray="2 7" stroke-width="3"></path>
+<circle cx="73" cy="63" fill="#7ee0ff" r="6"></circle><circle cx="190" cy="62" fill="#ffd37a" r="6"></circle><circle cx="264" cy="114" fill="#a9f0c0" r="6"></circle>
+</g>
+</svg>
+</div>
+<div class="sol-body">
+<h3>车队管理</h3>
+<p>车辆在哪儿停留了多久？核对停留与失联时段，联查车载录像；调度员可通过集群对讲联系驾驶员，复核配送延误。</p>
+<a class="plink" href="?scene=fleet#demo">查看停留示例 →</a>
+</div>
+</article>
+<article class="sol-card">
+<div class="sol-art">
+<svg aria-hidden="true" preserveaspectratio="xMidYMid slice" viewbox="0 0 360 168">
+<defs><lineargradient id="g-forklift" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#7a4b00"></stop><stop offset="1" stop-color="#f0a11a"></stop></lineargradient></defs>
+<rect fill="url(#g-forklift)" height="168" width="360"></rect>
+<g fill="none" opacity=".94" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<rect height="42" rx="6" width="108" x="78" y="80"></rect>
+<path d="M112 80V56h38v24"></path>
+<path d="M186 80h20v50h-20"></path>
+<path d="M206 108h50M206 122h50"></path>
+<circle cx="106" cy="128" r="13"></circle><circle cx="168" cy="128" r="13"></circle>
+<rect fill="rgba(255,255,255,.15)" height="26" rx="3" width="32" x="224" y="86"></rect>
+<path d="M30 146h300" opacity=".65" stroke-width="2"></path>
+</g>
+</svg>
+</div>
+<div class="sol-body">
+<h3>叉车安全</h3>
+<p>叉车超速、急刹或长时间停留？结合位置、车载视频和叉车模块复核异常，发现问题可一键转工单。</p>
+<a class="plink" href="solutions/forklift.html">查看叉车安全方案 →</a>
+</div>
+</article>
+<article class="sol-card">
+<div class="sol-art">
+<svg aria-hidden="true" preserveaspectratio="xMidYMid slice" viewbox="0 0 360 168">
+<defs><lineargradient id="g-official" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#1d355f"></stop><stop offset="1" stop-color="#4f6fe0"></stop></lineargradient></defs>
+<rect fill="url(#g-official)" height="168" width="360"></rect>
+<path d="M76 64c34-24 62 2 92-14s36-20 68-8" fill="none" stroke="#9db9ff" stroke-dasharray="4 8" stroke-linecap="round" stroke-width="2.5"></path>
+<g fill="none" opacity=".94" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<rect height="36" rx="9" width="120" x="92" y="78"></rect>
+<path d="M112 78l20-24h42l22 24"></path>
+<circle cx="130" cy="120" r="12"></circle><circle cx="232" cy="120" r="12"></circle>
+<path d="M52 144h256" opacity=".65" stroke-width="2"></path>
+<path d="M306 52c-8 0-14 6-14 14 0 10 14 23 14 23s14-13 14-23c0-8-6-14-14-14z" fill="rgba(255,255,255,.16)"></path>
+</g>
+</svg>
+</div>
+<div class="sol-body">
+<h3>公务用车</h3>
+<p>车辆去了哪里、停留多久、有没有异常？结合定位、轨迹回放和报警清单核对用车行程，需要处理时转工单跟进。</p>
+<a class="plink" href="solutions/official.html">查看公务用车方案 →</a>
+</div>
+</article>
+<article class="sol-card">
+<div class="sol-art">
+<svg aria-hidden="true" preserveaspectratio="xMidYMid slice" viewbox="0 0 360 168">
+<defs><lineargradient id="g-ptt" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0b3f52"></stop><stop offset="1" stop-color="#1286a0"></stop></lineargradient></defs>
+<rect fill="url(#g-ptt)" height="168" width="360"></rect>
+<g fill="none" opacity=".94" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M108 58c-18 22-18 50 0 72M82 46c-28 30-28 68 0 96"></path>
+<path d="M252 58c18 22 18 50 0 72M278 46c28 30 28 68 0 96"></path>
+<rect height="74" rx="9" width="72" x="144" y="62"></rect>
+<circle cx="166" cy="88" r="9"></circle>
+<path d="M184 82h20M184 96h14"></path>
+<path d="M160 120h40"></path>
+</g>
+</svg>
+</div>
+<div class="sol-body">
+<h3>对讲调度</h3>
+<p>一线对讲 PTT 与调度台桌面端协同；存量对讲机换一个文件即可接入，支持强插、监听、话权管理、加密中继、AI 降噪和录音留痕。</p>
+<a class="plink" href="solutions/ptt.html">查看对讲调度方案 →</a>
+</div>
+</article>
+<article class="sol-card">
+<div class="sol-art">
+<svg aria-hidden="true" preserveaspectratio="xMidYMid slice" viewbox="0 0 360 168">
+<defs><lineargradient id="g-energy" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0b3b2d"></stop><stop offset="1" stop-color="#1f9b6a"></stop></lineargradient></defs>
+<rect fill="url(#g-energy)" height="168" width="360"></rect>
+<g fill="none" opacity=".94" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<rect height="76" rx="11" width="126" x="116" y="56"></rect>
+<path d="M242 78h18v32h-18"></path>
+<path d="M168 66l-28 38h26l-10 28 36-44h-26z" fill="rgba(255,255,255,.2)"></path>
+<path d="M52 148h256" opacity=".65" stroke-width="2"></path>
+</g>
+</svg>
+</div>
+<div class="sol-body">
+<h3>能源管理</h3>
+<p>油量、电量、工时按车辆实际安装采集，与位置和作业时段一起查看；需要现场核对时转工单。</p>
+<a class="plink" href="solutions/energy.html">查看能源管理方案 →</a>
+</div>
+</article>
+<article class="sol-card">
+<div class="sol-art">
+<svg aria-hidden="true" preserveaspectratio="xMidYMid slice" viewbox="0 0 360 168">
+<defs><lineargradient id="g-cta" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f2f7ff"></stop><stop offset="1" stop-color="#dfeeff"></stop></lineargradient></defs>
+<rect fill="url(#g-cta)" height="168" width="360"></rect>
+<g fill="none" opacity=".58" stroke="#1366ec" stroke-linecap="round" stroke-width="3">
+<circle cx="180" cy="84" r="40"></circle>
+<path d="M180 62v44M158 84h44"></path>
+<path d="M62 54h38M81 35v38M262 114h28M276 100v28"></path>
+<path d="M68 126c28-18 44 12 72-4M246 42c-28-18-44 12-72-4" stroke-dasharray="3 8"></path>
+</g>
+</svg>
+</div>
+<div class="sol-body">
+<h3>需要定制行业方案？</h3>
+<p>把你的终端清单、业务流程和现有系统发给我们，评估接入范围、交付方式与周期。</p>
+<a class="plink" href="#talk">咨询方案评估 →</a>
+</div>
+</article>
+</div>
+<div class="verticals" id="verticals">
+<div class="vhead">
+<div>
+<span class="eyebrow"><i></i>细分系统直达</span>
+<h3>四个已接入的细分系统</h3>
+<p>叉车安全、冷链运输、能源管理、安全帽。点击在当前页进入对应系统的真实界面，浏览器返回键即可回到官网；官网方案页继续保留，便于对照能力与交付边界。</p>
+</div>
+<a class="plink" href="#details">看十个能力切面 →</a>
+</div>
+<div class="vgrid">
+<a class="vcard" href="https://voice.zwlbs.com:8433/solutions/forklift#overview">
+<span class="vtop"><span>VERTICAL 01</span><span>叉车安全</span></span>
+<strong>每台叉车、每次作业<br/>都有安全边界</strong>
+<span class="vdesc">叉车台账、实时告警、司机行为与作业区域</span>
+<span class="vgo">进入叉车安全系统 →</span>
+</a>
+<a class="vcard" href="https://voice.zwlbs.com:8433/solutions/cold-chain#overview">
+<span class="vtop"><span>VERTICAL 02</span><span>冷链运输</span></span>
+<strong>每一度温度<br/>都有迹可循</strong>
+<span class="vdesc">温湿度、冷机状态、超温告警与电子温控单</span>
+<span class="vgo">进入冷链运输系统 →</span>
+</a>
+<a class="vcard" href="https://voice.zwlbs.com:8433/solutions/energy#overview">
+<span class="vtop"><span>VERTICAL 03</span><span>能源管理</span></span>
+<strong>每一升油、每一度电<br/>算成一本可审的账</strong>
+<span class="vdesc">油电、工时、成本与工单</span>
+<span class="vgo">进入能源管理系统 →</span>
+</a>
+<a class="vcard" href="https://voice.zwlbs.com:8433/solutions/safety-helmet#overview">
+<span class="vtop"><span>VERTICAL 04</span><span>安全帽</span></span>
+<strong>每顶安全帽、每次告警<br/>都收进一条安全链</strong>
+<span class="vdesc">人帽绑定、在线佩戴、SOS 与班组调度</span>
+<span class="vgo">进入安全帽系统 →</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<section class="screens" id="interface">
+<div class="container">
+<span class="screen-kicker">真实功能界面</span>
+<h2>先看界面，再聊项目</h2>
+<p class="screens-sub">演示环境实拍：运营监控大屏与报警处置队列。部分演示标识已脱敏，实际界面以演示平台为准。</p>
+<div class="screen-grid">
+<figure class="screen-card"><img alt="OpenLBS 运营监控大屏，展示在线率、里程、告警与趋势" height="1000" loading="lazy" src="images/screens/monitor-dashboard.webp" width="1600"/><figcaption>运营监控大屏：在线率、里程、告警和趋势</figcaption></figure>
+<figure class="screen-card"><img alt="OpenLBS 报警中心，展示报警队列与位置地图" height="1000" loading="lazy" src="images/screens/alarm-center.webp" width="1600"/><figcaption>报警中心：报警队列、位置与处置时限</figcaption></figure>
+</div>
+<p class="screens-cta"><a href="https://voice.zwlbs.com:8433/" rel="noopener noreferrer" target="_blank">直接登录平台查看完整界面 ↗</a><span>·</span><a href="solutions/monitor.html">查看实时监控平台专题 →</a></p>
+</div>
+</section>
+<section class="section" id="details">
+<div class="container">
+<div class="sec-head">
+<h2>从定位到结算，逐项看细节</h2>
+<p>十个能力切面，覆盖车辆、设备、视频、对讲、地图、多端、运营、AI、安全和验收。</p>
+</div>
+<div class="dgrid">
+<article class="dgroup">
+<div class="dlabel">定位 / 不止“车在哪”</div>
+<h3>异常自动挑出来，点一下直达那一刻</h3>
+<ul>
+<li>超速、急刹、在哪停多久、哪段失联，自动挑出并按严重度排好，点击直达事发时刻。</li>
+<li>车队树按在线、离线、未定位三档分色，失联与未定位区分清楚。</li>
+<li>轨迹回放自动标出 5 类异常，异常、报警和围栏合成一张全景清单。</li>
+<li>3 台车轨迹三色叠加对比，用于追尾定责、路线优化。</li>
+<li>报警覆盖 JT/T 808、JT/T 1078 与苏标，一条不漏，可逐条开关、一键转工单。</li>
+<li>冷链、新能源、叉车、驾驶员垂直模块直接长在工作台，不用跳系统。</li>
+</ul>
+</article>
+<article class="dgroup">
+<div class="dlabel">传感器 / 装了什么看什么</div>
+<h3>按车辆真实安装显示，不假装有</h3>
+<ul>
+<li>油量、温度、湿度、正反转、载重、胎压、工时、电量等 15 类外设。</li>
+<li>按这台车实际安装的外设显示，没装的不显示。</li>
+<li>左栏选车、右栏配外设，同屏一次搞定。</li>
+<li>支持批量下发同一套外设配置。</li>
+</ul>
+</article>
+<article class="dgroup">
+<div class="dlabel">视频 / 点开就有画面</div>
+<h3>双通道视频，不黑屏</h3>
+<ul>
+<li>JT/T 1078 车载视频与 GB/T 28181 国标视频双通道。</li>
+<li>卡住自动换档，不黑屏；首帧预热命中 1 秒级。</li>
+<li>录像对着车端硬盘按天查，带宽和存储成本不随摄像头数量膨胀。</li>
+</ul>
+</article>
+<article class="dgroup">
+<div class="dlabel">对讲 / 能喊话，也能接存量机器</div>
+<h3>换一个文件，存量对讲机接入服务器</h3>
+<ul>
+<li>客户已有对讲机换一个文件即可接入，应用层一行代码不改、功能不减。</li>
+<li>调度台支持强插、监听、话权管理、加密中继、声纹识别、AI 降噪、录音留痕。</li>
+</ul>
+</article>
+<article class="dgroup">
+<div class="dlabel">地图 / 内网也能用</div>
+<h3>物理隔离内网零公网请求</h3>
+<ul>
+<li>底图瓦片全部来自内网服务器，隔离内网也能看地图。</li>
+<li>开屏即一段“从太空落到场地”的 3D 数字孪生。</li>
+<li>高德、OSM 多源可切，本地路网带限速，基站库覆盖 60 国。</li>
+</ul>
+</article>
+<article class="dgroup">
+<div class="dlabel">多端入口 / 七端一套系统</div>
+<h3>每种角色都有自己的入口</h3>
+<ul>
+<li>车队老板的监控 App、一线人员的对讲 PTT、调度台的桌面程序。</li>
+<li>工程师现场 App、管理员移动决策等，共七个端，共用一套系统。</li>
+</ul>
+</article>
+<article class="dgroup">
+<div class="dlabel">运营中台 / 16 个业务域</div>
+<h3>车联网与业务是一套系统</h3>
+<ul>
+<li>工单全流程可视化，客户、备件、库存、SIM 卡与计费一套管理。</li>
+<li>AI 智能派单、SLA 自动推算，不用另买几套系统拼起来。</li>
+</ul>
+</article>
+<article class="dgroup">
+<div class="dlabel">AI / DeepSeek 12 个智能体</div>
+<h3>一句话建单，自动流转</h3>
+<ul>
+<li>输入“张三 138****5678 叉车无法启动，紧急”，自动提取实体、匹配客户、智能决策，一键建单并自动流转。</li>
+<li>12 个 AI Agent 覆盖客服、派单、诊断、知识、安全、分析。</li>
+</ul>
+</article>
+<article class="dgroup">
+<div class="dlabel">安全与部署 / 数据在自己手里</div>
+<h3>自有机房、自有数据库</h3>
+<ul>
+<li>数据在自有机房、自己的数据库里，不受任何第三方服务器控制。</li>
+<li>11 种角色、149 个权限点，操作留痕、审计齐全。</li>
+<li>终端默认拒绝自动注册；支持输入服务器 IP 与 root 密码自动安装，全程审计留痕。</li>
+</ul>
+</article>
+<article class="dgroup">
+<div class="dlabel">验收 / 自带终端模拟器</div>
+<h3>没有真机，也能先跑通全链路</h3>
+<ul>
+<li>覆盖 33 个设备档位、9 个业务场景。</li>
+<li>支持 GB/T 28181 模拟与压测引擎，演示、联调、验收全链路可跑通。</li>
+</ul>
+</article>
+</div>
+<p class="dnote">以上为产品能力说明，具体版本支持范围、性能指标和部署条件以项目评估为准。</p>
+</div>
+</section>
+<section class="section gray" id="modes">
+<div class="container">
+<div class="sec-head">
+<h2>五种合作方式，选适合你的启动路径</h2>
+<p>无论是部署到自己的机房、做自己的品牌，还是把平台和硬件一起交付，都有对应模式。具体范围、交付方式与方案按项目确认。 <a class="plink" href="solutions/partner.html">查看渠道伙伴合作 →</a></p>
+</div>
+<div class="mgrid">
+<article class="mcard">
+<span class="mtag">部署</span>
+<h3>私有化部署</h3>
+<p>部署到客户自有机房和数据库，支持物理隔离内网，数据自主可控；输入服务器 IP 与 root 密码即可自动安装。</p>
+<a class="mlink" href="?scene=private#talk">咨询私有化部署 →</a>
+</article>
+<article class="mcard">
+<span class="mtag">源码</span>
+<h3>源码授权</h3>
+<p>提供标准化产品的源码授权，用于自有项目二次开发与长期维护；授权范围、项目数量和再分发限制以合同为准。</p>
+<a class="mlink" href="?scene=oem#talk">咨询源码授权 →</a>
+</article>
+<article class="mcard">
+<span class="mtag">品牌</span>
+<h3>OEM 合作</h3>
+<p>以合作伙伴品牌集成到自有产品或平台，由伙伴面向客户交付；品牌、授权与商业分成按协议约定。</p>
+<a class="mlink" href="?scene=oem#talk">咨询 OEM 合作 →</a>
+</article>
+<article class="mcard">
+<span class="mtag">定制</span>
+<h3>项目定制开发</h3>
+<p>围绕行业流程做模块定制、接口对接和现场流程配置，按范围与工期单独评估。</p>
+<a class="mlink" href="?scene=custom#talk">咨询项目定制 →</a>
+</article>
+<article class="mcard">
+<span class="mtag">软硬件</span>
+<h3>软硬件一体化</h3>
+<p>平台与终端、传感器等硬件一体交付与联调，减少客户自行拼装；硬件与软件费用分别列示。</p>
+<a class="mlink" href="?scene=hw#talk">咨询软硬件方案 →</a>
+</article>
+<article class="mcard promo">
+<span class="mtag">轻量启动</span>
+<h3>先跑通一个场景，再扩展到更多业务域</h3>
+<div class="promo-title">标准包<small> / 远程交付</small></div>
+<p>适合标准私有化部署或轻量软硬件组合：远程交付、快速验收，先解决一个业务问题，再扩展业务域与项目数量。</p>
+<a class="btn promo-btn" href="#talk">咨询适合的方案</a>
+</article>
+</div>
+<p class="dnote">以上合作模式、交付范围与报价均需按项目确认，具体方案以项目评估为准。</p>
+</div>
+</section>
+<section class="section" id="insights">
+<div class="container">
+<div class="sec-head">
+<h2>客户到底在买什么？</h2>
+<p>从公开招标和采购公告，拆解 GPS/北斗、公务用车、对讲调度的真实技术要求和采购门槛。 <a class="plink" href="insights/what-is-lbs-gps-beidou-base-platform.html">什么是LBS/GPS/北斗底座？</a> <a class="plink" href="insights/index.html">全部需求观察 →</a></p>
+</div>
+<div class="mgrid">
+<article class="mcard">
+<span class="mtag">GPS / 北斗 / 视频</span>
+<h3>2026 北斗车辆监控采购要求</h3>
+<p>单北斗、JT/T 808/1078、盲区补传、FOTA、视频接入与现有平台对接。</p>
+<a class="mlink" href="insights/gps-beidou-procurement-2026.html">阅读需求观察 →</a>
+</article>
+<article class="mcard">
+<span class="mtag">公务用车</span>
+<h3>公车平台不只是定位</h3>
+<p>申请审批、派车订单、轨迹围栏、多地图、微信小程序、通知和大屏。</p>
+<a class="mlink" href="insights/official-vehicle-procurement-2026.html">阅读需求观察 →</a>
+</article>
+<article class="mcard">
+<span class="mtag">对讲调度</span>
+<h3>语音/音视频调度采购门槛</h3>
+<p>旧系统级联、WebRTC、热备、国产化、5G 与省市县多级节点。</p>
+<a class="mlink" href="insights/voice-dispatch-procurement-2026.html">阅读需求观察 →</a>
+</article>
+</div>
+</div>
+</section>
+<section class="ai" id="ai">
+<div class="container ai-grid">
+<div>
+<h2>AI：接的是 DeepSeek，一句话完成建单</h2>
+<p>客服、派单、诊断、知识、安全、分析，12 个 AI Agent 参与运营。输入一句报修，系统自动提取实体、匹配客户、智能决策，一键建单并自动流转。</p>
+<div class="achips">
+<span>客服</span><span>派单</span><span>诊断</span><span>知识</span><span>安全</span><span>分析</span>
+</div>
+<a class="btn btn-light" href="https://voice.zwlbs.com:8433/" rel="noopener noreferrer" target="_blank">直接登录平台</a>
+</div>
+<div aria-label="一句话建单界面示意" class="ai-card">
+<div class="ai-card-head"><span>一句话建单 · 界面示意</span><span>模拟数据</span></div>
+<div class="ai-msg">
+<small>一线人员发送</small>
+        张三 138****5678 叉车无法启动，紧急
+      </div>
+<div class="ai-result">
+<span>客户已匹配</span><span>设备：叉车</span><span>优先级：紧急</span>
+</div>
+<div class="ai-done"><i class="dot-ok"></i>已生成工单并自动流转</div>
+<p class="ai-note">界面示意，非实际系统截图；具体 AI 能力与部署方式以项目评估为准。</p>
+</div>
+</div>
+</section>
+<section class="section gray" id="deploy">
+<div class="container deploy-grid">
+<div>
+<div class="sec-head" style="margin-bottom:0">
+<h2>私有化部署，数据留在自己手里</h2>
+<p>输入服务器 IP 与 root 密码即可自动安装，全程审计留痕。客户、设备、工单和计费数据都在自己的数据库里。</p>
+</div>
+<ul class="checklist">
+<li>自有机房、自有数据库，不受任何第三方服务器控制。</li>
+<li>物理隔离内网可用：底图瓦片全部来自内网服务器，零公网请求。</li>
+<li>七个端，一套系统：老板监控 App、一线 PTT、调度台桌面程序、工程师现场 App、管理员移动决策等。</li>
+<li>11 种角色、149 个权限点，操作留痕、审计齐全；终端默认拒绝自动注册。</li>
+<li>自带终端模拟器，覆盖 33 个设备档位、9 个业务场景。</li>
+</ul>
+<a class="btn" href="#talk">获取部署评估</a>
+</div>
+<div aria-label="OpenLBS 私有化部署结构示意" class="arch">
+<div class="arch-head"><span>部署结构示意</span><span>客户自有机房</span></div>
+<div class="layer"><span class="layer-label">终端层</span><span class="layer-items"><span>GPS / 北斗终端</span><span>传感器</span><span>对讲机</span><span>摄像头</span></span></div>
+<div class="layer"><span class="layer-label">接入层</span><span class="layer-items"><span>318 种协议</span><span>默认拒绝自动注册</span></span></div>
+<div class="layer"><span class="layer-label">能力层</span><span class="layer-items"><span>定位与轨迹</span><span>视频</span><span>对讲</span><span>报警</span><span>内网地图瓦片</span></span></div>
+<div class="layer"><span class="layer-label">运营层</span><span class="layer-items"><span>工单</span><span>客户</span><span>备件与库存</span><span>SIM 与计费</span><span>SLA</span></span></div>
+<div class="layer data"><span class="layer-label">数据层</span><span class="layer-items"><span>客户自有数据库</span><span>操作审计</span></span></div>
+<p class="arch-foot">结构示意，具体服务器配置、依赖组件与网络条件以项目评估为准。</p>
+</div>
+</div>
+</section>
+<section class="sim">
+<div class="container">
+<div class="sim-band">
+<div>
+<h3>没有真机，也能先验收全流程</h3>
+<p>自带终端模拟器覆盖 33 个设备档位、9 个业务场景，支持 GB/T 28181 模拟与压测引擎，演示、联调、验收全链路可跑通。</p>
+</div>
+<a class="btn" href="?scene=other#talk">核对终端兼容性</a>
+</div>
+</div>
+</section>
+<section class="section gray" id="talk">
+<div class="container contact-grid">
+<div>
+<div class="sec-head" style="margin-bottom:0">
+<h2>带上终端清单，聊聊项目方案</h2>
+<p>先用模拟终端走一遍报警、派单和结算，再核对你的终端型号、并发量与部署环境。具体兼容性和服务器配置以项目评估为准。</p>
+</div>
+<div class="contact-list">
+<a href="tel:4001515400">400-1515-400<small>服务热线</small></a>
+<a href="mailto:yulei010@163.com">yulei010@163.com<small>商务邮箱</small></a>
+</div>
+</div>
+<div class="form-card">
+<form action="mailto:yulei010@163.com" enctype="text/plain" id="leadForm" method="post" novalidate="">
+<p class="form-intro">填写需求，提交后由网站直接发送到 OpenLBS 商务邮箱；也可以直接拨打电话。</p>
+<div class="field-row">
+<div class="field">
+<label for="leadName">称呼</label>
+<input aria-required="true" autocomplete="name" id="leadName" name="name" placeholder="怎么称呼你" required="" type="text"/>
+</div>
+<div class="field">
+<label for="leadCompany">公司 / 单位</label>
+<input autocomplete="organization" id="leadCompany" name="company" placeholder="公司或单位名称" type="text"/>
+</div>
+</div>
+<div class="field">
+<label for="leadContact">手机或邮箱</label>
+<input aria-required="true" autocomplete="email" id="leadContact" name="contact" placeholder="方便我们回复你" required="" type="text"/>
+</div>
+<div class="field">
+<label for="scene">选择项目场景</label>
+<select id="scene">
+<option value="cold">冷链运输</option>
+<option value="fuel">工程机械</option>
+<option value="fleet">车队管理</option>
+<option value="forklift">叉车安全</option>
+<option value="official">公务用车</option>
+<option value="ptt">对讲调度</option>
+<option value="monitor">实时监控平台</option>
+<option value="energy">能源管理</option>
+<option value="other">终端协议核验</option>
+<option value="ops">运营与结算</option>
+<option value="private">内网私有部署</option>
+<option value="oem">源码授权 / OEM 合作</option>
+<option value="custom">项目定制开发</option>
+<option value="hw">软硬件一体化</option>
+</select>
+</div>
+<div class="field">
+<label for="leadNeed">想解决的问题</label>
+<textarea id="leadNeed" name="need" placeholder="终端型号/协议、部署环境、希望了解的能力" rows="3"></textarea>
+</div>
+<div aria-hidden="true" class="hp-field">
+<label for="website">网站</label>
+<input autocomplete="off" id="website" name="website" tabindex="-1" type="text"/>
+</div>
+<button class="btn" id="leadSubmit" type="submit">提交咨询</button>
+<a class="form-fallback" href="mailto:yulei010@163.com" id="mail">改用邮件发送</a>
+<p aria-live="polite" class="form-status" id="leadStatus" role="status"></p>
+<p class="form-note">提交后我们会收到一条通知。请勿提交真实轨迹或个人敏感数据。没有邮件客户端也可以直接提交，或拨打电话联系我们。</p>
+</form>
+</div>
+</div>
+</section>
+</main>
+<footer class="foot">
+<div class="container">
+<div class="foot-grid">
+<div class="foot-brand">
+<a aria-label="OpenLBS 首页" class="brand" href="#top">
+<svg aria-hidden="true" height="32" viewbox="0 0 32 36" width="28"><path d="M16 35Q1 23 1 15a15 15 0 1 1 30 0Q31 23 16 35" fill="#1366ec"></path><circle cx="16" cy="15" fill="#fff" r="8"></circle><circle cx="16" cy="15" fill="#09b9be" r="4"></circle></svg>
+<span class="brand-name">OpenLBS</span>
+</a>
+<p>OpenLBS 是面向系统集成商、终端厂商和行业软件商的 LBS 底座、GPS 底座、北斗底座平台。一套系统，接得住 318 种设备；一台服务器，跑得完一条生意；部署在你自己的机房，数据在你自己的手里。</p>
+</div>
+<div class="foot-col">
+<h4>产品能力</h4>
+<a href="#product">平台能力</a>
+<a href="solutions/monitor.html">实时监控平台</a>
+<a href="insights/index.html">采购需求洞察</a>
+<a href="#verticals">细分系统</a>
+<a href="#details">细分能力</a>
+<a href="#modes">合作模式</a>
+<a href="#ai">AI 能力</a>
+<a href="#deploy">私有化部署</a>
+</div>
+<div class="foot-col">
+<h4>行业场景</h4>
+<a href="?scene=cold#demo">冷链运输</a>
+<a href="?scene=fuel#demo">工程机械</a>
+<a href="?scene=fleet#demo">车队管理</a>
+<a href="solutions/forklift.html">叉车安全</a>
+<a href="solutions/official.html">公务用车</a>
+<a href="solutions/ptt.html">对讲调度</a>
+<a href="solutions/energy.html">能源管理</a>
+<a href="solutions/partner.html">渠道伙伴合作</a>
+<a href="?scene=other#talk">终端协议核验</a>
+</div>
+<div class="foot-col">
+<h4>联系我们</h4>
+<a href="tel:4001515400">400-1515-400</a>
+<a href="mailto:yulei010@163.com">yulei010@163.com</a>
+<a href="https://www.zwlbs.com/" rel="noopener" target="_blank">中位科技官网 ↗</a>
+<a href="https://voice.zwlbs.com:8433/" rel="noopener noreferrer" target="_blank">演示平台 ↗</a>
+<a href="https://voice.zwlbs.com:8433/" rel="noopener noreferrer" target="_blank">直接登录平台</a>
+</div>
+</div>
+<div class="foot-bottom">
+<span>© 2026 OpenLBS LBS / GPS / 北斗底座平台</span>
+<span>页面数据来自产品资料说明与模拟展示，具体以项目评估为准。</span>
+</div>
+</div>
+</footer>
+<script>
+(function(){
+  "use strict";
+  var $ = function(s){ return document.querySelector(s); };
+  var $$ = function(s){ return Array.prototype.slice.call(document.querySelectorAll(s)); };
+
+  /* Event tracking: only event name, path and scenario; never lead field values. */
+  function track(name, extra){
+    try { if (window.OPENLBS_ANALYTICS && window.OPENLBS_ANALYTICS.track) window.OPENLBS_ANALYTICS.track(name, extra); } catch (e) {}
+    try{
+      var u = '/track?event=' + encodeURIComponent(name) + '&path=' + encodeURIComponent(location.pathname);
+      if(extra){ Object.keys(extra).forEach(function(k){ u += '&' + encodeURIComponent(k) + '=' + encodeURIComponent(String(extra[k])); }); }
+      if(navigator.sendBeacon){ navigator.sendBeacon(u, ''); }
+      else { var img = new Image(); img.src = u; }
+    }catch(e){}
+  }
+  document.addEventListener('click', function(e){
+    var t = e.target, a = null;
+    while(t && t !== document){ if(t.tagName === 'A'){ a = t; break; } t = t.parentNode; }
+    if(!a) return;
+    var href = a.getAttribute('href') || '';
+    if(href.indexOf('voice.zwlbs.com') >= 0){ track('demo_click', {where: a.id || a.className || 'link'}); }
+    else if(href.indexOf('tel:') === 0){ track('phone_click'); }
+    else if(href.indexOf('mailto:') === 0){ track('email_click'); }
+    else if(href.indexOf('#talk') >= 0){ track('contact_click', {page: location.pathname}); }
+  });
+
+  /* Mobile menu */
+  var menuBtn = $('#menuBtn'), mobileNav = $('#mobileNav');
+  function closeMenu(){
+    if(!mobileNav || mobileNav.hidden) return;
+    mobileNav.hidden = true;
+    menuBtn.setAttribute('aria-expanded','false');
+    menuBtn.setAttribute('aria-label','打开导航菜单');
+  }
+  if(menuBtn && mobileNav){
+    menuBtn.addEventListener('click', function(){
+      var open = mobileNav.hidden;
+      mobileNav.hidden = !open;
+      menuBtn.setAttribute('aria-expanded', String(open));
+      menuBtn.setAttribute('aria-label', open ? '关闭导航菜单' : '打开导航菜单');
+    });
+    $$('#mobileNav a').forEach(function(a){ a.addEventListener('click', closeMenu); });
+    document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeMenu(); });
+  }
+
+  /* Interactive trip demo */
+  var samples = {
+    cold: {name:'冷链运输', vals:['4.2°C','9.6°C','5.1°C'], title:'冷链运输 · 行程复盘'},
+    fuel: {name:'工程机械', vals:['86 L','68 L','66 L'], title:'工程机械 · 行程复盘'},
+    fleet: {name:'车队管理', vals:['出发','停留 18 分钟','到达'], title:'车队管理 · 行程复盘'}
+  };
+  var times = ['09:10','09:45','10:30'];
+  var pins = ['translate(65 253)','translate(299 122)','translate(540 55)'];
+  var param = new URLSearchParams(location.search).get('scene');
+  var scene = ['cold','fuel','fleet'].indexOf(param) >= 0 ? param : 'cold';
+  var timeIndex = 1;
+  var sceneBtns = $$('.demo-scenes button');
+  var timeBtns = $$('.demo-times button');
+
+  function renderDemo(){
+    var s = samples[scene];
+    $('#demoTitle').textContent = s.title;
+    $('#pin').setAttribute('transform', pins[timeIndex]);
+    $('#status').textContent = times[timeIndex] + ' · ' + s.vals[timeIndex];
+    sceneBtns.forEach(function(b){
+      b.setAttribute('aria-pressed', String(b.getAttribute('data-scene') === scene));
+    });
+    timeBtns.forEach(function(b, i){
+      b.setAttribute('aria-pressed', String(i === timeIndex));
+      b.innerHTML = '<b>' + times[i] + '</b><span>' + s.vals[i] + '</span>';
+    });
+  }
+  sceneBtns.forEach(function(b){
+    b.addEventListener('click', function(){ scene = b.getAttribute('data-scene'); renderDemo(); });
+  });
+  timeBtns.forEach(function(b, i){
+    b.addEventListener('click', function(){ timeIndex = i; renderDemo(); });
+  });
+  renderDemo();
+
+  /* Product filter tabs */
+  var tabs = $$('.tabs button');
+  var cards = $$('#pgrid .pcard');
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      var filter = tab.getAttribute('data-filter');
+      tabs.forEach(function(t){ t.setAttribute('aria-pressed', String(t === tab)); });
+      cards.forEach(function(card){
+        card.hidden = !(filter === 'all' || card.getAttribute('data-cat') === filter);
+      });
+    });
+  });
+
+  /* Contact form submission and mailto fallback */
+  var select = $('#scene'), mail = $('#mail');
+  var validScenes = ['cold','fuel','fleet','forklift','official','ptt','monitor','energy','other','ops','private','oem','custom','hw'];
+  if(select && mail){
+    if(validScenes.indexOf(param) >= 0){ select.value = param; }
+    var leadName = $('#leadName'), leadCompany = $('#leadCompany'), leadContact = $('#leadContact'), leadNeed = $('#leadNeed');
+    var leadForm = $('#leadForm'), leadSubmit = $('#leadSubmit'), leadStatus = $('#leadStatus');
+    var valueOf = function(el){ return el ? el.value.trim() : ''; };
+    var setStatus = function(text, cls){
+      if(!leadStatus) return;
+      leadStatus.textContent = text;
+      leadStatus.className = 'form-status' + (cls ? ' ' + cls : '');
+    };
+    var draft = function(){
+      var topic = select.options[select.selectedIndex].text;
+      var subject = 'OpenLBS 官网咨询｜' + topic;
+      var body = '您好，想了解' + topic + '项目，想了解 OpenLBS。\n\n'
+        + '称呼：' + (valueOf(leadName) || '未填写') + '\n'
+        + '公司 / 单位：' + (valueOf(leadCompany) || '未填写') + '\n'
+        + '联系方式：' + (valueOf(leadContact) || '未填写') + '\n'
+        + '想解决的问题：\n' + (valueOf(leadNeed) || '未填写') + '\n';
+      mail.href = 'mailto:yulei010@163.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+    };
+    [select, leadName, leadCompany, leadContact, leadNeed].forEach(function(el){ if(el){ el.addEventListener('input', draft); el.addEventListener('change', draft); } });
+    mail.addEventListener('click', function(){ track('contact_submit', {scene: select.value}); });
+    if(leadForm && leadSubmit){
+      leadForm.addEventListener('submit', function(e){
+        e.preventDefault();
+        var name = valueOf(leadName), company = valueOf(leadCompany), contact = valueOf(leadContact), need = valueOf(leadNeed);
+        var website = $('#website') ? valueOf($('#website')) : '';
+        setStatus('', '');
+        if(!name || !contact){
+          setStatus('请填写称呼和手机或邮箱。', 'error');
+          (name ? leadContact : leadName).focus();
+          return;
+        }
+        if(website){ return; }
+        if(!window.fetch){ setStatus('当前浏览器不支持在线提交，请点击“改用邮件发送”。', 'error'); return; }
+        var attr = window.OPENLBS_ATTR || {};
+        var payload = {name:name, company:company, contact:contact, scene:select.value, need:need, website:website,
+          page:location.pathname, source:attr.source || '', utm_source:attr.utm_source || '', utm_medium:attr.utm_medium || '',
+          utm_campaign:attr.utm_campaign || '', utm_term:attr.utm_term || '', utm_content:attr.utm_content || '',
+          landing:attr.landing || '', referrer:attr.referrer || '', click_id:attr.gclid || attr.bd_vid || attr.msclkid || '',
+          session_id:(window.OPENLBS_ANALYTICS && window.OPENLBS_ANALYTICS.sessionId && window.OPENLBS_ANALYTICS.sessionId()) || ''};
+        leadSubmit.disabled = true;
+        leadSubmit.textContent = '提交中...';
+        fetch('/api/lead', {
+          method: 'POST',
+          headers: {'Content-Type': 'application/json'},
+          body: JSON.stringify(payload)
+        }).then(function(resp){
+          return resp.json().catch(function(){ return {}; }).then(function(data){
+            if(!resp.ok || !data.ok){ throw new Error(data.error || '提交失败'); }
+            return data;
+          });
+        }).then(function(){
+          setStatus('已收到，我们会尽快联系你。', 'success');
+          [leadName, leadCompany, leadContact, leadNeed].forEach(function(el){ if(el) el.value = ''; });
+          draft();
+          track('lead_submit', {scene: select.value});
+        }).catch(function(){
+          setStatus('在线提交失败，请使用“改用邮件发送”或拨打电话联系我们。', 'error');
+        }).then(function(){
+          leadSubmit.disabled = false;
+          leadSubmit.textContent = '提交咨询';
+        });
+      });
+    }
+    draft();
+  }
+})();
+</script>
+<script defer="" src="assets/attribution.js?v=1"></script>
+<script defer="" src="assets/analytics.js?v=1"></script>
+<script defer="" src="assets/kb.js?v=1"></script>
+<script defer="" src="assets/chat.js?v=1"></script>
+</body>
+</html>

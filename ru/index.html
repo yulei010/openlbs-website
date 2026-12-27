@@ -1,0 +1,1374 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="ru-RU">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="pc,mobile" name="applicable-device"/>
+<meta content="no-transform" http-equiv="Cache-Control"/>
+<meta content="no-siteapp" http-equiv="Cache-Control"/>
+<title>OpenLBS｜База LBS · База GPS · Базовая платформа Бэйдоу</title>
+<meta content="OpenLBS — это база LBS, база GPS и базовая платформа Beidou, а также платформа GPS, видеоплатформа, платформа позиционирования и платформа мониторинга: один порт обеспечивает доступ к 318 протоколам, а одна система выполняет мониторинг в реальном времени, сигналы тревоги, рабочие задания, запасные части, контракты и расчеты по счетам, поддерживая приватизированное развертывание." name="description"/>
+<link href="https://openlbs.zwlbs.com:8444/ru/" rel="canonical"/>
+<meta content="База LBS, платформа LBS, база GPS, платформа GPS, база Beidou, платформа Beidou, платформа GPS-мониторинга транспортных средств, видеоплатформа, платформа видеомониторинга, платформа позиционирования, платформа мониторинга, платформа мониторинга в реальном времени, платформа мониторинга транспортных средств, платформа вилочного погрузчика, официальная платформа транспортного средства, платформа внутренней связи, базовая платформа Интернета транспортных средств" name="keywords"/>
+<meta content="OpenLBS｜База LBS · База GPS · Базовая платформа Бэйдоу" property="og:title"/>
+<meta content="Базовая платформа LBS/GPS/Beidou также является платформой GPS, видеоплатформой, платформой позиционирования и платформой мониторинга: системой, которая работает от доступа к терминалу до оформления заказов на работу, поддерживая приватизированное развертывание." property="og:description"/>
+<style>
+:root{
+  --blue:#1366ec;
+  --blue-d:#0b57d0;
+  --ink:#191c21;
+  --muted:#5b6472;
+  --line:#e7ebf1;
+  --bg:#fafafa;
+  --radius:12px;
+}
+html{scroll-behavior:smooth}
+html,body{margin:0;background:#fff;color:var(--ink);font:16px/1.7 -apple-system,"PingFang SC","Helvetica Neue",Arial,"Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+h1,h2,h3,h4,p{margin:0}
+a{color:inherit;text-decoration:none}
+button,select{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid #eb7211;outline-offset:3px;border-radius:4px}
+section{scroll-margin-top:72px}
+.container{width:min(1280px,100% - 48px);margin-inline:auto}
+.skip{position:absolute;left:12px;top:-64px;z-index:200;background:#fff;color:var(--blue-d);padding:8px 14px;border-radius:8px;border:1px solid #cfe0fa;box-shadow:0 8px 24px rgba(9,78,189,.18)}
+.skip:focus{top:10px}
+
+/* Header */
+.site-head{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(25,28,33,.06)}
+.head-in{display:flex;align-items:center;height:64px;gap:18px}
+.brand{display:inline-flex;align-items:center;gap:9px;flex:none}
+.brand-name{font:700 22px/1 Arial,"PingFang SC",sans-serif;letter-spacing:-.02em}
+.brand-sub{font-size:12px;color:var(--muted);padding-left:10px;border-left:1px solid #d9dee7;white-space:nowrap;line-height:1.2}
+.nav{display:flex;align-items:center;gap:2px;margin-left:8px}
+.nav a{display:inline-flex;align-items:center;font-size:14px;font-weight:500;color:#181818;padding:8px 11px;border-radius:8px;line-height:1;min-height:36px;white-space:nowrap}
+.nav a:hover{color:var(--blue-d);background:#f2f6fd}
+.head-actions{margin-left:auto;display:flex;align-items:center;gap:14px}
+.head-phone{font-size:14px;color:var(--muted);white-space:nowrap}
+.head-phone:hover{color:var(--blue-d)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--blue);color:#fff;border:0;border-radius:8px;min-height:48px;padding:0 24px;font-size:16px;font-weight:500;box-shadow:inset 0 0 12px -6px rgba(255,255,255,.6),inset 0 8px 32px -16px rgba(255,255,255,.8);transition:background .2s,transform .2s;cursor:pointer}
+.btn:hover{background:#0f5cd8;color:#fff}
+.btn:active{transform:translateY(1px)}
+.btn-sm{min-height:36px;padding:0 18px;font-size:14px}
+.btn-ghost{background:#fff;color:var(--ink);border:1px solid #e2e9f5;box-shadow:0 20px 40px -20px rgba(48,128,255,.25),0 2px 12px rgba(9,78,189,.06),inset 0 0 32px rgba(255,255,255,.5)}
+.btn-ghost:hover{background:#f7faff;color:var(--blue-d)}
+.btn-light{background:#fff;color:var(--blue-d);box-shadow:0 16px 32px -18px rgba(0,0,0,.45)}
+.btn-light:hover{background:#eef4ff;color:#083f9e}
+.menu-btn{display:none;width:40px;height:40px;border:1px solid var(--line);background:#fff;border-radius:8px;padding:0;align-items:center;justify-content:center;flex:none}
+.mobile-nav{display:none;border-top:1px solid var(--line);background:#fff;padding:10px 24px 18px}
+.mobile-nav:not([hidden]){display:block}
+.mobile-nav a{display:flex;align-items:center;min-height:44px;font-size:15px;border-bottom:1px solid #f0f2f5;color:#24292f}
+.mobile-nav a:hover{color:var(--blue-d)}
+.mobile-nav .btn{width:100%;margin-top:12px;border-bottom:0}
+
+/* Hero */
+.hero{background:radial-gradient(900px 420px at 84% -8%,#e6f0ff 0%,rgba(230,240,255,0) 68%),linear-gradient(180deg,#f6faff 0%,#fff 72%);padding:64px 0 56px;border-bottom:1px solid #f0f3f8}
+.hero-grid{display:grid;grid-template-columns:1.06fr .94fr;gap:56px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--blue-d);background:#eaf2ff;border:1px solid #d2e2ff;border-radius:999px;padding:5px 12px}
+.eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--blue);display:inline-block}
+h1{font-size:clamp(34px,3.9vw,54px);line-height:1.18;font-weight:600;letter-spacing:-.025em;margin:20px 0 18px}
+h1 em{font-style:normal;color:var(--blue)}
+.lead{font-size:17px;line-height:1.75;color:var(--muted);max-width:560px;margin-bottom:28px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:34px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;border-top:1px solid #e5ebf3;padding-top:22px}
+.stats b{display:block;font-size:26px;line-height:1.2;font-weight:600;letter-spacing:-.02em}
+.stats span{display:block;font-size:13px;color:var(--muted);margin-top:4px;line-height:1.5}
+
+/* Demo */
+.demo{background:#fff;border:1px solid #dfe8f4;border-radius:14px;box-shadow:0 28px 60px -28px rgba(9,78,189,.28),0 2px 12px rgba(9,78,189,.05);overflow:hidden}
+.demo-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px;border-bottom:1px solid #eef2f7}
+.demo-head strong{font-size:15px;font-weight:600}
+.chip-sim{font-size:12px;color:var(--muted);background:#f2f5f9;border-radius:999px;padding:3px 10px;white-space:nowrap}
+.demo-scenes{display:flex;gap:6px;padding:10px 14px 0;flex-wrap:wrap}
+.demo-scenes button{border:1px solid #e2e8f1;background:#fff;color:var(--muted);font-size:13px;padding:5px 12px;border-radius:999px;min-height:32px}
+.demo-scenes button[aria-pressed=true]{background:#e9f1ff;border-color:#c5dafb;color:var(--blue-d);font-weight:600}
+.demo-map{position:relative;margin:10px 12px 0;border:1px solid #edf1f7;border-radius:10px;overflow:hidden;background:#eef4fc}
+.demo-map svg{display:block;width:100%;height:auto}
+.tag{position:absolute;right:10px;bottom:10px;background:#102748;color:#fff;font-size:13px;font-weight:600;border-radius:6px;padding:5px 10px}
+.demo-times{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:12px}
+.demo-times button{border:1px solid transparent;background:#f6f8fb;border-radius:8px;padding:7px 4px;min-height:56px;color:#334;display:flex;flex-direction:column;gap:1px;align-items:center;justify-content:center}
+.demo-times button b{font:600 14px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--ink)}
+.demo-times button span{font-size:12px;color:var(--muted);line-height:1.3;text-align:center}
+.demo-times button[aria-pressed=true]{background:#eef4ff;border-color:#bcd5fb}
+.demo-times button[aria-pressed=true] b{color:var(--blue-d)}
+.demo-foot{font-size:12px;color:#66707d;padding:0 14px 12px}
+
+/* Sections */
+.section{padding:80px 0}
+.section.gray{background:var(--bg)}
+.sec-head{max-width:760px;margin-bottom:36px}
+.sec-head h2{font-size:clamp(28px,3vw,40px);line-height:1.3;font-weight:600;letter-spacing:-.02em}
+.sec-head p{font-size:16px;color:var(--muted);margin-top:12px;line-height:1.75}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.tabs button{border:1px solid transparent;background:#f4f6fa;color:#4d5866;font-size:14px;font-weight:500;border-radius:8px;padding:8px 16px;min-height:36px}
+.tabs button[aria-pressed=true]{background:#e9f1ff;color:var(--blue-d);border-color:#c5dafb;font-weight:600}
+.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.pcard{border:1px solid var(--line);background:#fff;border-radius:12px;padding:24px;display:flex;flex-direction:column;transition:box-shadow .22s,border-color .22s,transform .22s}
+.pcard:hover{box-shadow:0 22px 44px -26px rgba(9,78,189,.28);border-color:#cfe0fa;transform:translateY(-2px)}
+.pcard[hidden]{display:none}
+.picon{display:inline-flex;align-items:center;justify-content:center;min-width:46px;height:40px;padding:0 10px;border-radius:10px;background:#eef4ff;color:var(--blue-d);font-size:14px;font-weight:700;letter-spacing:.02em;align-self:flex-start}
+.pcard h3{font-size:18px;font-weight:600;margin:16px 0 8px;line-height:1.45}
+.pcard p{font-size:14px;color:var(--muted);line-height:1.75;margin-bottom:14px;flex:1}
+.plink{font-size:14px;font-weight:500;color:var(--blue-d);display:inline-flex;align-items:center;min-height:44px;align-self:flex-start}
+.plink:hover{text-decoration:underline}
+
+.sol-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.sol-card{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .22s,transform .22s}
+.sol-card:hover{box-shadow:0 22px 44px -26px rgba(9,78,189,.28);transform:translateY(-2px)}
+.sol-art{height:168px;position:relative;overflow:hidden}
+.sol-art svg{width:100%;height:100%;display:block}
+.sol-body{padding:22px 24px 20px;display:flex;flex-direction:column;flex:1}
+.sol-body h3{font-size:19px;font-weight:600;margin-bottom:8px}
+.sol-body p{font-size:14px;color:var(--muted);line-height:1.75;margin-bottom:12px;flex:1}
+
+.verticals{margin-top:30px;padding-top:28px;border-top:1px solid #e2eaf6}
+.vhead{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:18px}
+.vhead h3{font-size:22px;font-weight:600;margin:10px 0 7px}
+.vhead p{font-size:14px;line-height:1.75;color:var(--muted);max-width:760px}
+.vgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.vcard{display:flex;flex-direction:column;gap:7px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 20px;text-decoration:none;color:var(--ink);transition:box-shadow .22s,transform .22s}
+.vcard:hover{box-shadow:0 22px 44px -26px rgba(9,78,189,.28);transform:translateY(-2px)}
+.vtop{display:flex;justify-content:space-between;gap:10px;font-size:11px;letter-spacing:.05em;color:#7b8798}
+.vtop span:last-child{color:var(--blue-d);font-weight:600;letter-spacing:0}
+.vcard strong{font-size:17px;line-height:1.45;font-weight:600}
+.vdesc{font-size:13px;line-height:1.7;color:var(--muted)}
+.vgo{margin-top:auto;padding-top:8px;font-size:13px;font-weight:600;color:var(--blue-d)}
+
+.dgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
+.dgroup{border:1px solid var(--line);border-radius:12px;padding:20px 24px;background:#fff}
+.dlabel{font-size:12px;font-weight:600;color:var(--blue-d);letter-spacing:.04em;margin-bottom:4px}
+.dgroup h3{font-size:18px;font-weight:600;margin-bottom:10px;line-height:1.45}
+.dgroup ul{list-style:none;margin:0;padding:0}
+.dgroup li{position:relative;padding-left:15px;font-size:14px;line-height:1.75;color:var(--muted);margin:5px 0}
+.dgroup li:before{content:"";position:absolute;left:0;top:.72em;width:5px;height:5px;border-radius:50%;background:var(--blue)}
+.dnote{font-size:13px;color:#66707d;margin-top:18px}
+
+/* Cooperation modes */
+.mgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.mcard{border:1px solid var(--line);background:#fff;border-radius:12px;padding:24px;display:flex;flex-direction:column}
+.mcard .mtag{display:inline-flex;align-self:flex-start;font-size:12px;font-weight:600;color:var(--blue-d);background:#eef4ff;border:1px solid #d6e4fc;border-radius:999px;padding:3px 10px;margin-bottom:12px}
+.mcard h3{font-size:18px;font-weight:600;margin-bottom:8px;line-height:1.45}
+.mcard p{font-size:14px;color:var(--muted);line-height:1.75;flex:1;margin-bottom:12px}
+.mlink{font-size:14px;font-weight:500;color:var(--blue-d);display:inline-flex;align-items:center;min-height:44px;align-self:flex-start}
+.mlink:hover{text-decoration:underline}
+.mcard.promo{background:linear-gradient(135deg,#0d3a86 0%,#1366ec 100%);border-color:transparent;color:#fff}
+.mcard.promo .mtag{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.28);color:#fff}
+.mcard.promo h3{color:#fff}
+.mcard.promo p{color:#f0f6ff}
+.promo-title{font-size:30px;font-weight:600;line-height:1.25;letter-spacing:-.02em;margin:2px 0 10px;color:#fff}
+.promo-title small{font-size:13px;font-weight:400;color:#f0f6ff}
+.promo-btn{background:#fff;color:var(--blue-d);margin-top:8px;box-shadow:0 16px 32px -18px rgba(0,0,0,.45);align-self:flex-start}
+.promo-btn:hover{background:#eef4ff;color:#083f9e}
+
+/* AI */
+.ai{background:linear-gradient(120deg,#0a2247 0%,#0d3a86 58%,#1259d4 100%);color:#fff;padding:76px 0}
+.ai-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.ai h2{font-size:clamp(28px,3vw,40px);line-height:1.3;font-weight:600;letter-spacing:-.02em;margin-bottom:14px}
+.ai p{color:#d3e1f7;font-size:16px;line-height:1.8;margin-bottom:20px;max-width:560px}
+.achips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.achips span{border:1px solid rgba(255,255,255,.24);background:rgba(255,255,255,.06);border-radius:999px;padding:5px 12px;font-size:13px;color:#e6f0ff}
+.ai-card{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:18px;box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
+.ai-card-head{display:flex;justify-content:space-between;font-size:12px;color:#eaf2ff;margin-bottom:10px}
+.ai-msg{background:#fff;color:#1f2733;border-radius:10px;padding:12px 14px;font-size:14px;line-height:1.65;box-shadow:0 8px 20px -12px rgba(0,0,0,.4)}
+.ai-msg small{display:block;font-size:11px;color:#66707d;margin-bottom:4px}
+.ai-result{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.ai-result span{font-size:12px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.18);color:#eaf2ff;border-radius:6px;padding:4px 9px}
+.ai-done{display:flex;align-items:center;gap:8px;font-size:13px;color:#d9f7e5;background:rgba(40,170,100,.18);border:1px solid rgba(120,230,170,.28);border-radius:8px;padding:9px 12px}
+.dot-ok{width:7px;height:7px;border-radius:50%;background:#52d68a;flex:none}
+.ai-note{font-size:11px;color:#eaf2ff;margin-top:10px}
+
+/* Deploy */
+.deploy-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.checklist{list-style:none;margin:22px 0 26px;padding:0}
+.checklist li{position:relative;padding-left:28px;font-size:15px;color:#3d4755;line-height:1.75;margin:10px 0}
+.checklist li:before{content:"✓";position:absolute;left:0;top:.32em;width:18px;height:18px;border-radius:50%;background:#e8f1ff;color:var(--blue-d);font-size:11px;line-height:18px;text-align:center;font-weight:700}
+.arch{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:0 24px 50px -30px rgba(9,78,189,.22)}
+.arch-head{font-size:13px;color:#6b7480;margin-bottom:12px;display:flex;justify-content:space-between;gap:12px}
+.layer{border:1px solid #e2e9f2;background:#f7f9fc;border-radius:9px;padding:10px 12px;display:flex;gap:12px;align-items:flex-start}
+.layer + .layer{margin-top:8px}
+.layer-label{font-size:12px;font-weight:600;color:var(--blue-d);white-space:nowrap;flex:none;padding-top:2px}
+.layer-items{display:flex;flex-wrap:wrap;gap:6px}
+.layer-items span{font-size:12px;color:#4d5866;background:#fff;border:1px solid #e3e9f1;border-radius:6px;padding:2px 8px}
+.layer.data{background:#f1faf5;border-color:#d6ecdf}
+.layer.data .layer-label{color:#18794e}
+.arch-foot{font-size:12px;color:#66707d;margin-top:12px}
+
+/* Simulator */
+.sim{padding:0 0 80px;background:#fff}
+.sim-band{background:linear-gradient(110deg,#eef5ff 0%,#e4efff 60%,#eaf3ff 100%);border:1px solid #d9e7fb;border-radius:16px;padding:34px 40px;display:flex;align-items:center;justify-content:space-between;gap:28px}
+.sim-band h3{font-size:24px;font-weight:600;margin-bottom:8px}
+.sim-band p{font-size:14px;color:var(--muted);line-height:1.75;max-width:720px}
+
+/* Contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.contact-list{margin-top:24px;display:flex;flex-direction:column;gap:8px}
+.contact-list a{display:inline-flex;flex-direction:column;align-items:flex-start;font-size:18px;font-weight:600;color:var(--ink);width:fit-content;min-height:44px;justify-content:center}
+.contact-list a:hover{color:var(--blue-d)}
+.contact-list small{font-size:12px;color:#66707d;font-weight:400}
+.form-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px;box-shadow:0 24px 50px -30px rgba(9,78,189,.2)}
+.form-card label{display:block;font-size:14px;font-weight:600;margin-bottom:8px}
+.form-card input,.form-card select,.form-card textarea{width:100%;border:1px solid #d7dfe9;border-radius:8px;padding:0 12px;background:#fff;font-size:16px;color:var(--ink);font-family:inherit}
+.form-card input,.form-card select{height:48px}
+.form-card textarea{min-height:88px;padding:10px 12px;line-height:1.6;resize:vertical}
+.form-card input:focus,.form-card select:focus,.form-card textarea:focus{outline:2px solid #9cc2ff;outline-offset:1px;border-color:#7aaef5}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.field{margin-bottom:12px}
+.form-intro{font-size:14px;color:var(--muted);margin:0 0 16px}
+.form-card input::placeholder,.form-card textarea::placeholder{color:#98a2b3}
+.form-card .btn{width:100%;margin-top:12px}
+.form-note{font-size:12px;color:#66707d;line-height:1.7;margin-top:14px}
+.form-fallback{display:inline-flex;align-items:center;min-height:44px;margin-top:4px;font-size:13px;color:var(--blue-d);text-decoration:underline}
+.form-fallback:hover{color:#0f5cd8}
+.form-status{font-size:14px;line-height:1.6;margin:10px 0 0}
+.form-status.success{color:#18794e}
+.form-status.error{color:#b42318}
+.hp-field{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.form-card .btn:disabled{opacity:.65;cursor:wait}
+
+/* Footer */
+.foot{background:#fff;border-top:1px solid var(--line)}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px;padding:48px 0 32px}
+.foot-brand p{font-size:13px;color:#66707d;line-height:1.75;margin-top:12px;max-width:340px}
+.foot h4{font-size:14px;font-weight:600;margin-bottom:10px}
+.foot-col a{display:block;font-size:13px;color:#5b6472;padding:5px 0;min-height:32px}
+.foot-col a:hover{color:var(--blue-d)}
+.foot-bottom{border-top:1px solid #eef2f7;padding:18px 0;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font-size:12px;color:#66707d}
+.foot-bottom a{color:#66707d}
+
+
+.eyebrow-light{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.28);color:#fff}
+.eyebrow-light i{background:#fff}
+.launch{background:#fff;padding:36px 0 0}
+.launch-card{display:grid;grid-template-columns:1.3fr .7fr;gap:32px;align-items:center;background:linear-gradient(115deg,#0b2247 0%,#0d3a86 55%,#1259d4 100%);border-radius:16px;padding:36px 40px;color:#fff;box-shadow:0 28px 60px -34px rgba(9,78,189,.55)}
+.launch-card h2{font-size:clamp(26px,2.8vw,36px);line-height:1.3;font-weight:600;letter-spacing:-.02em;margin:14px 0 10px;color:#fff}
+.launch-card p{font-size:15px;line-height:1.75;color:#d3e1f7;margin:0 0 18px;max-width:650px}
+.creds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 10px;margin-bottom:20px}
+.cred{display:flex;align-items:center;justify-content:space-between;gap:8px;min-width:0;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:8px;padding:8px 10px;font-size:12px;color:#eaf2ff}
+.cred span{font-weight:500;white-space:nowrap}
+.cred code{font:600 14px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;color:#fff;letter-spacing:.01em;white-space:nowrap}
+.launch-url{font:600 15px/1.55 ui-monospace,SFMono-Regular,Menlo,monospace;color:#fff;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:10px;padding:16px;word-break:break-all}
+.launch-note{font-size:12px;color:#eaf2ff;line-height:1.7;margin-top:12px}
+
+@media (max-width:1200px){
+  .brand-sub{display:none}
+}
+@media (max-width:1120px){
+  .head-phone{display:none}
+}
+@media (max-width:1180px){
+  .sol-grid{grid-template-columns:repeat(2,1fr)}
+  .vgrid{grid-template-columns:repeat(2,1fr)}
+  .vhead{align-items:flex-start;flex-direction:column;gap:8px}
+}
+@media (max-width:1100px){
+  .pgrid{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{gap:36px}
+  .brand-sub{display:none}
+}
+@media (max-width:1080px){
+  .nav,.head-phone{display:none}
+  .menu-btn{display:inline-flex}
+  .head-actions{gap:8px}
+  .head-actions .btn{display:none}
+  .mgrid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:900px){
+  .hero-grid,.ai-grid,.deploy-grid,.contact-grid{grid-template-columns:1fr;gap:32px}
+  .launch-card{grid-template-columns:1fr;gap:24px;padding:28px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .dgrid{grid-template-columns:1fr}
+  .sim-band{flex-direction:column;align-items:flex-start}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .hero{padding:40px 0 44px}
+  .section{padding:56px 0}
+  .ai{padding:56px 0}
+  .sim{padding:0 0 56px}
+}
+@media (max-width:600px){
+  .pgrid{grid-template-columns:1fr}
+  .container{width:min(1280px,100% - 32px)}
+  .mobile-nav{padding:10px 16px 18px}
+  .sim-band{padding:24px 20px}
+  .demo-head{padding:12px 14px}
+  .brand-name{font-size:20px}
+  .foot-grid{grid-template-columns:1fr}
+  .mgrid{grid-template-columns:1fr}
+  .sol-grid{grid-template-columns:1fr}
+  .vgrid{grid-template-columns:1fr}
+  .btn{padding:0 18px}
+  .launch{padding:24px 0 0}
+  .launch-card{padding:24px 20px}
+  .launch-url{font-size:13px}
+  .field-row{grid-template-columns:1fr}
+  .creds{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*:before,*:after{transition:none!important;animation:none!important}
+}
+
+
+.screens{background:radial-gradient(800px 380px at 86% 0%,#184ca8 0%,rgba(24,76,168,0) 68%),linear-gradient(150deg,#06152d 0%,#0b264d 58%,#0d356f 100%);color:#fff;padding:80px 0}
+.screen-kicker{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:600;letter-spacing:.08em;color:#9ec6ff}
+.screen-kicker:before{content:"";width:6px;height:6px;border-radius:50%;background:#6eb4ff}
+.screens h2{color:#fff;margin:12px 0}
+.screens-sub{color:#b9c8dd;font-size:16px;line-height:1.75;max-width:760px;margin-bottom:30px}
+.screen-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:20px;align-items:start}
+.screen-card{margin:0;border:1px solid rgba(255,255,255,.14);border-radius:14px;overflow:hidden;background:#0b1220;box-shadow:0 22px 50px rgba(0,0,0,.28)}
+.screen-card img{display:block;width:100%;height:auto}
+.screen-card figcaption{padding:14px 16px;font-size:13px;line-height:1.5;color:#b6c6dc;border-top:1px solid rgba(255,255,255,.08);background:rgba(3,10,22,.55)}
+.screens-cta{font-size:14px;margin-top:18px}
+.screens-cta a{color:#9dc5ff;text-decoration:underline}
+.screens-cta span{color:#567091;margin:0 8px}
+@media(max-width:800px){.screen-grid{grid-template-columns:1fr}}
+
+</style>
+<link href="assets/chat.css?v=1" rel="stylesheet"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "name": "OpenLBS", "alternateName": "OpenLBS Базовая платформа LBS/GPS/Beidou", "url": "https://openlbs.zwlbs.com:8444/", "description": "База LBS, база GPS и базовая платформа Beidou предназначены для системных интеграторов, производителей терминалов и поставщиков промышленного программного обеспечения и охватывают мониторинг в реальном времени, диспетчеризацию внутренней связи, служебные транспортные средства и другие сценарии."}, {"@type": "SoftwareApplication", "name": "OpenLBS Базовая платформа Интернета транспортных средств", "applicationCategory": "BusinessApplication", "operatingSystem": "Web, Linux", "url": "https://openlbs.zwlbs.com:8444/", "description": "Одна система подключена к 318 протоколам, охватывающим позиционирование, видео, внутреннюю связь, сигнализацию, порядок работы, контракт и выставление счетов, а также поддерживает приватизированное развертывание.", "inLanguage": "ru-RU"}]}</script>
+<link href="assets/i18n.css" rel="stylesheet"/><link href="https://openlbs.zwlbs.com:8444/" hreflang="zh-CN" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/en/" hreflang="en-US" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/es/" hreflang="es-ES" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/hi/" hreflang="hi-IN" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ar/" hreflang="ar-SA" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/pt/" hreflang="pt-BR" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ru/" hreflang="ru-RU" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ja/" hreflang="ja-JP" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/de/" hreflang="de-DE" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/fr/" hreflang="fr-FR" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/" hreflang="x-default" rel="alternate"/><meta content="ru_RU" property="og:locale"/><script src="../assets/static-mirror.js"></script></head>
+<body>
+<a class="skip" href="#main">Перейти к основному содержанию</a>
+<header class="site-head">
+<div class="container head-in">
+<a aria-label="OpenLBS Домашняя страница" class="brand" href="#top">
+<svg aria-hidden="true" height="34" viewbox="0 0 32 36" width="30"><path d="M16 35Q1 23 1 15a15 15 0 1 1 30 0Q31 23 16 35" fill="#1366ec"></path><circle cx="16" cy="15" fill="#fff" r="8"></circle><circle cx="16" cy="15" fill="#09b9be" r="4"></circle></svg>
+<span class="brand-name">OpenLBS</span>
+<span class="brand-sub">LBS/GPS/база Бэйдоу</span>
+</a>
+<nav aria-label="Основная навигация" class="nav">
+<a href="#product">Возможности</a>
+<a href="#demo-platform">Демо</a>
+<a href="#cases">Решения</a>
+<a href="insights/index.html">Аналитика</a>
+<a href="#verticals">Вертикали</a>
+<a href="#modes">Партнёры</a>
+<a href="#ai">ИИ</a>
+<a href="#deploy">Локально</a>
+<a href="#talk">Контакты</a>
+</nav>
+<div class="head-actions">
+<a class="head-phone" href="tel:4001515400">400-1515-400</a>
+<a class="btn btn-sm" href="https://voice.zwlbs.com:8433/" rel="noopener noreferrer" target="_blank">Войти</a>
+<details class="lang-switch"><summary aria-label="Language: Русский"><span aria-hidden="true" class="lang-globe">🌐</span><span class="lang-code">RU</span></summary><ul class="lang-menu"><li><a href="../" hreflang="zh-CN" lang="zh-CN">简体中文</a></li><li><a href="../en/" hreflang="en-US" lang="en-US">English</a></li><li><a href="../es/" hreflang="es-ES" lang="es-ES">Español</a></li><li><a href="../hi/" hreflang="hi-IN" lang="hi-IN">हिन्दी</a></li><li><a href="../ar/" hreflang="ar-SA" lang="ar-SA">العربية</a></li><li><a href="../pt/" hreflang="pt-BR" lang="pt-BR">Português</a></li><li><a aria-current="page" href="./" hreflang="ru-RU" lang="ru-RU">Русский</a></li><li><a href="../ja/" hreflang="ja-JP" lang="ja-JP">日本語</a></li><li><a href="../de/" hreflang="de-DE" lang="de-DE">Deutsch</a></li><li><a href="../fr/" hreflang="fr-FR" lang="fr-FR">Français</a></li></ul></details><button aria-controls="mobileNav" aria-expanded="false" aria-label="Открыть меню навигации" class="menu-btn" id="menuBtn" type="button">
+<svg aria-hidden="true" height="20" viewbox="0 0 20 20" width="20"><path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path></svg>
+</button>
+</div>
+</div>
+<nav aria-label="Мобильная навигация" class="mobile-nav" hidden="" id="mobileNav">
+<a href="#product">Возможности</a>
+<a href="#demo-platform">Демо</a>
+<a href="#cases">Решения</a>
+<a href="insights/index.html">Аналитика</a>
+<a href="#verticals">Вертикали</a>
+<a href="#modes">Партнёры</a>
+<a href="#ai">ИИ</a>
+<a href="#deploy">Локально</a>
+<a href="#talk">Контакты</a>
+<a href="tel:4001515400">400-1515-400</a>
+<a class="btn" href="https://voice.zwlbs.com:8433/" rel="noopener noreferrer" target="_blank">Войти</a>
+</nav>
+</header>
+<main id="main">
+<section class="hero" id="top">
+<div class="container hero-grid">
+<div class="hero-copy">
+<span class="eyebrow"><i></i>Базовая платформа Интернета транспортных средств · Один порт 318 протоколов</span>
+<h1>OpenLBS — это <em>база LBS, база GPS и базовая платформа Beidou.</em></h1>
+<p class="lead">От мониторинга транспортных средств GPS/Beidou до оформления заказов на работу — весь процесс выполняется в одной системе: один порт подключен к 318 протоколам, а мониторинг в реальном времени, видео, сигнализация, заказы на работу, запасные части, контракты и выставление счетов — все в одной системе; Платформа GPS-мониторинга транспортных средств, платформа видеомониторинга, платформа позиционирования и платформа мониторинга, о которых часто говорят клиенты, — все они работают на этой базе. Поддерживает частное развертывание и хранит данные в вашем собственном компьютерном зале и базе данных.</p>
+<div class="hero-cta">
+<a class="btn" href="https://voice.zwlbs.com:8433/" rel="noopener noreferrer" target="_blank">Войти</a>
+<a class="btn btn-ghost" href="solutions/monitor.html">Мониторинг</a>
+</div>
+<div class="stats">
+<div><b>318</b><span>протокол, доступ к одному порту</span></div>
+<div><b>16</b><span>бизнес-сфера, одна система</span></div>
+<div><b>12</b><span>ИИ-агент</span></div>
+<div><b>33</b><span>Симулятор снаряжения устройства</span></div>
+</div>
+</div>
+<div class="hero-visual">
+<div class="demo" id="demo">
+<div class="demo-head">
+<strong id="demoTitle">Перевозка холодовой цепи · обзор маршрута</strong>
+<span class="chip-sim">смоделированные данные</span>
+</div>
+<div aria-label="Выберите бизнес-сценарий" class="demo-scenes" role="group">
+<button aria-pressed="true" data-scene="cold" type="button">холодовая цепь</button>
+<button aria-pressed="false" data-scene="fuel" type="button">Строительная техника</button>
+<button aria-pressed="false" data-scene="fleet" type="button">конвой</button>
+</div>
+<div class="demo-map">
+<svg aria-label="Карта маршрутов вымышленного района. Выберите момент времени ниже, чтобы просмотреть состояние устройства." role="img" viewbox="0 0 600 310">
+<defs>
+<pattern height="94" id="blocks" patterntransform="rotate(-14)" patternunits="userSpaceOnUse" width="134">
+<rect fill="#fbfdff" height="94" width="134"></rect>
+<path d="M4 4h72v41H4zM80 4h48v41H80zM4 49h36v39H4zM44 49h84v39H44z" fill="#e0e9f6"></path>
+<path d="M8 9h57v20H8zM85 10h34v26H85zM49 56h56v23H49z" fill="#d6e2f3"></path>
+</pattern>
+<path d="M65 253L176 225Q184 223 182 215L169 163Q167 155 175 153L299 122L377 102Q386 100 389 110L406 177Q409 186 418 184L487 167Q496 164 493 154L474 80Q472 72 481 70L540 55" id="route"></path>
+</defs>
+<rect fill="url(#blocks)" height="310" width="600"></rect>
+<path d="M345 -10C278 55 401 154 288 211S228 277 160 330" fill="none" stroke="#b2d8fa" stroke-width="40"></path>
+<path d="M22 116l87-22 21 83-87 22zM424 247l112-28 12 48-112 28z" fill="#bce5d6"></path>
+<g fill="none" stroke="#fff" stroke-width="11">
+<path d="M-5 271L610 117M88 -20L180 345M410 -20L498 330M-30 201L620 35"></path>
+<use href="#route" stroke-width="13"></use>
+<use href="#route" stroke="#1366ec" stroke-width="7"></use>
+</g>
+<g fill="#fff" stroke="#0b57d0" stroke-width="5">
+<circle cx="65" cy="253" r="8"></circle><circle cx="299" cy="122" r="8"></circle><circle cx="540" cy="55" r="8"></circle>
+</g>
+<g fill="#425e80" font-size="16" font-weight="600">
+<text x="43" y="285">отправная точка</text><text x="525" y="91">конец</text>
+</g>
+<g id="pin" transform="translate(299 122)">
+<circle fill="#ff732e" opacity=".23" r="31"></circle>
+<circle fill="#ed600c" r="14" stroke="#fff" stroke-width="5"></circle>
+</g>
+</svg>
+<div aria-live="polite" class="tag" id="status">09:45 · 9.6°C</div>
+</div>
+<div aria-label="Выберите время в пути" class="demo-times" role="group">
+<button aria-pressed="false" data-time="0" type="button"><b>09:10</b><span>4.2°C</span></button>
+<button aria-pressed="true" data-time="1" type="button"><b>09:45</b><span>9.6°C</span></button>
+<button aria-pressed="false" data-time="2" type="button"><b>10:30</b><span>5.1°C</span></button>
+</div>
+<p class="demo-foot">Нажмите на сцену и момент времени, чтобы просмотреть соответствующее положение и показания; это только для интерактивных целей.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="launch" id="demo-platform">
+<div class="container">
+<div class="launch-card">
+<div>
+<span class="eyebrow eyebrow-light"><i></i>Демо</span>
+<h2>Непосредственно войдите на демонстрационную платформу OpenLBS.</h2>
+<p>Выберите соответствующую ролевую учетную запись для входа в систему, чтобы просмотреть фактические операции по мониторингу транспортных средств, обработке сигналов тревоги, рабочим заданиям и диспетчеризации внутренней связи, а также сначала испытать процесс, прежде чем сообщать план.</p>
+<div class="creds">
+<div class="cred"><span>Администратор платформы</span><code>13800138000 / 123456</code></div>
+<div class="cred"><span>обслуживание клиентов</span><code>13800138001 / 123456</code></div>
+<div class="cred"><span>инженер</span><code>13800138003 / 123456</code></div>
+</div>
+<a class="btn btn-light" href="https://voice.zwlbs.com:8433/" rel="noopener noreferrer" target="_blank">Войдите прямо на платформу↗</a>
+</div>
+<div>
+<div class="launch-url">https://voice.zwlbs.com:8433/</div>
+<p class="launch-note">В демонстрационной среде выберите учетную запись в соответствии с ролью, которую вы хотите использовать; пожалуйста, не вводите реальное оборудование, траектории движения транспортных средств и личные конфиденциальные данные.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="section" id="product">
+<div class="container">
+<div class="sec-head">
+<h2>Многоразовая база Интернета транспортных средств, охватывающая все: от доступа до расчетов.</h2>
+<p>Платформы Интернета транспортных средств на рынке либо заботятся только об автомобилях и бизнесе, но также нуждаются в покупке нескольких дополнительных систем, либо распознают только собственные терминалы. OpenLBS объединяет доступ к протоколам, мониторинг транспортных средств, сигналы тревоги, рабочие задания, запасные части, инвентарь, контракты и выставление счетов в многоразовую автомобильную сетевую базу.</p>
+<p>Системные интеграторы, производители терминалов и поставщики отраслевого программного обеспечения могут создавать на этой основе свои собственные отраслевые решения без необходимости создания базовых возможностей с нуля.</p>
+</div>
+<div aria-label="Фильтровать по категории способностей" class="tabs" role="group">
+<button aria-pressed="true" data-filter="all" type="button">все</button>
+<button aria-pressed="false" data-filter="connect" type="button">Доступ и мониторинг</button>
+<button aria-pressed="false" data-filter="schedule" type="button">Планирование и сотрудничество</button>
+<button aria-pressed="false" data-filter="ops" type="button">Эксплуатация и развертывание</button>
+</div>
+<div class="pgrid" id="pgrid">
+<article class="pcard" data-cat="connect">
+<span class="picon">протокол</span>
+<h3>318 протоколов, доступ к одному порту</h3>
+<p>Доступ к мультибрендовым терминалам и управление ими осуществляется единым образом; терминалы по умолчанию отклоняют автоматическую регистрацию и разработаны с учетом требований безопасности.</p>
+<a class="plink" href="#details">Понять возможности→</a>
+</article>
+<article class="pcard" data-cat="connect">
+<span class="picon">позиция</span>
+<h3>Отклонения автоматически выбираются и сортируются по серьезности.</h3>
+<p>Превышение скорости, резкое торможение, где и на какое время остановиться и какой участок ссылки потерян, определяются автоматически, и вы можете перейти непосредственно к этому моменту одним щелчком мыши; Дерево автопарка разделено на три уровня: онлайн, офлайн и нелокальный.</p>
+<a class="plink" href="#details">Понять возможности→</a>
+</article>
+<article class="pcard" data-cat="connect">
+<span class="picon">траектория</span>
+<h3>Сравнение воспроизведения траектории и суперпозиции трех автомобилей</h3>
+<p>При воспроизведении трека автоматически отмечаются 5 типов аномалий, а аномалии, тревоги и ограждения объединяются в панорамный список; траектории трех транспортных средств накладываются тремя цветами для определения ответственности за наезды сзади и оптимизации маршрутов.</p>
+<a class="plink" href="#details">Понять возможности→</a>
+</article>
+<article class="pcard" data-cat="connect">
+<span class="picon">периферийные устройства</span>
+<h3>Периферийные устройства датчиков категории 15</h3>
+<p>Объем масла, температура, влажность, вращение вперед и назад, нагрузка, давление в шинах, часы работы, аккумулятор и т. д. отображаются в соответствии с фактической установкой автомобиля. Если он не установлен, не притворяйтесь, что он установлен; Поддерживается пакетное распространение конфигураций.</p>
+<a class="plink" href="#details">Понять возможности→</a>
+</article>
+<article class="pcard" data-cat="schedule">
+<span class="picon">видео</span>
+<h3>JT/T 1078 и GB/T 28181 двухканальный</h3>
+<p>Двойные каналы автомобильного видео и видео национального стандарта; автоматическое переключение передач при застревании, отсутствие черного экрана; видеозаписи проверяются на жестком диске автомобиля ежедневно, а стоимость полосы пропускания и хранения не увеличивается с увеличением количества камер.</p>
+<a class="plink" href="#details">Понять возможности→</a>
+</article>
+<article class="pcard" data-cat="schedule">
+<span class="picon">домофон</span>
+<h3>Кластерный домофон, пакетный доступ к существующему оборудованию</h3>
+<p>Доступ к существующим рациям можно получить, изменив файл, не меняя ни строчки кода на уровне приложения и сохраняя функции; принудительная вставка, мониторинг, управление голосовыми правами, шифрованная ретрансляция и запись следов.</p>
+<a class="plink" href="#details">Понять возможности→</a>
+</article>
+<article class="pcard" data-cat="schedule">
+<span class="picon">заказ на работу</span>
+<h3>Перенос тревоги в заказ на работу одним щелчком мыши</h3>
+<p>Тревога охватывает JT/T 808, JT/T 1078 и Су Бяо, и никто не остается в стороне. Его можно включать и выключать поочередно и передавать в рабочие задания одним щелчком мыши; Весь процесс выполнения заказов визуализируется, и доступна интеллектуальная диспетчеризация с использованием искусственного интеллекта.</p>
+<a class="plink" href="#details">Понять возможности→</a>
+</article>
+<article class="pcard" data-cat="ops">
+<span class="picon">операции</span>
+<h3>16 бизнес-доменов, одна система</h3>
+<p>Заказы на работу, клиенты, запасные части, инвентарь, SIM-карты и выставление счетов управляются в одном наборе, а SLA рассчитывается автоматически, что исключает необходимость покупки нескольких отдельных систем.</p>
+<a class="plink" href="#details">Понять возможности→</a>
+</article>
+<article class="pcard" data-cat="ops">
+<span class="picon">AI</span>
+<h3>DeepSeek 12 ИИ-агентов</h3>
+<p>Создайте заказ одним предложением, автоматически извлекайте сущности, сопоставляйте клиентов, принимайте разумные решения, создавайте заказ одним щелчком мыши и автоматически передавайте его; Агент занимается обслуживанием клиентов, отправкой заказов, диагностикой, знаниями, безопасностью и анализом.</p>
+<a class="plink" href="#ai">Узнайте о возможностях искусственного интеллекта→</a>
+</article>
+<article class="pcard" data-cat="ops">
+<span class="picon">развертывать</span>
+<h3>Интранет может быть приватизирован и изолирован.</h3>
+<p>Физически изолированная внутренняя сеть не имеет запросов к общедоступной сети, а все фрагменты базовой карты поступают с сервера внутренней сети; Amap и OSM можно переключать из нескольких источников, а на местной дорожной сети есть ограничения скорости.</p>
+<a class="plink" href="#deploy">Узнайте, как развернуть →</a>
+</article>
+<article class="pcard" data-cat="ops">
+<span class="picon">Безопасность</span>
+<h3>11 ролей, 149 очков авторитета</h3>
+<p>Отслеживание операций и аудит завершены; введите IP-адрес сервера и пароль root для автоматической установки, и весь процесс будет проверяться и отслеживаться.</p>
+<a class="plink" href="#details">Понять возможности→</a>
+</article>
+<article class="pcard" data-cat="connect">
+<span class="picon">моделирование</span>
+<h3>Поставляется с эмулятором терминала</h3>
+<p>Охватывая 33 уровня оборудования и 9 бизнес-сценариев, он поддерживает механизм моделирования и нагрузочного тестирования GB/T 28181, что позволяет выполнить весь этап демонстрации, совместной отладки и приемки.</p>
+<a class="plink" href="#talk">Проверьте совместимость терминала→</a>
+</article>
+</div>
+<p class="dnote">Выше приведено описание возможностей продукта. Объем поддержки конкретной версии, показатели производительности и условия развертывания подлежат оценке проекта.</p>
+</div>
+</section>
+<section class="section gray" id="cases">
+<div class="container">
+<div class="sec-head">
+<h2>Отраслевые решения</h2>
+<p>Охватывая холодовую цепь, строительную технику, безопасность вилочных погрузчиков, служебные транспортные средства, диспетчерскую связь по внутренней связи, управление энергопотреблением и другие сценарии, он объединяет мониторинг транспортных средств, совместную работу диспетчеров и расчет операций в одной системе; Подключенные разделенные системы можно напрямую ввести ниже.</p>
+</div>
+<div class="sol-grid">
+<article class="sol-card">
+<div class="sol-art">
+<svg aria-hidden="true" preserveaspectratio="xMidYMid slice" viewbox="0 0 360 168">
+<defs><lineargradient id="g-cold" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0b3b8f"></stop><stop offset="1" stop-color="#2f86ff"></stop></lineargradient></defs>
+<rect fill="url(#g-cold)" height="168" width="360"></rect>
+<path d="M16 128C86 100 146 148 216 112S310 96 348 62" fill="none" stroke="#7eb6ff" stroke-dasharray="3 10" stroke-linecap="round" stroke-width="2"></path>
+<g fill="none" opacity=".92" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M64 104V74a8 8 0 0116 0v30a15 15 0 11-16 0z"></path><path d="M72 82v26"></path>
+<rect height="52" rx="4" width="112" x="140" y="64"></rect><path d="M252 78h32l20 20v18h-52z"></path>
+<circle cx="168" cy="118" r="11"></circle><circle cx="286" cy="118" r="11"></circle>
+<path d="M140 94h112"></path><path d="M52 130h256"></path>
+</g>
+</svg>
+</div>
+<div class="sol-body">
+<h3>Транспортировка холодовой цепи</h3>
+<p>На каком участке дороги произошел перегрев? Сравните показания температуры с траекторией движения, чтобы оценить периоды погрузки, разгрузки и транспортировки; если требуется обработка на месте, перенесите сигнал тревоги непосредственно в рабочее задание.</p>
+<a class="plink" href="?scene=cold#demo">См. примеры температур →</a>
+</div>
+</article>
+<article class="sol-card">
+<div class="sol-art">
+<svg aria-hidden="true" preserveaspectratio="xMidYMid slice" viewbox="0 0 360 168">
+<defs><lineargradient id="g-fuel" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0e3f78"></stop><stop offset="1" stop-color="#1b83c9"></stop></lineargradient></defs>
+<rect fill="url(#g-fuel)" height="168" width="360"></rect>
+<g fill="none" opacity=".92" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M40 128h186v-30H40zM226 98h60l22 30H226z"></path>
+<circle cx="86" cy="128" r="14"></circle><circle cx="270" cy="128" r="14"></circle>
+<path d="M70 98l40-50 62 18-26 14"></path>
+<path d="M110 48l-10 36"></path>
+<path d="M172 66l20 8-6 22-22-6z" fill="rgba(255,255,255,.16)"></path>
+<path d="M18 146h324"></path>
+</g>
+</svg>
+</div>
+<div class="sol-body">
+<h3>Строительная техника</h3>
+<p>Движется ли оборудование, когда уровень масла падает? Проверьте расположение оборудования, часы работы и уровень масла и отправьте инженеров для проверки на месте; когда датчики необходимо заменить, запасные части и запасы управляются одновременно.</p>
+<a class="plink" href="?scene=fuel#demo">См. пример уровня масла →</a>
+</div>
+</article>
+<article class="sol-card">
+<div class="sol-art">
+<svg aria-hidden="true" preserveaspectratio="xMidYMid slice" viewbox="0 0 360 168">
+<defs><lineargradient id="g-fleet" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#12305f"></stop><stop offset="1" stop-color="#3b6fe0"></stop></lineargradient></defs>
+<rect fill="url(#g-fleet)" height="168" width="360"></rect>
+<g fill="none" opacity=".95" stroke-linecap="round" stroke-linejoin="round">
+<path d="M24 126C84 86 124 116 174 76S264 56 328 34" stroke="#7ee0ff" stroke-width="3"></path>
+<path d="M30 96C90 56 140 92 190 62S270 44 336 70" stroke="#ffd37a" stroke-dasharray="4 8" stroke-width="3"></path>
+<path d="M34 140C94 108 150 138 204 102S286 86 340 100" stroke="#a9f0c0" stroke-dasharray="2 7" stroke-width="3"></path>
+<circle cx="73" cy="63" fill="#7ee0ff" r="6"></circle><circle cx="190" cy="62" fill="#ffd37a" r="6"></circle><circle cx="264" cy="114" fill="#a9f0c0" r="6"></circle>
+</g>
+</svg>
+</div>
+<div class="sol-body">
+<h3>управление автопарком</h3>
+<p>Где и как долго находился автомобиль? Проверьте периоды пребывания и потери связи, а также совместно проверьте бортовое видео; диспетчер может связаться с водителем через внутреннюю связь кластера, чтобы узнать о задержках доставки.</p>
+<a class="plink" href="?scene=fleet#demo">Посмотреть примеры проживания →</a>
+</div>
+</article>
+<article class="sol-card">
+<div class="sol-art">
+<svg aria-hidden="true" preserveaspectratio="xMidYMid slice" viewbox="0 0 360 168">
+<defs><lineargradient id="g-forklift" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#7a4b00"></stop><stop offset="1" stop-color="#f0a11a"></stop></lineargradient></defs>
+<rect fill="url(#g-forklift)" height="168" width="360"></rect>
+<g fill="none" opacity=".94" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<rect height="42" rx="6" width="108" x="78" y="80"></rect>
+<path d="M112 80V56h38v24"></path>
+<path d="M186 80h20v50h-20"></path>
+<path d="M206 108h50M206 122h50"></path>
+<circle cx="106" cy="128" r="13"></circle><circle cx="168" cy="128" r="13"></circle>
+<rect fill="rgba(255,255,255,.15)" height="26" rx="3" width="32" x="224" y="86"></rect>
+<path d="M30 146h300" opacity=".65" stroke-width="2"></path>
+</g>
+</svg>
+</div>
+<div class="sol-body">
+<h3>Безопасность вилочного погрузчика</h3>
+<p>Вилочный погрузчик набирает скорость, резко тормозит или стоит долго? Объединение модулей местоположения, видео с автомобиля и вилочного погрузчика для проверки отклонений. В случае обнаружения проблем их можно перенести в рабочие задания одним щелчком мыши.</p>
+<a class="plink" href="solutions/forklift.html">Посмотреть план безопасности вилочного погрузчика→</a>
+</div>
+</article>
+<article class="sol-card">
+<div class="sol-art">
+<svg aria-hidden="true" preserveaspectratio="xMidYMid slice" viewbox="0 0 360 168">
+<defs><lineargradient id="g-official" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#1d355f"></stop><stop offset="1" stop-color="#4f6fe0"></stop></lineargradient></defs>
+<rect fill="url(#g-official)" height="168" width="360"></rect>
+<path d="M76 64c34-24 62 2 92-14s36-20 68-8" fill="none" stroke="#9db9ff" stroke-dasharray="4 8" stroke-linecap="round" stroke-width="2.5"></path>
+<g fill="none" opacity=".94" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<rect height="36" rx="9" width="120" x="92" y="78"></rect>
+<path d="M112 78l20-24h42l22 24"></path>
+<circle cx="130" cy="120" r="12"></circle><circle cx="232" cy="120" r="12"></circle>
+<path d="M52 144h256" opacity=".65" stroke-width="2"></path>
+<path d="M306 52c-8 0-14 6-14 14 0 10 14 23 14 23s14-13 14-23c0-8-6-14-14-14z" fill="rgba(255,255,255,.16)"></path>
+</g>
+</svg>
+</div>
+<div class="sol-body">
+<h3>служебный автомобиль</h3>
+<p>Куда проехал автомобиль, как долго простоял и были ли какие-либо неисправности? Сочетание позиционирования, воспроизведения треков и списка сигналов тревоги для проверки маршрута транспортного средства и передачи рабочих заданий для последующих действий, когда это необходимо.</p>
+<a class="plink" href="solutions/official.html">Посмотреть официальные планы автомобилей→</a>
+</div>
+</article>
+<article class="sol-card">
+<div class="sol-art">
+<svg aria-hidden="true" preserveaspectratio="xMidYMid slice" viewbox="0 0 360 168">
+<defs><lineargradient id="g-ptt" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0b3f52"></stop><stop offset="1" stop-color="#1286a0"></stop></lineargradient></defs>
+<rect fill="url(#g-ptt)" height="168" width="360"></rect>
+<g fill="none" opacity=".94" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M108 58c-18 22-18 50 0 72M82 46c-28 30-28 68 0 96"></path>
+<path d="M252 58c18 22 18 50 0 72M278 46c28 30 28 68 0 96"></path>
+<rect height="74" rx="9" width="72" x="144" y="62"></rect>
+<circle cx="166" cy="88" r="9"></circle>
+<path d="M184 82h20M184 96h14"></path>
+<path d="M160 120h40"></path>
+</g>
+</svg>
+</div>
+<div class="sol-body">
+<h3>диспетчерская связь по внутренней связи</h3>
+<p>Фронтовое переговорное устройство РТТ взаимодействует с диспетчерским столом; Доступ к существующим домофонам можно получить путем изменения файла, поддержки принудительной вставки, мониторинга, голосового управления, зашифрованной ретрансляции, шумоподавления AI и записи следов.</p>
+<a class="plink" href="solutions/ptt.html">Посмотреть план работы домофона →</a>
+</div>
+</article>
+<article class="sol-card">
+<div class="sol-art">
+<svg aria-hidden="true" preserveaspectratio="xMidYMid slice" viewbox="0 0 360 168">
+<defs><lineargradient id="g-energy" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0b3b2d"></stop><stop offset="1" stop-color="#1f9b6a"></stop></lineargradient></defs>
+<rect fill="url(#g-energy)" height="168" width="360"></rect>
+<g fill="none" opacity=".94" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<rect height="76" rx="11" width="126" x="116" y="56"></rect>
+<path d="M242 78h18v32h-18"></path>
+<path d="M168 66l-28 38h26l-10 28 36-44h-26z" fill="rgba(255,255,255,.2)"></path>
+<path d="M52 148h256" opacity=".65" stroke-width="2"></path>
+</g>
+</svg>
+</div>
+<div class="sol-body">
+<h3>энергетический менеджмент</h3>
+<p>Объем топлива, электроэнергия и рабочее время собираются в соответствии с фактической установкой транспортного средства и рассматриваются вместе с местоположением и периодом эксплуатации; Для передачи заказов на работу необходима проверка на месте.</p>
+<a class="plink" href="solutions/energy.html">Посмотреть варианты управления энергопотреблением →</a>
+</div>
+</article>
+<article class="sol-card">
+<div class="sol-art">
+<svg aria-hidden="true" preserveaspectratio="xMidYMid slice" viewbox="0 0 360 168">
+<defs><lineargradient id="g-cta" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f2f7ff"></stop><stop offset="1" stop-color="#dfeeff"></stop></lineargradient></defs>
+<rect fill="url(#g-cta)" height="168" width="360"></rect>
+<g fill="none" opacity=".58" stroke="#1366ec" stroke-linecap="round" stroke-width="3">
+<circle cx="180" cy="84" r="40"></circle>
+<path d="M180 62v44M158 84h44"></path>
+<path d="M62 54h38M81 35v38M262 114h28M276 100v28"></path>
+<path d="M68 126c28-18 44 12 72-4M246 42c-28-18-44 12-72-4" stroke-dasharray="3 8"></path>
+</g>
+</svg>
+</div>
+<div class="sol-body">
+<h3>Нужны индивидуальные отраслевые решения?</h3>
+<p>Отправьте нам свой список терминалов, бизнес-процессы и существующие системы, чтобы оценить объем доступа, метод и цикл доставки.</p>
+<a class="plink" href="#talk">Оценка плана консалтинга→</a>
+</div>
+</article>
+</div>
+<div class="verticals" id="verticals">
+<div class="vhead">
+<div>
+<span class="eyebrow"><i></i>Прямой доступ к системе подразделений</span>
+<h3>Четыре связанные системы подразделений</h3>
+<p>Безопасность вилочных погрузчиков, транспортировка холодовой цепи, управление энергопотреблением, защитные каски. Нажмите на текущую страницу, чтобы войти в реальный интерфейс соответствующей системы, и нажмите кнопку возврата браузера, чтобы вернуться на официальный сайт; страница плана официального веб-сайта будет по-прежнему сохраняться для облегчения сравнения возможностей и границ доставки.</p>
+</div>
+<a class="plink" href="#details">Посмотрите на десять аспектов способностей→</a>
+</div>
+<div class="vgrid">
+<a class="vcard" href="https://voice.zwlbs.com:8433/solutions/forklift#overview"><span class="vtop"><span>VERTICAL 01</span> <span>Безопасность вилочного погрузчика</span></span> <strong>Каждый вилочный погрузчик и каждая операция имеют границы безопасности.</strong> <span class="vdesc">Журнал вилочного погрузчика, сигнализация в реальном времени, поведение водителя и зона работы</span> <span class="vgo">входят в систему безопасности вилочного погрузчика →</span></a>
+<a class="vcard" href="https://voice.zwlbs.com:8433/solutions/cold-chain#overview"><span class="vtop"><span>ВЕРТИКАЛЬ 02</span> На каждом этапе <span>транспортировки в холодовой цепи</span></span> <strong>есть следы температуры и</strong> <span class="vdesc">влажности, состояния холодильной машины, сигналы тревоги о перегреве и электронные команды контроля температуры,</span> <span class="vgo">поступающие в систему транспортировки холодовой цепи →</span></a>
+<a class="vcard" href="https://voice.zwlbs.com:8433/solutions/energy#overview"><span class="vtop"><span>ВЕРТИКАЛЬ 03</span> <span>Управление энергопотреблением</span></span> <strong>Каждый литр масла и каждый киловатт-час электроэнергии засчитывается в проверяемый учет</strong> <span class="vdesc">масла, электроэнергии, рабочего времени, затрат и заказов на выполнение работ</span> <span class="vgo">и вводится в систему энергоменеджмента →</span></a>
+<a class="vcard" href="https://voice.zwlbs.com:8433/solutions/safety-helmet#overview"><span class="vtop"><span>Защитная каска</span> <span>VERTICAL 04</span></span> <strong>Каждая защитная каска и каждый сигнализатор включены в цепь безопасности.</strong> <span class="vdesc">Привязка человеческой шляпы, ношение онлайн, SOS и планирование команд</span> <span class="vgo">входят в систему защитных шлемов →</span></a>
+</div>
+</div>
+</div>
+</section>
+<section class="screens" id="interface">
+<div class="container">
+<span class="screen-kicker">Реальный функциональный интерфейс</span>
+<h2>Давайте сначала посмотрим на интерфейс, а потом поговорим о проекте.</h2>
+<p class="screens-sub">Реальные снимки демонстрационной среды: большой экран мониторинга работы и очередь обработки сигналов тревоги. Некоторые демонстрационные логотипы были снижены, а реальный интерфейс будет зависеть от демонстрационной платформы.</p>
+<div class="screen-grid">
+<figure class="screen-card"><img alt="OpenLBS Большой экран мониторинга операций отображает онлайн-скорость, пробег, сигналы тревоги и тенденции." height="1000" loading="lazy" src="images/screens/monitor-dashboard.webp" width="1600"/><figcaption>Мониторинг работы на большом экране: онлайн-тариф, пробег, сигналы тревоги и тенденции.</figcaption></figure>
+<figure class="screen-card"><img alt="OpenLBS Центр тревог, отображение очереди тревог и карты расположения" height="1000" loading="lazy" src="images/screens/alarm-center.webp" width="1600"/><figcaption>Центр сигналов тревоги: очередь сигналов тревоги, местоположение и ограничение времени утилизации.</figcaption></figure>
+</div>
+<p class="screens-cta"><a href="https://voice.zwlbs.com:8433/" rel="noopener noreferrer" target="_blank">Войдите в платформу напрямую, чтобы просмотреть полный интерфейс ↗</a> <span>·</span> <a href="solutions/monitor.html">Посмотреть специальную тему платформы мониторинга в реальном времени →</a></p>
+</div>
+</section>
+<section class="section" id="details">
+<div class="container">
+<div class="sec-head">
+<h2>От позиционирования до расчета: просмотрите детали по каждому пункту.</h2>
+<p>Десять аспектов возможностей охватывают транспортное средство, оборудование, видео, внутреннюю связь, карту, мультитерминал, эксплуатацию, искусственный интеллект, безопасность и приемку.</p>
+</div>
+<div class="dgrid">
+<article class="dgroup">
+<div class="dlabel">Позиционирование / Больше, чем «где машина»</div>
+<h3>Аномалии выявляются автоматически, и вы можете перейти непосредственно к этому моменту одним щелчком мыши.</h3>
+<ul>
+<li>Превышение скорости, резкое торможение, где вы остановились и на какой участок дороги потеряли контакт, автоматически выбираются и сортируются по серьезности. Нажмите, чтобы перейти непосредственно к моменту происшествия.</li>
+<li>Дерево автопарка разделено на три уровня: онлайн, оффлайн и нелокальный. Четко различаются потерянные и ненайденные.</li>
+<li>При воспроизведении трека автоматически отмечаются 5 типов аномалий, а аномалии, тревоги и ограждения объединяются в панорамный список.</li>
+<li>Трехцветная суперпозиция и контраст трех траекторий транспортных средств используются для определения ответственности за наезды сзади и оптимизации маршрутов.</li>
+<li>Сигнал тревоги распространяется на JT/T 808, JT/T 1078 и Su Biao, все из которых нельзя пропустить, их можно включать и выключать по одному и передавать в рабочие задания одним щелчком мыши.</li>
+<li>Вертикальные модули холодовой цепи, новой энергии, вилочного погрузчика и водителя устанавливаются непосредственно на рабочий стол без необходимости перехода к системе.</li>
+</ul>
+</article>
+<article class="dgroup">
+<div class="dlabel">Датчик / Что посмотреть при установке</div>
+<h3>Отображается в соответствии с фактической установкой автомобиля, не претендуйте на это.</h3>
+<ul>
+<li>Имеется 15 типов периферийных устройств, включая объем масла, температуру, влажность, вращение вперед и назад, нагрузку, давление в шинах, часы работы, электричество и т. д.</li>
+<li>Отображается реально установленная на данном автомобиле периферия, а не установленная не отображается.</li>
+<li>Выберите автомобиль в левом столбце и настройте периферийные устройства в правом столбце, и все это на одном экране.</li>
+<li>Поддерживает пакетную доставку одного и того же набора периферийных конфигураций.</li>
+</ul>
+</article>
+<article class="dgroup">
+<div class="dlabel">Видео/нажмите, чтобы увидеть картинку</div>
+<h3>Двухканальное видео, без черного экрана</h3>
+<ul>
+<li>Автомобильное видео JT/T 1078 и двухканальное видео национального стандарта GB/T 28181.</li>
+<li>Автоматическое переключение передач при застревании, отсутствие черного экрана; разминка первого кадра достигла уровня 1 секунды.</li>
+<li>Видеозаписи проверяются на жестком диске автомобиля ежедневно, а затраты на полосу пропускания и хранение не увеличиваются с увеличением количества камер.</li>
+</ul>
+</article>
+<article class="dgroup">
+<div class="dlabel">Домофон / может кричать, а также может подключаться к существующим машинам</div>
+<h3>Измените файл и подключите существующий домофон к серверу</h3>
+<ul>
+<li>Клиенты, у которых уже есть рации, могут получить к нему доступ, изменив файл, не меняя ни строчки кода на уровне приложения и сохраняя функциональность.</li>
+<li>Диспетчерская консоль поддерживает принудительную вставку, мониторинг, голосовое управление, шифрованную ретрансляцию, распознавание голосовых отпечатков, шумоподавление AI и запись следов.</li>
+</ul>
+</article>
+<article class="dgroup">
+<div class="dlabel">Также можно использовать карту/интранет</div>
+<h3>Физически изолированная интрасеть без запросов к общедоступной сети</h3>
+<ul>
+<li>Все фрагменты базовой карты поступают с сервера интрасети, поэтому вы можете просматривать карту, даже если вы изолированы от интрасети.</li>
+<li>Первый экран представляет собой цифровой 3D-двойник, который «падает из космоса на площадку».</li>
+<li>AutoNavi и OSM доступны из нескольких источников, на местной дорожной сети действуют ограничения скорости, а библиотека базовых станций охватывает 60 стран.</li>
+</ul>
+</article>
+<article class="dgroup">
+<div class="dlabel">Многопортовый вход/семипортовая система</div>
+<h3>Каждая роль имеет свой вход</h3>
+<ul>
+<li>Приложение для мониторинга для владельцев автопарков, интерком PTT для сотрудников, работающих на передовой, и настольные программы для диспетчерских служб.</li>
+<li>Всего существует семь терминалов, включая локальное приложение инженера и мобильное устройство принятия решений администратора, и все они используют одну и ту же систему.</li>
+</ul>
+</article>
+<article class="dgroup">
+<div class="dlabel">Операционный центр / 16 бизнес-доменов</div>
+<h3>Интернет транспортных средств и бизнеса – это система</h3>
+<ul>
+<li>Весь процесс заказа на работу визуализируется, а клиенты, запасные части, инвентарь, SIM-карты и выставление счетов управляются в одном наборе.</li>
+<li>ИИ разумно распределяет заказы и автоматически рассчитывает SLA, устраняя необходимость покупать несколько дополнительных систем.</li>
+</ul>
+</article>
+<article class="dgroup">
+<div class="dlabel">AI/DeepSeek 12 агентов</div>
+<h3>Создайте заказ в одном предложении и перенесите его автоматически</h3>
+<ul>
+<li>Введите «Чжан Сан 138****5678 Вилочный погрузчик не запускается, аварийная ситуация», автоматически извлекайте объекты, сопоставляйте клиентов, принимайте разумные решения, создавайте заказы одним щелчком мыши и автоматически передавайте их.</li>
+<li>12 AI-агентов обеспечивают обслуживание клиентов, отправку заказов, диагностику, сбор знаний, безопасность и анализ.</li>
+</ul>
+</article>
+<article class="dgroup">
+<div class="dlabel">Безопасность и развертывание / Данные в ваших руках</div>
+<h3>Свой компьютерный зал, собственная база данных</h3>
+<ul>
+<li>Данные находятся в собственном компьютерном зале и базе данных и не контролируются сторонним сервером.</li>
+<li>11 ролей, 149 точек полномочий, полное отслеживание операций и аудит.</li>
+<li>Терминал по умолчанию отклоняет автоматическую регистрацию; он поддерживает автоматическую установку путем ввода IP-адреса сервера и пароля root, оставляя следы всего проверяемого процесса.</li>
+</ul>
+</article>
+<article class="dgroup">
+<div class="dlabel">Принятие/Принесите свой собственный эмулятор терминала</div>
+<h3>Даже не имея реальной машины, можно сначала пробежаться по всей ссылке</h3>
+<ul>
+<li>Охватывает 33 уровня оборудования и 9 бизнес-сценариев.</li>
+<li>Поддерживает механизм моделирования и стресс-тестирования GB/T 28181, что позволяет выполнить всю ссылку демонстрации, совместной отладки и приемки.</li>
+</ul>
+</article>
+</div>
+<p class="dnote">Выше приведено описание возможностей продукта. Объем поддержки конкретной версии, показатели производительности и условия развертывания подлежат оценке проекта.</p>
+</div>
+</section>
+<section class="section gray" id="modes">
+<div class="container">
+<div class="sec-head">
+<h2>Пять способов сотрудничества, выберите подходящий вам путь стартапа</h2>
+<p>Независимо от того, развертываете ли вы его в своем компьютерном зале, создаете свой собственный бренд или поставляете платформу и оборудование вместе, существует соответствующая модель. Конкретный объем, метод доставки и план подтверждаются для каждого проекта отдельно. <a class="plink" href="solutions/partner.html">Посмотреть сотрудничество с торговыми партнерами→</a></p>
+</div>
+<div class="mgrid">
+<article class="mcard">
+<span class="mtag">развертывать</span>
+<h3>Локально</h3>
+<p>Развернутое в собственном компьютерном зале и базе данных клиента, оно поддерживает физическую изоляцию интрасети, а данные контролируются автономно; его можно установить автоматически, введя IP-адрес сервера и пароль root.</p>
+<a class="mlink" href="?scene=private#talk">Консультации по вопросам проведения приватизации →</a>
+</article>
+<article class="mcard">
+<span class="mtag">Исходный код</span>
+<h3>Лицензирование исходного кода</h3>
+<p>Обеспечить авторизацию исходного кода стандартизированных продуктов для вторичной разработки и долгосрочного обслуживания собственных проектов; объем полномочий, количество проектов и ограничения на распространение определяются договором.</p>
+<a class="mlink" href="?scene=oem#talk">Обратитесь к авторизации исходного кода →</a>
+</article>
+<article class="mcard">
+<span class="mtag">бренд</span>
+<h3>OEM-сотрудничество</h3>
+<p>Бренд партнера интегрируется в его собственные продукты или платформы, а партнер доставляет его клиентам; Бренд, авторизация и раздел бизнеса оговариваются в соглашении.</p>
+<a class="mlink" href="?scene=oem#talk">Проконсультируйтесь о сотрудничестве OEM →</a>
+</article>
+<article class="mcard">
+<span class="mtag">сделанный на заказ</span>
+<h3>Индивидуальная разработка проекта</h3>
+<p>Выполняйте настройку модулей, стыковку интерфейсов и настройку процессов на месте в соответствии с отраслевыми процессами, а также проводите индивидуальные оценки в зависимости от объема и периода строительства.</p>
+<a class="mlink" href="?scene=custom#talk">Консультации по настройке проекта→</a>
+</article>
+<article class="mcard">
+<span class="mtag">программное и аппаратное обеспечение</span>
+<h3>Интеграция программного и аппаратного обеспечения</h3>
+<p>Платформа, терминалы, датчики и другое оборудование поставляются и совместно отлаживаются как единое целое, что снижает необходимость самостоятельной сборки заказчиком; Стоимость аппаратного и программного обеспечения указана отдельно.</p>
+<a class="mlink" href="?scene=hw#talk">Ознакомьтесь с программными и аппаратными решениями →</a>
+</article>
+<article class="mcard promo">
+<span class="mtag">Легкий ботинок</span>
+<h3>Сначала проработайте один сценарий, а затем расширьте его на большее количество бизнес-доменов.</h3>
+<div class="promo-title">Стандартный пакет<small> /дистанционная доставка</small></div>
+<p>Подходит для стандартного приватного развертывания или облегченной комбинации программного и аппаратного обеспечения: удаленная доставка, быстрая приемка, сначала решается бизнес-задача, а затем расширяется сфера деятельности и количество проектов.</p>
+<a class="btn promo-btn" href="#talk">Проконсультируйтесь по подходящим решениям</a>
+</article>
+</div>
+<p class="dnote">Вышеуказанная модель сотрудничества, объем поставки и предложение должны быть подтверждены для каждого проекта, а конкретный план подлежит оценке проекта.</p>
+</div>
+</section>
+<section class="section" id="insights">
+<div class="container">
+<div class="sec-head">
+<h2>Что именно покупают клиенты?</h2>
+<p>Из объявлений о публичных торгах и закупках мы извлекаем реальные технические требования и пороговые значения закупок GPS/Beidou, служебных транспортных средств и диспетчерской внутренней связи. <a class="plink" href="insights/what-is-lbs-gps-beidou-base-platform.html">Что такое база LBS/GPS/Beidou?</a> <a class="plink" href="insights/index.html">Все требования соблюдены →</a></p>
+</div>
+<div class="mgrid">
+<article class="mcard">
+<span class="mtag">GPS/Бэйдоу/Видео</span>
+<h3>Требования к закупкам системы мониторинга транспортных средств Beidou 2026 г.</h3>
+<p>Single Beidou, JT/T 808/1078, дополнительная передача для слепых зон, FOTA и доступ к видео интегрированы с существующими платформами.</p>
+<a class="mlink" href="insights/gps-beidou-procurement-2026.html">Наблюдение за требованиями к чтению→</a>
+</article>
+<article class="mcard">
+<span class="mtag">служебный автомобиль</span>
+<h3>Автобусные платформы – это не просто позиционирование</h3>
+<p>Одобрение заявки, заказ на отправку автомобиля, ограждение пути, несколько карт, апплет WeChat, уведомление и большой экран.</p>
+<a class="mlink" href="insights/official-vehicle-procurement-2026.html">Наблюдение за требованиями к чтению→</a>
+</article>
+<article class="mcard">
+<span class="mtag">диспетчерская связь по внутренней связи</span>
+<h3>Порог планирования закупок голоса/аудио и видео</h3>
+<p>Каскадирование старой системы, WebRTC, горячее резервное копирование, локализация, 5G и многоуровневые узлы в провинциях, городах и округах.</p>
+<a class="mlink" href="insights/voice-dispatch-procurement-2026.html">Наблюдение за требованиями к чтению→</a>
+</article>
+</div>
+</div>
+</section>
+<section class="ai" id="ai">
+<div class="container ai-grid">
+<div>
+<h2>AI: Ответ DeepSeek, завершите создание заказа одним предложением.</h2>
+<p>Обслуживание клиентов, отправка заказов, диагностика, знания, безопасность, анализ, в операции участвуют 12 агентов искусственного интеллекта. Введите предложение, чтобы сообщить о ремонте, и система автоматически извлекает объекты, сопоставляет клиентов, принимает разумные решения, создает заказы одним щелчком мыши и автоматически передает их.</p>
+<div class="achips">
+<span>обслуживание клиентов</span><span>заказ на отправку</span><span>диагноз</span><span>Знание</span><span>Безопасность</span><span>анализировать</span>
+</div>
+<a class="btn btn-light" href="https://voice.zwlbs.com:8433/" rel="noopener noreferrer" target="_blank">Войти</a>
+</div>
+<div aria-label="Инструкция по созданию интерфейса заказа в одном предложении" class="ai-card">
+<div class="ai-card-head"><span>Создать заказ одним предложением · Инструкции по интерфейсу</span><span>смоделированные данные</span></div>
+<div class="ai-msg">
+<small>Отправлено сотрудниками первой линии</small>
+        Чжан Сан 138****5678 Вилочный погрузчик не запускается, аварийная ситуация.
+      </div>
+<div class="ai-result">
+<span>Клиент найден</span><span>Оборудование: Вилочный погрузчик</span><span>Приоритет: срочно</span>
+</div>
+<div class="ai-done"><i class="dot-ok"></i>Заказы на работу были созданы и автоматически переданы</div>
+<p class="ai-note">Схема интерфейса не является скриншотом реальной системы; конкретные возможности ИИ и методы развертывания подлежат оценке проекта.</p>
+</div>
+</div>
+</section>
+<section class="section gray" id="deploy">
+<div class="container deploy-grid">
+<div>
+<div class="sec-head" style="margin-bottom:0">
+<h2>Частное развертывание: держите данные в своих руках</h2>
+<p>Введите IP-адрес сервера и пароль root для автоматической установки, оставляя следы всего процесса для проверки. Данные о клиенте, оборудовании, заказе на работу и выставлении счетов находятся в собственной базе данных.</p>
+</div>
+<ul class="checklist">
+<li>Он имеет собственный компьютерный зал и базу данных и не контролируется сторонним сервером.</li>
+<li>Доступна физически изолированная интрасеть: все фрагменты базовой карты поступают с серверов интрасети без запросов к общедоступной сети.</li>
+<li>Семь терминалов, одна система: приложение для мониторинга начальника, фронтальная PTT, настольная программа диспетчерской, приложение для выездного инженера, мобильное приложение для принятия решений администратором и т. д.</li>
+<li>11 ролей, 149 точек доступа, полное отслеживание операций и аудит; терминал по умолчанию отклоняет автоматическую регистрацию.</li>
+<li>Он поставляется с симулятором терминала, охватывающим 33 уровня устройств и 9 бизнес-сценариев.</li>
+</ul>
+<a class="btn" href="#talk">Получить оценку развертывания</a>
+</div>
+<div aria-label="Схема структуры приватизированного развертывания OpenLBS" class="arch">
+<div class="arch-head"><span>Схема структуры развертывания</span><span>Машинный зал, принадлежащий клиенту</span></div>
+<div class="layer"><span class="layer-label">терминальный уровень</span><span class="layer-items"><span>GPS/терминал Бэйдоу</span><span>датчик</span><span>рация</span><span>Камера</span></span></div>
+<div class="layer"><span class="layer-label">уровень доступа</span><span class="layer-items"><span>318 протоколов</span><span>По умолчанию автоматическая регистрация запрещена</span></span></div>
+<div class="layer"><span class="layer-label">Уровень способностей</span><span class="layer-items"><span>Позиционирование и траектория</span><span>видео</span><span>домофон</span><span>Вызовите полицию</span><span>Плитки карты интрасети</span></span></div>
+<div class="layer"><span class="layer-label">Уровень операций</span><span class="layer-items"><span>заказ на работу</span><span>клиент</span><span>Запасные части и инвентарь</span><span>SIM-карта и биллинг</span><span>SLA</span></span></div>
+<div class="layer data"><span class="layer-label">уровень данных</span><span class="layer-items"><span>Собственная база данных клиента</span><span>Операционный аудит</span></span></div>
+<p class="arch-foot">Структурная схема, конкретная конфигурация сервера, зависимые компоненты и условия сети подлежат оценке проекта.</p>
+</div>
+</div>
+</section>
+<section class="sim">
+<div class="container">
+<div class="sim-band">
+<div>
+<h3>Даже если у вас нет настоящей машины, вы можете сначала проверить и принять весь процесс.</h3>
+<p>Встроенный симулятор терминала охватывает 33 уровня оборудования и 9 бизнес-сценариев, поддерживает механизм моделирования и стресс-тестирования GB/T 28181 и может выполнять весь этап демонстрации, совместной отладки и приемки.</p>
+</div>
+<a class="btn" href="?scene=other#talk">Проверьте совместимость терминала</a>
+</div>
+</div>
+</section>
+<section class="section gray" id="talk">
+<div class="container contact-grid">
+<div>
+<div class="sec-head" style="margin-bottom:0">
+<h2>Принесите свой список терминалов и обсудите планы проекта</h2>
+<p>Сначала используйте смоделированный терминал для прохождения сигналов тревоги, отправки и расчета, а затем проверьте модель терминала, параллелизм и среду развертывания. Конкретная совместимость и конфигурация сервера подлежат оценке проекта.</p>
+</div>
+<div class="contact-list">
+<a href="tel:4001515400">400-1515-400 <small>горячая линия сервисной службы</small></a>
+<a href="mailto:yulei010@163.com"><small>Деловая электронная почта</small> yulei010@163.com</a>
+</div>
+</div>
+<div class="form-card">
+<form action="mailto:yulei010@163.com" enctype="text/plain" id="leadForm" method="post" novalidate="">
+<p class="form-intro">Заполните требования, и после отправки веб-сайт отправит их прямо на деловую электронную почту OpenLBS; Вы также можете позвонить напрямую.</p>
+<div class="field-row">
+<div class="field">
+<label for="leadName">вызов</label>
+<input aria-required="true" autocomplete="name" id="leadName" name="name" placeholder="как тебе позвонить" required="" type="text"/>
+</div>
+<div class="field">
+<label for="leadCompany">Компания/подразделение</label>
+<input autocomplete="organization" id="leadCompany" name="company" placeholder="Название компании или подразделения" type="text"/>
+</div>
+</div>
+<div class="field">
+<label for="leadContact">Мобильный телефон или электронная почта</label>
+<input aria-required="true" autocomplete="email" id="leadContact" name="contact" placeholder="Чтобы мы могли вам ответить" required="" type="text"/>
+</div>
+<div class="field">
+<label for="scene">Выберите сценарий проекта</label>
+<select id="scene">
+<option value="cold">Транспортировка холодовой цепи</option>
+<option value="fuel">Строительная техника</option>
+<option value="fleet">управление автопарком</option>
+<option value="forklift">Безопасность вилочного погрузчика</option>
+<option value="official">служебный автомобиль</option>
+<option value="ptt">диспетчерская связь по внутренней связи</option>
+<option value="monitor">Мониторинг</option>
+<option value="energy">энергетический менеджмент</option>
+<option value="other">Проверка протокола терминала</option>
+<option value="ops">Операции и расчеты</option>
+<option value="private">Частное развертывание в интрасети</option>
+<option value="oem">Лицензирование исходного кода/сотрудничество с OEM-производителями</option>
+<option value="custom">Индивидуальная разработка проекта</option>
+<option value="hw">Интеграция программного и аппаратного обеспечения</option>
+</select>
+</div>
+<div class="field">
+<label for="leadNeed">Проблема, которую нужно решить</label>
+<textarea id="leadNeed" name="need" placeholder="Модель/протокол терминала, среда развертывания, возможности, о которых вы хотите знать" rows="3"></textarea>
+</div>
+<div aria-hidden="true" class="hp-field">
+<label for="website">веб-сайт</label>
+<input autocomplete="off" id="website" name="website" tabindex="-1" type="text"/>
+</div>
+<button class="btn" id="leadSubmit" type="submit">Отправить запрос</button>
+<a class="form-fallback" href="mailto:yulei010@163.com" id="mail">Вместо этого отправить по электронной почте</a>
+<p aria-live="polite" class="form-status" id="leadStatus" role="status"></p>
+<p class="form-note">После подачи мы получим уведомление. Пожалуйста, не отправляйте настоящие треки или личные конфиденциальные данные. Вы можете отправить заявку напрямую, без почтового клиента, или позвонить нам по телефону.</p>
+</form>
+</div>
+</div>
+</section>
+</main>
+<footer class="foot">
+<div class="container">
+<div class="foot-grid">
+<div class="foot-brand">
+<a aria-label="OpenLBS Домашняя страница" class="brand" href="#top">
+<svg aria-hidden="true" height="32" viewbox="0 0 32 36" width="28"><path d="M16 35Q1 23 1 15a15 15 0 1 1 30 0Q31 23 16 35" fill="#1366ec"></path><circle cx="16" cy="15" fill="#fff" r="8"></circle><circle cx="16" cy="15" fill="#09b9be" r="4"></circle></svg>
+<span class="brand-name">OpenLBS</span>
+</a>
+<p>OpenLBS — это база LBS, база GPS и базовая платформа Beidou для системных интеграторов, производителей терминалов и поставщиков промышленного программного обеспечения. Одна система может обрабатывать 318 типов устройств; один сервер может завершить бизнес; развернут в вашем собственном компьютерном зале, данные находятся в ваших руках.</p>
+</div>
+<div class="foot-col">
+<h4>Возможности продукта</h4>
+<a href="#product">Возможности</a>
+<a href="solutions/monitor.html">Мониторинг</a>
+<a href="insights/index.html">Анализ спроса на закупки</a>
+<a href="#verticals">Вертикали</a>
+<a href="#details">Возможность сегментации</a>
+<a href="#modes">Партнёры</a>
+<a href="#ai">ИИ</a>
+<a href="#deploy">Локально</a>
+</div>
+<div class="foot-col">
+<h4>Промышленная сцена</h4>
+<a href="?scene=cold#demo">Транспортировка холодовой цепи</a>
+<a href="?scene=fuel#demo">Строительная техника</a>
+<a href="?scene=fleet#demo">управление автопарком</a>
+<a href="solutions/forklift.html">Безопасность вилочного погрузчика</a>
+<a href="solutions/official.html">служебный автомобиль</a>
+<a href="solutions/ptt.html">диспетчерская связь по внутренней связи</a>
+<a href="solutions/energy.html">энергетический менеджмент</a>
+<a href="solutions/partner.html">Сотрудничество с партнерами по каналу</a>
+<a href="?scene=other#talk">Проверка протокола терминала</a>
+</div>
+<div class="foot-col">
+<h4>Связаться с нами</h4>
+<a href="tel:4001515400">400-1515-400</a>
+<a href="mailto:yulei010@163.com">yulei010@163.com</a>
+<a href="https://www.zwlbs.com/" rel="noopener" target="_blank">Официальный сайт Zhongwei Technology↗</a>
+<a href="https://voice.zwlbs.com:8433/" rel="noopener noreferrer" target="_blank">Демонстрационная платформа↗</a>
+<a href="https://voice.zwlbs.com:8433/" rel="noopener noreferrer" target="_blank">Войти</a>
+</div>
+</div>
+<div class="foot-bottom">
+<span>© 2026 OpenLBS LBS / GPS / Базовая платформа Beidou</span>
+<span>Данные страницы поступают из описания информации о продукте и отображения моделирования, а конкретные детали подлежат оценке проекта.</span>
+</div>
+</div>
+</footer>
+<script>(function () {
+  "use strict";
+
+  var $ = function (s) {
+    return document.querySelector(s);
+  };
+  var $$ = function (s) {
+    return Array.prototype.slice.call(document.querySelectorAll(s));
+  };
+
+  /* Event tracking: only event name, path and scenario; never lead field values. */
+  function track(name, extra) {
+    try {
+      if (window.OPENLBS_ANALYTICS && window.OPENLBS_ANALYTICS.track) window.OPENLBS_ANALYTICS.track(name, extra);
+    } catch (e) {}
+    try {
+      var u = '/track?event=' + encodeURIComponent(name) + '&path=' + encodeURIComponent(location.pathname);
+      if (extra) {
+        Object.keys(extra).forEach(function (k) {
+          u += '&' + encodeURIComponent(k) + '=' + encodeURIComponent(String(extra[k]));
+        });
+      }
+      if (navigator.sendBeacon) {
+        navigator.sendBeacon(u, '');
+      } else {
+        var img = new Image();
+        img.src = u;
+      }
+    } catch (e) {}
+  }
+  document.addEventListener('click', function (e) {
+    var t = e.target,
+      a = null;
+    while (t && t !== document) {
+      if (t.tagName === 'A') {
+        a = t;
+        break;
+      }
+      t = t.parentNode;
+    }
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    if (href.indexOf('voice.zwlbs.com') >= 0) {
+      track('demo_click', {
+        where: a.id || a.className || 'link'
+      });
+    } else if (href.indexOf('tel:') === 0) {
+      track('phone_click');
+    } else if (href.indexOf('mailto:') === 0) {
+      track('email_click');
+    } else if (href.indexOf('#talk') >= 0) {
+      track('contact_click', {
+        page: location.pathname
+      });
+    }
+  });
+
+  /* Mobile menu */
+  var menuBtn = $('#menuBtn'),
+    mobileNav = $('#mobileNav');
+  function closeMenu() {
+    if (!mobileNav || mobileNav.hidden) return;
+    mobileNav.hidden = true;
+    menuBtn.setAttribute('aria-expanded', 'false');
+    menuBtn.setAttribute('aria-label', "\u041E\u0442\u043A\u0440\u044B\u0442\u044C \u043C\u0435\u043D\u044E \u043D\u0430\u0432\u0438\u0433\u0430\u0446\u0438\u0438");
+  }
+  if (menuBtn && mobileNav) {
+    menuBtn.addEventListener('click', function () {
+      var open = mobileNav.hidden;
+      mobileNav.hidden = !open;
+      menuBtn.setAttribute('aria-expanded', String(open));
+      menuBtn.setAttribute('aria-label', open ? "\u0417\u0430\u043A\u0440\u044B\u0442\u044C \u043C\u0435\u043D\u044E \u043D\u0430\u0432\u0438\u0433\u0430\u0446\u0438\u0438" : "\u041E\u0442\u043A\u0440\u044B\u0442\u044C \u043C\u0435\u043D\u044E \u043D\u0430\u0432\u0438\u0433\u0430\u0446\u0438\u0438");
+    });
+    $$('#mobileNav a').forEach(function (a) {
+      a.addEventListener('click', closeMenu);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') closeMenu();
+    });
+  }
+
+  /* Interactive trip demo */
+  var samples = {
+    cold: {
+      name: "\u0422\u0440\u0430\u043D\u0441\u043F\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u043A\u0430 \u0445\u043E\u043B\u043E\u0434\u043E\u0432\u043E\u0439 \u0446\u0435\u043F\u0438",
+      vals: ['4.2°C', '9.6°C', '5.1°C'],
+      title: "\u041F\u0435\u0440\u0435\u0432\u043E\u0437\u043A\u0430 \u0445\u043E\u043B\u043E\u0434\u043E\u0432\u043E\u0439 \u0446\u0435\u043F\u0438 \xB7 \u043E\u0431\u0437\u043E\u0440 \u043C\u0430\u0440\u0448\u0440\u0443\u0442\u0430"
+    },
+    fuel: {
+      name: "\u0421\u0442\u0440\u043E\u0438\u0442\u0435\u043B\u044C\u043D\u0430\u044F \u0442\u0435\u0445\u043D\u0438\u043A\u0430",
+      vals: ['86 L', '68 L', '66 L'],
+      title: "\u0421\u0442\u0440\u043E\u0438\u0442\u0435\u043B\u044C\u043D\u0430\u044F \u0442\u0435\u0445\u043D\u0438\u043A\u0430 \xB7 \u041E\u0431\u0437\u043E\u0440 \u043F\u043E\u0435\u0437\u0434\u043A\u0438"
+    },
+    fleet: {
+      name: "\u0443\u043F\u0440\u0430\u0432\u043B\u0435\u043D\u0438\u0435 \u0430\u0432\u0442\u043E\u043F\u0430\u0440\u043A\u043E\u043C",
+      vals: ["\u041E\u0442\u043F\u0440\u0430\u0432\u043B\u044F\u0442\u044C\u0441\u044F", "\u041E\u0441\u0442\u0430\u0432\u0430\u0439\u0442\u0435\u0441\u044C \u043D\u0430 18 \u043C\u0438\u043D\u0443\u0442", "\u043F\u0440\u0438\u0435\u0437\u0436\u0430\u0442\u044C"],
+      title: "\u0423\u043F\u0440\u0430\u0432\u043B\u0435\u043D\u0438\u0435 \u0430\u0432\u0442\u043E\u043F\u0430\u0440\u043A\u043E\u043C \xB7 \u041E\u0431\u0437\u043E\u0440 \u043F\u043E\u0435\u0437\u0434\u043A\u0438"
+    }
+  };
+  var times = ['09:10', '09:45', '10:30'];
+  var pins = ['translate(65 253)', 'translate(299 122)', 'translate(540 55)'];
+  var param = new URLSearchParams(location.search).get('scene');
+  var scene = ['cold', 'fuel', 'fleet'].indexOf(param) >= 0 ? param : 'cold';
+  var timeIndex = 1;
+  var sceneBtns = $$('.demo-scenes button');
+  var timeBtns = $$('.demo-times button');
+  function renderDemo() {
+    var s = samples[scene];
+    $('#demoTitle').textContent = s.title;
+    $('#pin').setAttribute('transform', pins[timeIndex]);
+    $('#status').textContent = times[timeIndex] + ' · ' + s.vals[timeIndex];
+    sceneBtns.forEach(function (b) {
+      b.setAttribute('aria-pressed', String(b.getAttribute('data-scene') === scene));
+    });
+    timeBtns.forEach(function (b, i) {
+      b.setAttribute('aria-pressed', String(i === timeIndex));
+      b.innerHTML = '<b>' + times[i] + '</b><span>' + s.vals[i] + '</span>';
+    });
+  }
+  sceneBtns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      scene = b.getAttribute('data-scene');
+      renderDemo();
+    });
+  });
+  timeBtns.forEach(function (b, i) {
+    b.addEventListener('click', function () {
+      timeIndex = i;
+      renderDemo();
+    });
+  });
+  renderDemo();
+
+  /* Product filter tabs */
+  var tabs = $$('.tabs button');
+  var cards = $$('#pgrid .pcard');
+  tabs.forEach(function (tab) {
+    tab.addEventListener('click', function () {
+      var filter = tab.getAttribute('data-filter');
+      tabs.forEach(function (t) {
+        t.setAttribute('aria-pressed', String(t === tab));
+      });
+      cards.forEach(function (card) {
+        card.hidden = !(filter === 'all' || card.getAttribute('data-cat') === filter);
+      });
+    });
+  });
+
+  /* Contact form submission and mailto fallback */
+  var select = $('#scene'),
+    mail = $('#mail');
+  var validScenes = ['cold', 'fuel', 'fleet', 'forklift', 'official', 'ptt', 'monitor', 'energy', 'other', 'ops', 'private', 'oem', 'custom', 'hw'];
+  if (select && mail) {
+    if (validScenes.indexOf(param) >= 0) {
+      select.value = param;
+    }
+    var leadName = $('#leadName'),
+      leadCompany = $('#leadCompany'),
+      leadContact = $('#leadContact'),
+      leadNeed = $('#leadNeed');
+    var leadForm = $('#leadForm'),
+      leadSubmit = $('#leadSubmit'),
+      leadStatus = $('#leadStatus');
+    var valueOf = function (el) {
+      return el ? el.value.trim() : '';
+    };
+    var setStatus = function (text, cls) {
+      if (!leadStatus) return;
+      leadStatus.textContent = text;
+      leadStatus.className = 'form-status' + (cls ? ' ' + cls : '');
+    };
+    var draft = function () {
+      var topic = select.options[select.selectedIndex].text;
+      var subject = "\u041A\u043E\u043D\u0441\u0443\u043B\u044C\u0442\u0430\u0446\u0438\u044F \u043D\u0430 \u043E\u0444\u0438\u0446\u0438\u0430\u043B\u044C\u043D\u043E\u043C \u0441\u0430\u0439\u0442\u0435 OpenLBS\uFF5C" + topic;
+      var body = "\u0417\u0434\u0440\u0430\u0432\u0441\u0442\u0432\u0443\u0439\u0442\u0435, \u0445\u043E\u0442\u0435\u043B\u043E\u0441\u044C \u0431\u044B \u0437\u043D\u0430\u0442\u044C" + topic + "\u041F\u0440\u043E\u0435\u043A\u0442, \u044F \u0445\u043E\u0447\u0443 \u0437\u043D\u0430\u0442\u044C \u043E OpenLBS." + "\u0432\u044B\u0437\u043E\u0432:" + (valueOf(leadName) || "\u041D\u0435 \u0437\u0430\u043F\u043E\u043B\u043D\u0435\u043D\u043E") + '\n' + "\u041A\u043E\u043C\u043F\u0430\u043D\u0438\u044F/\u043F\u043E\u0434\u0440\u0430\u0437\u0434\u0435\u043B\u0435\u043D\u0438\u0435:" + (valueOf(leadCompany) || "\u041D\u0435 \u0437\u0430\u043F\u043E\u043B\u043D\u0435\u043D\u043E") + '\n' + "\u041A\u043E\u043D\u0442\u0430\u043A\u0442\u043D\u0430\u044F \u0438\u043D\u0444\u043E\u0440\u043C\u0430\u0446\u0438\u044F:" + (valueOf(leadContact) || "\u041D\u0435 \u0437\u0430\u043F\u043E\u043B\u043D\u0435\u043D\u043E") + '\n' + "\u041F\u0440\u043E\u0431\u043B\u0435\u043C\u044B, \u043A\u043E\u0442\u043E\u0440\u044B\u0435 \u0432\u044B \u0445\u043E\u0442\u0438\u0442\u0435 \u0440\u0435\u0448\u0438\u0442\u044C:" + (valueOf(leadNeed) || "\u041D\u0435 \u0437\u0430\u043F\u043E\u043B\u043D\u0435\u043D\u043E") + '\n';
+      mail.href = 'mailto:yulei010@163.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+    };
+    [select, leadName, leadCompany, leadContact, leadNeed].forEach(function (el) {
+      if (el) {
+        el.addEventListener('input', draft);
+        el.addEventListener('change', draft);
+      }
+    });
+    mail.addEventListener('click', function () {
+      track('contact_submit', {
+        scene: select.value
+      });
+    });
+    if (leadForm && leadSubmit) {
+      leadForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var name = valueOf(leadName),
+          company = valueOf(leadCompany),
+          contact = valueOf(leadContact),
+          need = valueOf(leadNeed);
+        var website = $('#website') ? valueOf($('#website')) : '';
+        setStatus('', '');
+        if (!name || !contact) {
+          setStatus("\u041F\u043E\u0436\u0430\u043B\u0443\u0439\u0441\u0442\u0430, \u0443\u043A\u0430\u0436\u0438\u0442\u0435 \u0441\u0432\u043E\u0435 \u0438\u043C\u044F \u0438 \u043C\u043E\u0431\u0438\u043B\u044C\u043D\u044B\u0439 \u0442\u0435\u043B\u0435\u0444\u043E\u043D \u0438\u043B\u0438 \u0430\u0434\u0440\u0435\u0441 \u044D\u043B\u0435\u043A\u0442\u0440\u043E\u043D\u043D\u043E\u0439 \u043F\u043E\u0447\u0442\u044B.", 'error');
+          (name ? leadContact : leadName).focus();
+          return;
+        }
+        if (website) {
+          return;
+        }
+        if (!window.fetch) {
+          setStatus("\u0422\u0435\u043A\u0443\u0449\u0438\u0439 \u0431\u0440\u0430\u0443\u0437\u0435\u0440 \u043D\u0435 \u043F\u043E\u0434\u0434\u0435\u0440\u0436\u0438\u0432\u0430\u0435\u0442 \u043E\u043D\u043B\u0430\u0439\u043D-\u043E\u0442\u043F\u0440\u0430\u0432\u043A\u0443, \u043D\u0430\u0436\u043C\u0438\u0442\u0435 \xAB\u041E\u0442\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u043F\u043E \u044D\u043B\u0435\u043A\u0442\u0440\u043E\u043D\u043D\u043E\u0439 \u043F\u043E\u0447\u0442\u0435\xBB.", 'error');
+          return;
+        }
+        var attr = window.OPENLBS_ATTR || {};
+        var payload = {
+          name: name,
+          company: company,
+          contact: contact,
+          scene: select.value,
+          need: need,
+          website: website,
+          page: location.pathname,
+          source: attr.source || '',
+          utm_source: attr.utm_source || '',
+          utm_medium: attr.utm_medium || '',
+          utm_campaign: attr.utm_campaign || '',
+          utm_term: attr.utm_term || '',
+          utm_content: attr.utm_content || '',
+          landing: attr.landing || '',
+          referrer: attr.referrer || '',
+          click_id: attr.gclid || attr.bd_vid || attr.msclkid || '',
+          session_id: window.OPENLBS_ANALYTICS && window.OPENLBS_ANALYTICS.sessionId && window.OPENLBS_ANALYTICS.sessionId() || ''
+        };
+        leadSubmit.disabled = true;
+        leadSubmit.textContent = "\u041E\u0442\u043F\u0440\u0430\u0432\u043A\u0430...";
+        fetch('/api/lead', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json'
+          },
+          body: JSON.stringify(payload)
+        }).then(function (resp) {
+          return resp.json().catch(function () {
+            return {};
+          }).then(function (data) {
+            if (!resp.ok || !data.ok) {
+              throw new Error(data.error || "\u041E\u0442\u043F\u0440\u0430\u0432\u043A\u0430 \u043D\u0435 \u0443\u0434\u0430\u043B\u0430\u0441\u044C");
+            }
+            return data;
+          });
+        }).then(function () {
+          setStatus("\u041F\u043E\u043B\u0443\u0447\u0435\u043D\u043E, \u043C\u044B \u0441\u0432\u044F\u0436\u0435\u043C\u0441\u044F \u0441 \u0432\u0430\u043C\u0438 \u043A\u0430\u043A \u043C\u043E\u0436\u043D\u043E \u0441\u043A\u043E\u0440\u0435\u0435.", 'success');
+          [leadName, leadCompany, leadContact, leadNeed].forEach(function (el) {
+            if (el) el.value = '';
+          });
+          draft();
+          track('lead_submit', {
+            scene: select.value
+          });
+        }).catch(function () {
+          setStatus("\u041D\u0435 \u0443\u0434\u0430\u043B\u043E\u0441\u044C \u043E\u0442\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u043E\u043D\u043B\u0430\u0439\u043D-\u0437\u0430\u044F\u0432\u043A\u0443. \u0412\u043C\u0435\u0441\u0442\u043E \u044D\u0442\u043E\u0433\u043E \u0438\u0441\u043F\u043E\u043B\u044C\u0437\u0443\u0439\u0442\u0435 \xAB\u041E\u0442\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u043F\u043E \u044D\u043B\u0435\u043A\u0442\u0440\u043E\u043D\u043D\u043E\u0439 \u043F\u043E\u0447\u0442\u0435\xBB \u0438\u043B\u0438 \u043F\u043E\u0437\u0432\u043E\u043D\u0438\u0442\u0435 \u043D\u0430\u043C.", 'error');
+        }).then(function () {
+          leadSubmit.disabled = false;
+          leadSubmit.textContent = "\u041E\u0442\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0437\u0430\u043F\u0440\u043E\u0441";
+        });
+      });
+    }
+    draft();
+  }
+})();</script>
+<script defer="" src="assets/attribution.js?v=1"></script>
+<script defer="" src="assets/analytics.js?v=1"></script>
+<script defer="" src="assets/kb.js?v=1"></script>
+<script defer="" src="assets/chat.js?v=1"></script>
+</body>
+</html>

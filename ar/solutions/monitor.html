@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar-SA">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="pc,mobile" name="applicable-device"/>
+<meta content="no-transform" http-equiv="Cache-Control"/>
+<meta content="no-siteapp" http-equiv="Cache-Control"/>
+<title>منصة GPS · منصة الفيديو · منصة تحديد المواقع · منصة المراقبة｜OpenLBS منصة المراقبة في الوقت الحقيقي</title>
+<meta content="منصة المراقبة OpenLBS في الوقت الحقيقي، وهو نظام يغطي منصة GPS، ومنصة الفيديو، ومنصة تحديد المواقع ومنصة المراقبة: تحديد المواقع GPS/Beidou، وفيديو السيارة، وتشغيل المسار، والتنبيه لأمر العمل، يدعم النشر الخاص." name="description"/>
+<link href="https://openlbs.zwlbs.com:8444/ar/solutions/monitor.html" rel="canonical"/>
+<meta content="منصة GPS، منصة الفيديو، منصة تحديد المواقع، منصة المراقبة، منصة المراقبة في الوقت الحقيقي، منصة مراقبة المركبات GPS، منصة مراقبة فيديو المركبات، منصة Beidou لتحديد المواقع، منصة مراقبة المركبات، OpenLBS" name="keywords"/>
+<meta content="منصة GPS · منصة الفيديو · منصة تحديد المواقع · منصة المراقبة｜OpenLBS منصة المراقبة في الوقت الحقيقي" property="og:title"/>
+<meta content="يغطي النظام منصة GPS ومنصة الفيديو ومنصة تحديد المواقع ومنصة المراقبة: تحديد المواقع والفيديو والمسار والإنذار والاتصال الداخلي وربط أوامر العمل، مما يدعم النشر الخاص." property="og:description"/>
+<style>
+:root{--blue:#1366ec;--blue-d:#0b57d0;--ink:#191c21;--muted:#5b6472;--line:#e7ebf1}
+*{box-sizing:border-box}
+html,body{margin:0;background:#fff;color:var(--ink);font:16px/1.75 -apple-system,"PingFang SC","Helvetica Neue",Arial,"Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,p{margin:0}
+.container{width:min(1120px,100% - 48px);margin:auto}
+.head{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.head-in{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.brand{display:inline-flex;align-items:center;gap:9px;font:700 21px/1 Arial,"PingFang SC",sans-serif;letter-spacing:-.02em}
+.brand small{font-size:12px;font-weight:400;color:var(--muted);border-left:1px solid #d9dee7;padding-left:9px;white-space:nowrap}
+.nav{display:flex;align-items:center;gap:20px;font-size:14px}
+.nav a:hover{color:var(--blue-d)}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--blue);color:#fff;border-radius:8px;min-height:44px;padding:0 20px;font-size:15px;font-weight:500;white-space:nowrap}
+.btn:hover{background:#0f5cd8;color:#fff}
+.btn-ghost{background:#fff;color:var(--ink);border:1px solid #dfe7f2}
+.btn-ghost:hover{background:#f7faff;color:var(--blue-d)}
+.hero{background:radial-gradient(760px 360px at 86% -10%,#e5f0ff 0%,rgba(229,240,255,0) 70%),linear-gradient(180deg,#f7faff 0%,#fff 76%);border-bottom:1px solid #eff3f8;padding:64px 0 56px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--blue-d);background:#eaf2ff;border:1px solid #d2e2ff;border-radius:999px;padding:5px 12px}
+.eyebrow:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--blue)}
+h1{font-size:clamp(34px,4.1vw,52px);line-height:1.18;font-weight:600;letter-spacing:-.03em;margin:20px 0 18px;max-width:900px}
+.lead{font-size:17px;line-height:1.8;color:var(--muted);max-width:760px;margin-bottom:24px}
+.audience{font-size:13px;color:var(--blue-d);background:#f1f6ff;border:1px solid #dce9fd;border-radius:8px;padding:10px 14px;display:inline-block;margin-bottom:24px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.section{padding:64px 0}
+.section.gray{background:#fafafa}
+h2{font-size:clamp(28px,3vw,38px);line-height:1.3;font-weight:600;letter-spacing:-.02em;margin-bottom:12px}
+.sub{font-size:16px;color:var(--muted);line-height:1.75;max-width:760px;margin-bottom:30px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{border:1px solid var(--line);border-radius:12px;padding:24px;background:#fff}
+.card h3{font-size:18px;line-height:1.45;margin-bottom:8px}
+.card p{font-size:14px;line-height:1.75;color:var(--muted)}
+.cap-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px 36px}
+.cap{border-top:2px solid #c5d9f6;padding:18px 0 4px}
+.cap h3{font-size:18px;line-height:1.45;margin-bottom:8px}
+.cap p{font-size:14px;line-height:1.75;color:var(--muted)}
+.band{background:linear-gradient(115deg,#0b2247 0%,#0d3a86 55%,#1259d4 100%);border-radius:16px;padding:36px 40px;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:32px}
+.band h2{font-size:clamp(24px,2.5vw,32px);color:#fff;margin-bottom:8px}
+.band p{font-size:15px;line-height:1.75;color:#d3e1f7;max-width:700px}
+.band .btn{background:#fff;color:var(--blue-d);flex:none}
+.band .btn:hover{background:#eef4ff;color:#083f9e}
+.foot{border-top:1px solid var(--line);padding:26px 0;background:#fff;color:#66707d;font-size:13px}
+.foot-in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.foot a{color:#5b6472}
+.foot a:hover{color:var(--blue-d)}
+@media(max-width:800px){.cards,.cap-grid{grid-template-columns:1fr}.nav{display:none}.hero{padding:40px 0}.section{padding:48px 0}.band{flex-direction:column;align-items:flex-start;padding:28px 24px}.container{width:min(1120px,100% - 32px)}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+
+
+.screens{background:radial-gradient(800px 380px at 86% 0%,#184ca8 0%,rgba(24,76,168,0) 68%),linear-gradient(150deg,#06152d 0%,#0b264d 58%,#0d356f 100%);color:#fff;padding:80px 0}
+.screen-kicker{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:600;letter-spacing:.08em;color:#9ec6ff}
+.screen-kicker:before{content:"";width:6px;height:6px;border-radius:50%;background:#6eb4ff}
+.screens h2{color:#fff;margin:12px 0}
+.screens-sub{color:#b9c8dd;font-size:16px;line-height:1.75;max-width:760px;margin-bottom:30px}
+.screen-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:20px;align-items:start}
+.screen-card{margin:0;border:1px solid rgba(255,255,255,.14);border-radius:14px;overflow:hidden;background:#0b1220;box-shadow:0 22px 50px rgba(0,0,0,.28)}
+.screen-card img{display:block;width:100%;height:auto}
+.screen-card figcaption{padding:14px 16px;font-size:13px;line-height:1.5;color:#b6c6dc;border-top:1px solid rgba(255,255,255,.08);background:rgba(3,10,22,.55)}
+.screens-cta{font-size:14px;margin-top:18px}
+.screens-cta a{color:#9dc5ff;text-decoration:underline}
+.screens-cta span{color:#567091;margin:0 8px}
+@media(max-width:800px){.screen-grid{grid-template-columns:1fr}}
+
+</style>
+<link href="../assets/chat.css?v=1" rel="stylesheet"/>
+<link href="../assets/i18n.css" rel="stylesheet"/><link href="https://openlbs.zwlbs.com:8444/solutions/monitor.html" hreflang="zh-CN" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/en/solutions/monitor.html" hreflang="en-US" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/es/solutions/monitor.html" hreflang="es-ES" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/hi/solutions/monitor.html" hreflang="hi-IN" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ar/solutions/monitor.html" hreflang="ar-SA" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/pt/solutions/monitor.html" hreflang="pt-BR" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ru/solutions/monitor.html" hreflang="ru-RU" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ja/solutions/monitor.html" hreflang="ja-JP" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/de/solutions/monitor.html" hreflang="de-DE" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/fr/solutions/monitor.html" hreflang="fr-FR" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/solutions/monitor.html" hreflang="x-default" rel="alternate"/><meta content="ar_SA" property="og:locale"/><script src="../../assets/static-mirror.js"></script></head>
+<body data-lang-layout="inner">
+<header class="head">
+<div class="container head-in">
+<a aria-label="الصفحة الرئيسية OpenLBS" class="brand" href="../index.html">
+<svg aria-hidden="true" height="32" viewbox="0 0 32 36" width="28"><path d="M16 35Q1 23 1 15a15 15 0 1 1 30 0Q31 23 16 35" fill="#1366ec"></path><circle cx="16" cy="15" fill="#fff" r="8"></circle><circle cx="16" cy="15" fill="#09b9be" r="4"></circle></svg>
+      OpenLBS <small>منصة قاعدة LBS/GPS/Beidou</small>
+</a>
+<nav aria-label="التنقل في الصفحة" class="nav">
+<a href="../index.html">رجوع</a>
+<a href="../index.html#demo-platform">العرض</a>
+<a class="btn" href="https://voice.zwlbs.com:8433/" rel="noopener noreferrer" target="_blank">دخول</a>
+</nav>
+<details class="lang-switch"><summary aria-label="Language: العربية"><span aria-hidden="true" class="lang-globe">🌐</span><span class="lang-code">AR</span></summary><ul class="lang-menu"><li><a href="../../solutions/monitor.html" hreflang="zh-CN" lang="zh-CN">简体中文</a></li><li><a href="../../en/solutions/monitor.html" hreflang="en-US" lang="en-US">English</a></li><li><a href="../../es/solutions/monitor.html" hreflang="es-ES" lang="es-ES">Español</a></li><li><a href="../../hi/solutions/monitor.html" hreflang="hi-IN" lang="hi-IN">हिन्दी</a></li><li><a aria-current="page" href="monitor.html" hreflang="ar-SA" lang="ar-SA">العربية</a></li><li><a href="../../pt/solutions/monitor.html" hreflang="pt-BR" lang="pt-BR">Português</a></li><li><a href="../../ru/solutions/monitor.html" hreflang="ru-RU" lang="ru-RU">Русский</a></li><li><a href="../../ja/solutions/monitor.html" hreflang="ja-JP" lang="ja-JP">日本語</a></li><li><a href="../../de/solutions/monitor.html" hreflang="de-DE" lang="de-DE">Deutsch</a></li><li><a href="../../fr/solutions/monitor.html" hreflang="fr-FR" lang="fr-FR">Français</a></li></ul></details></div>
+</header>
+<main>
+<section class="hero">
+<div class="container">
+<span class="eyebrow">منصة مراقبة في الوقت الحقيقي · قاعدة LBS/GPS/Beidou</span>
+<h1>نظام تحديد المواقع والفيديو وتحديد المواقع ومنصة المراقبة،<br/> نظام مراقبة في الوقت الحقيقي لرؤية كل شيء</h1>
+<p class="lead">يتم الاستيلاء على منصة GPS ومنصة الفيديو ومنصة تحديد المواقع ومنصة المراقبة التي غالبًا ما يبحث عنها العملاء من خلال نفس منصة المراقبة في الوقت الفعلي في OpenLBS: يتم تجميع موقع السيارة وتشغيل المسار والفيديو على متن السيارة ومعالجة الإنذارات وإرسال الاتصال الداخلي وأوامر العمل معًا، ويتم نشر البيانات في غرفة الخوادم وقاعدة البيانات الخاصة بها.</p>
+<p class="audience">مناسب لـ: الشركات المصنعة لمحطات GPS/Beidou · الشركات المصنعة للفيديو المثبت على المركبات · بائعي برامج منصة إدارة ومراقبة الأسطول · متخصصو تكامل الأنظمة · الخدمات اللوجستية والهندسة والتأجير وأساطيل المتنزهات</p>
+<div class="cta">
+<a class="btn" href="https://voice.zwlbs.com:8433/" rel="noopener noreferrer" target="_blank">دخول</a>
+<a class="btn btn-ghost" href="../index.html?scene=monitor#talk">خطة الاستشارة</a>
+</div>
+</div>
+</section>
+<section class="screens" id="interface">
+<div class="container">
+<span class="screen-kicker">واجهة وظيفية حقيقية</span>
+<h2>دعونا نلقي نظرة على الواجهة أولاً، ثم نتحدث عن المشروع</h2>
+<p class="screens-sub">لقطات حقيقية لبيئة العرض التوضيحي: شاشة مراقبة كبيرة للعمليات وقائمة انتظار معالجة الإنذارات. تمت إزالة حساسية بعض الشعارات التوضيحية، ويجب أن تخضع الواجهة الفعلية لمنصة العرض التوضيحي.</p>
+<div class="screen-grid">
+<figure class="screen-card"><img alt="تعرض شاشة مراقبة العمليات الكبيرة OpenLBS المعدل عبر الإنترنت والمسافة المقطوعة والإنذارات والاتجاهات" height="1000" loading="lazy" src="../images/screens/monitor-dashboard.webp" width="1600"/><figcaption>مراقبة العملية على شاشة كبيرة: السعر عبر الإنترنت، عدد الكيلومترات، الإنذارات والاتجاهات</figcaption></figure>
+<figure class="screen-card"><img alt="مركز إنذار OpenLBS، يعرض قائمة انتظار الإنذار وخريطة الموقع" height="1000" loading="lazy" src="../images/screens/alarm-center.webp" width="1600"/><figcaption>مركز الإنذار: قائمة انتظار الإنذار والموقع والحد الزمني للتخلص</figcaption></figure>
+</div>
+<p class="screens-cta"><a href="https://voice.zwlbs.com:8433/" rel="noopener noreferrer" target="_blank">قم بتسجيل الدخول مباشرة إلى المنصة لعرض الواجهة الكاملة↗</a></p>
+</div>
+</section>
+<section class="section">
+<div class="container">
+<h2>نظام يغطي منصات تحديد المواقع والفيديو وتحديد المواقع والمراقبة</h2>
+<p class="sub">إن منصة GPS ومنصة الفيديو ومنصة تحديد المواقع ومنصة المراقبة التي يبحث عنها العملاء غالبًا هي نفس نظام المراقبة في الوقت الفعلي في OpenLBS، بدلاً من أربع واجهات خلفية مستقلة.</p>
+<div class="cards">
+<article class="card"><h3>منصة جي بي اس</h3><p>الموقع في الوقت الفعلي، ووقت المكوث، وفقدان حكم الاتصال، وتشغيل المسار والمقارنة المتراكبة بين 3 مسارات للمركبة؛ يمكن لمنفذ واحد الوصول إلى 318 بروتوكولًا.</p></article>
+<article class="card"><h3>منصة الفيديو</h3><p>فيديو JT/T 1078 داخل السيارة وقنوات فيديو مزدوجة قياسية وطنية GB/T 28181؛ يتم فحص الفيديو داخل السيارة يوميًا، وتكون أول عملية إحماء للإطار في غضون ثانية واحدة.</p></article>
+<article class="card"><h3>منصة تحديد المواقع</h3><p>تحديد المواقع Beidou/GPS، وشجرة الأسطول، والسياج الإلكتروني، وبلاط خرائط الإنترانت؛ يمكن أيضًا استخدام شبكات الإنترانت المعزولة فعليًا.</p></article>
+<article class="card"><h3>منصة المراقبة</h3><p>يمكن عرض تحديد المواقع والفيديو والمسار والإنذار وأوامر العمل في مجموعة واحدة؛ يمكن تشغيل وإيقاف الإنذارات واحدًا تلو الآخر، ويمكن نقل الاستثناءات إلى أوامر العمل بنقرة واحدة.</p></article>
+<article class="card"><h3>الوصول إلى البروتوكول</h3><p>يمكن الوصول إلى بروتوكولات 318 من خلال منفذ واحد؛ ترفض المحطة التسجيل التلقائي بشكل افتراضي، مما يقلل من إشغال الأجهزة غير المألوفة.</p></article>
+<article class="card"><h3>النشر الخاص</h3><p>البيانات موجودة في غرفة الخوادم الخاصة بها وقاعدة البيانات الخاصة بها؛ وهو يدعم مربعات خريطة أساس الإنترانت والأذونات والتدقيق وتتبعات التشغيل.</p></article>
+</div>
+</div>
+</section>
+<section class="section gray">
+<div class="container">
+<h2>في قاعدة OpenLBS، يمكن إعادة استخدام القدرات</h2>
+<p class="sub">نظام تحديد المواقع والفيديو وتحديد المواقع والمراقبة ليست أربع مجموعات منفصلة من المنتجات، ولكنها قدرات على نفس القاعدة؛ يمكن لشركات التكامل ومصنعي المحطات الطرفية وبائعي برامج الصناعة تقديمها وفقًا لمجموعات المشروع.</p>
+<div class="cap-grid">
+<article class="cap"><h3>تحديد المواقع والمسار في الوقت الحقيقي</h3><p>ثلاثة مستويات لفصل الألوان: متصل بالإنترنت وغير متصل وغير محدد الموقع؛ يتم وضع علامة على 5 أنواع من تشوهات المسار تلقائيًا، ويتم دمج التشوهات والإنذارات والأسوار في قائمة واحدة، ويمكن تركيب ومقارنة مسارات 3 مركبات.</p></article>
+<article class="cap"><h3>فيديو سيارة</h3><p>فيديو JT/T 1078 داخل السيارة وقنوات فيديو مزدوجة قياسية وطنية GB/T 28181؛ تبديل التروس تلقائيًا، ويتم فحص تسجيل الفيديو داخل السيارة يوميًا، ولا يتوسع عرض النطاق الترددي وتكاليف التخزين مع عدد الكاميرات.</p></article>
+<article class="cap"><h3>إنذار وسياج إلكتروني</h3><p>يغطي الإنذار JT/T 808، JT/T 1078 ومعيار Su، ولا يتم تفويت أي شخص؛ يمكن تشغيله وإيقافه واحدًا تلو الآخر، ويمكن نقل أمر العمل بنقرة واحدة، ويتم ربط السياج والمسار.</p></article>
+<article class="cap"><h3>إرسال الاتصال الداخلي</h3><p>استبدال أجهزة الاتصال اللاسلكي الموجودة بملف للوصول إليه؛ الإدراج القسري، والمراقبة، وإدارة الصوت، والتتابع المشفر، والتعرف على بصمة الصوت، وتقليل ضوضاء الذكاء الاصطناعي، وتسجيل الآثار.</p></article>
+<article class="cap"><h3>أوامر العمل والأعمال</h3><p>تصور عملية أمر العمل بأكملها، وإرسال الطلب الذكي باستخدام الذكاء الاصطناعي، والحساب التلقائي لاتفاقية مستوى الخدمة؛ العملاء والعقود والمخزون وقطع الغيار والفواتير كلها في نظام واحد.</p></article>
+<article class="cap"><h3>سبع محطات والإنترانت</h3><p>سبع محطات بما في ذلك تطبيق المراقبة، والاتصال الداخلي PTT، ووحدة التحكم في الإرسال، وتطبيق المهندس، ومحطة المسؤول؛ دعم العزلة المادية على شبكة الإنترانت وبلاط الخرائط المحلية.</p></article>
+</div>
+</div>
+</section>
+<section class="section">
+<div class="container">
+<div class="band">
+<div>
+<h2>قم أولاً بإحضار أسطول أو مشروع محطة للتحقق</h2>
+<p>استخدم قائمة نقاط النهاية وقنوات الفيديو وعمليات الأعمال الخاصة بك للتحقق من البروتوكولات وطرق النشر ومسارات العرض التوضيحي أولاً؛ ثم قم بالتوسيع إلى مجالات الأعمال الأخرى أو التعاون مع OEM/رمز المصدر إذا لزم الأمر.</p>
+</div>
+<a class="btn" href="../index.html?scene=monitor#talk">استشارة حلول المراقبة في الوقت الحقيقي</a>
+</div>
+</div>
+</section>
+</main>
+<footer class="foot">
+<div class="container foot-in">
+<span>© 2026 OpenLBS LBS/GPS/Beidou Base Platform · تخضع القدرات المحددة ونطاق دعم الإصدار لتقييم المشروع.</span>
+<span><a href="../index.html">رجوع</a> · <a href="../insights/index.html">الرؤى</a> · <a href="tel:4001515400">400-1515-400</a> · <a href="mailto:yulei010@163.com">yulei010@163.com</a></span>
+</div>
+</footer>
+<script>
+(function(){
+  function track(name, extra){
+    try { if (window.OPENLBS_ANALYTICS && window.OPENLBS_ANALYTICS.track) window.OPENLBS_ANALYTICS.track(name, extra); } catch (e) {}
+    try{
+      var u = '/track?event=' + encodeURIComponent(name) + '&path=' + encodeURIComponent(location.pathname);
+      if(extra){ Object.keys(extra).forEach(function(k){ u += '&' + encodeURIComponent(k) + '=' + encodeURIComponent(String(extra[k])); }); }
+      if(navigator.sendBeacon){ navigator.sendBeacon(u, ''); } else { var img = new Image(); img.src = u; }
+    }catch(e){}
+  }
+  document.addEventListener('click', function(e){
+    var t = e.target, a = null;
+    while(t && t !== document){ if(t.tagName === 'A'){ a = t; break; } t = t.parentNode; }
+    if(!a) return;
+    var href = a.getAttribute('href') || '';
+    if(href.indexOf('voice.zwlbs.com') >= 0 || href.indexOf('#demo-platform') >= 0){ track('demo_click', {page: location.pathname}); }
+    else if(href.indexOf('#talk') >= 0){ track('contact_click', {page: location.pathname, scene: 'monitor'}); }
+  });
+})();
+</script>
+<script defer="" src="../assets/attribution.js?v=1"></script>
+<script defer="" src="../assets/analytics.js?v=1"></script>
+<script defer="" src="../assets/kb.js?v=1"></script>
+<script defer="" src="../assets/chat.js?v=1"></script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar-SA">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>ما هي قاعدة LBS وقاعدة GPS ومنصة قاعدة Beidou؟｜OpenLBS</title>
+<meta content="اشرح ما هي قاعدة LBS وقاعدة GPS ومنصة Beidou الأساسية، والعلاقة بين القاعدة ومنصة GPS ومنصة تحديد المواقع ومنصة المراقبة ومنصة المركبات الرسمية ومنصة الاتصال الداخلي، وما هي القدرات التي تتطلب تعاون الأجهزة أو تطبيقات الصناعة أو شركاء الإرسال الصوتي." name="description"/>
+<meta content="قاعدة LBS، قاعدة GPS، قاعدة Beidou، منصة LBS، منصة GPS، منصة Beidou، منصة تحديد المواقع، منصة المراقبة، منصة قاعدة إنترنت المركبات، OpenLBS" name="keywords"/>
+<link href="https://openlbs.zwlbs.com:8444/ar/insights/what-is-lbs-gps-beidou-base-platform.html" rel="canonical"/>
+<meta content="pc,mobile" name="applicable-device"/>
+<meta content="no-transform" http-equiv="Cache-Control"/>
+<meta content="no-siteapp" http-equiv="Cache-Control"/>
+<meta content="article" property="og:type"/>
+<meta content="ما هي قاعدة LBS وقاعدة GPS ومنصة قاعدة Beidou؟ شرح قاعدة OpenLBS｜OpenLBS" property="og:title"/>
+<meta content="اشرح ما هي قاعدة LBS وقاعدة GPS ومنصة Beidou الأساسية، والعلاقة بين القاعدة ومنصة GPS ومنصة تحديد المواقع ومنصة المراقبة ومنصة المركبات الرسمية ومنصة الاتصال الداخلي، وما هي القدرات التي تتطلب تعاون الأجهزة أو تطبيقات الصناعة أو شركاء الإرسال الصوتي." property="og:description"/>
+<meta content="https://openlbs.zwlbs.com:8444/insights/what-is-lbs-gps-beidou-base-platform.html" property="og:url"/>
+<link href="insights.css" rel="stylesheet"/>
+<link href="../assets/chat.css?v=1" rel="stylesheet"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "ما هي قاعدة LBS وقاعدة GPS ومنصة قاعدة Beidou؟", "description": "اشرح ما هي قاعدة LBS وقاعدة GPS ومنصة Beidou الأساسية، والعلاقة بين القاعدة ومنصة GPS ومنصة تحديد المواقع ومنصة المراقبة ومنصة المركبات الرسمية ومنصة الاتصال الداخلي، وما هي القدرات التي تتطلب تعاون الأجهزة أو تطبيقات الصناعة أو شركاء الإرسال الصوتي.", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "inLanguage": "ar-SA", "author": {"@type": "Organization", "name": "OpenLBS"}, "publisher": {"@type": "Organization", "name": "OpenLBS", "url": "https://openlbs.zwlbs.com:8444/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://openlbs.zwlbs.com:8444/insights/what-is-lbs-gps-beidou-base-platform.html"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الموقع الرسمي OpenLBS", "item": "https://openlbs.zwlbs.com:8444/"}, {"@type": "ListItem", "position": 2, "name": "الرؤى", "item": "https://openlbs.zwlbs.com:8444/insights/index.html"}, {"@type": "ListItem", "position": 3, "name": "ما هي منصة LBS/GPS/Beidou الأساسية", "item": "https://openlbs.zwlbs.com:8444/insights/what-is-lbs-gps-beidou-base-platform.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ما الفرق بين قاعدة LBS ومنصة GPS؟", "acceptedAnswer": {"@type": "Answer", "text": "تشير منصة GPS عادةً إلى مجموعة من تطبيقات مراقبة تحديد المواقع للمركبات أو المعدات؛ القاعدة عبارة عن طبقة قدرة عامة يمكن إعادة استخدامها من خلال مشاريع متعددة، وتغطي الوصول إلى المحطة الطرفية والبروتوكولات وتحديد المواقع والفيديو والاتصال الداخلي وأجهزة الإنذار وأوامر العمل والأذونات والنشر. يمكن استخدام قاعدة OpenLBS كأساس مشترك لتطبيقات مختلفة مثل منصة GPS، ومنصة المراقبة، ومنصة المركبات الرسمية، ومنصة الاتصال الداخلي."}}, {"@type": "Question", "name": "كم عدد الأنظمة الموجودة في قاعدة LBS وقاعدة GPS وقاعدة Beidou؟", "acceptedAnswer": {"@type": "Answer", "text": "OpenLBS هي قاعدة موحدة. تؤكد LBS وGPS وBeidou في الاسم على التوالي على وجهات نظر/مصادر بيانات مختلفة مثل خدمات الموقع وتحديد المواقع عبر الأقمار الصناعية وأنظمة Beidou. يعتمد نطاق الدعم المحدد على الطراز الطرفي والبروتوكول ووضع تحديد المواقع. لا يمكنك الحكم على أن مشروعًا معينًا سيتم تلبيته بناءً على الاسم وحده."}}, {"@type": "Question", "name": "هل يمكن توصيله بمحطة GPS أو جهاز اتصال لاسلكي موجود؟", "acceptedAnswer": {"@type": "Answer", "text": "ينص الموقع الرسمي علنًا على أنه يدعم الوصول متعدد البروتوكولات، JT/T 808/1078، Su Standard، GB/T 28181، بالإضافة إلى الوصول إلى جهاز الاتصال اللاسلكي الحالي، والإدخال القسري، والمراقبة، والتسجيل، وما إلى ذلك؛ لا تزال المشاريع الفعلية بحاجة إلى التحقق من التوافق بناءً على النماذج الطرفية وإصدارات البروتوكول."}}, {"@type": "Question", "name": "هل يمكن نشر القاعدة بشكل خاص؟", "acceptedAnswer": {"@type": "Answer", "text": "ينص الموقع الرسمي علنًا على أنه يدعم النشر الخاص، وغرف الكمبيوتر وقواعد البيانات المملوكة ذاتيًا، والشبكات الداخلية المعزولة ماديًا، وبلاطات الخرائط المحلية، والتبديل متعدد المصادر Amap/OSM."}}, {"@type": "Question", "name": "هل يمكن استخدام القاعدة مباشرة للموافقة الرسمية على السيارة أو تطبيق WeChat الصغير أو السلامة النشطة؟", "acceptedAnswer": {"@type": "Answer", "text": "تنتمي هذه إلى تطبيقات الصناعة ذات المستوى الأعلى أو قدرات الخوارزمية الاحترافية. لم يلتزم الموقع الرسمي علنًا بعد بإمكانيات المنتج الكاملة للموافقة/الإرسال/الطلب الرسمي للمركبة، وتطبيقات WeChat، وخوارزميات السلامة النشطة؛ تتطلب احتياجات نوع المشروع تخصيص تطبيق الطبقة العليا أو التعاون مع الشركاء المقابلين، ولا يمكن الوعد بها بشكل مباشر بناءً على القدرات الأساسية وحدها."}}]}]}</script>
+<link href="../assets/i18n.css" rel="stylesheet"/><link href="https://openlbs.zwlbs.com:8444/insights/what-is-lbs-gps-beidou-base-platform.html" hreflang="zh-CN" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/en/insights/what-is-lbs-gps-beidou-base-platform.html" hreflang="en-US" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/es/insights/what-is-lbs-gps-beidou-base-platform.html" hreflang="es-ES" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/hi/insights/what-is-lbs-gps-beidou-base-platform.html" hreflang="hi-IN" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ar/insights/what-is-lbs-gps-beidou-base-platform.html" hreflang="ar-SA" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/pt/insights/what-is-lbs-gps-beidou-base-platform.html" hreflang="pt-BR" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ru/insights/what-is-lbs-gps-beidou-base-platform.html" hreflang="ru-RU" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ja/insights/what-is-lbs-gps-beidou-base-platform.html" hreflang="ja-JP" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/de/insights/what-is-lbs-gps-beidou-base-platform.html" hreflang="de-DE" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/fr/insights/what-is-lbs-gps-beidou-base-platform.html" hreflang="fr-FR" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/insights/what-is-lbs-gps-beidou-base-platform.html" hreflang="x-default" rel="alternate"/><meta content="ar_SA" property="og:locale"/><script src="../../assets/static-mirror.js"></script></head>
+<body data-analytics-clicks="1" data-lang-layout="inner">
+<header class="head">
+<div class="container head-in">
+<a aria-label="الصفحة الرئيسية OpenLBS" class="brand" href="../index.html">
+<svg aria-hidden="true" height="32" viewbox="0 0 32 36" width="28"><path d="M16 35Q1 23 1 15a15 15 0 1 1 30 0Q31 23 16 35" fill="#1366ec"></path><circle cx="16" cy="15" fill="#fff" r="8"></circle><circle cx="16" cy="15" fill="#09b9be" r="4"></circle></svg>
+      OpenLBS <small>منصة قاعدة LBS/GPS/Beidou</small>
+</a>
+<nav aria-label="التنقل في الصفحة" class="nav">
+<a href="../index.html">رجوع</a><a href="index.html">الرؤى</a><a class="btn" href="https://voice.zwlbs.com:8433/" rel="noopener noreferrer" target="_blank">دخول</a>
+</nav>
+<details class="lang-switch"><summary aria-label="Language: العربية"><span aria-hidden="true" class="lang-globe">🌐</span><span class="lang-code">AR</span></summary><ul class="lang-menu"><li><a href="../../insights/what-is-lbs-gps-beidou-base-platform.html" hreflang="zh-CN" lang="zh-CN">简体中文</a></li><li><a href="../../en/insights/what-is-lbs-gps-beidou-base-platform.html" hreflang="en-US" lang="en-US">English</a></li><li><a href="../../es/insights/what-is-lbs-gps-beidou-base-platform.html" hreflang="es-ES" lang="es-ES">Español</a></li><li><a href="../../hi/insights/what-is-lbs-gps-beidou-base-platform.html" hreflang="hi-IN" lang="hi-IN">हिन्दी</a></li><li><a aria-current="page" href="what-is-lbs-gps-beidou-base-platform.html" hreflang="ar-SA" lang="ar-SA">العربية</a></li><li><a href="../../pt/insights/what-is-lbs-gps-beidou-base-platform.html" hreflang="pt-BR" lang="pt-BR">Português</a></li><li><a href="../../ru/insights/what-is-lbs-gps-beidou-base-platform.html" hreflang="ru-RU" lang="ru-RU">Русский</a></li><li><a href="../../ja/insights/what-is-lbs-gps-beidou-base-platform.html" hreflang="ja-JP" lang="ja-JP">日本語</a></li><li><a href="../../de/insights/what-is-lbs-gps-beidou-base-platform.html" hreflang="de-DE" lang="de-DE">Deutsch</a></li><li><a href="../../fr/insights/what-is-lbs-gps-beidou-base-platform.html" hreflang="fr-FR" lang="fr-FR">Français</a></li></ul></details></div>
+</header>
+<main>
+<section class="hero">
+<div class="container">
+<span class="eyebrow">الوعي بالمنتج · قاعدة LBS / GPS / Beidou</span>
+<h1>قاعدة LBS، قاعدة GPS، قاعدة Beidou: ما هي "القاعدة" بالضبط؟</h1>
+<div class="meta"><span>OpenLBS مراقبة الطلب</span><span>2026-12-23</span><span>تنظيم المعلومات العامة</span></div>
+<p class="lead">يفهم العديد من الأشخاص "منصة GPS" على أنها خريطة من صفحة واحدة؛ ولكن بالنسبة لمصنعي المحطات الطرفية والمتكاملين وبائعي برامج الصناعة، فإن ما يجب حله حقًا هو: كيفية توصيل نفس النظام بمحطات طرفية مختلفة، وبروتوكولات مختلفة، وأوامر فيديو/اتصال داخلي/إنذار/عمل، وإعادة استخدامه في مشاريع متعددة. هذه هي "القاعدة".</p>
+</div>
+</section>
+<article class="article"><div class="container">
+<p>"LBS base" و"GPS base" و"Beidou base" ليست ثلاثة أسماء منتجات غير مرتبطة. وهي تصف نفس طبقة القدرة العامة: دعم التطبيقات مثل منصة نظام تحديد المواقع العالمي (GPS)، ومنصة تحديد المواقع، ومنصة المراقبة، ومنصة السيارات الرسمية، ومنصة الاتصال الداخلي لأعلى، والوصول إلى المحطات الطرفية والبروتوكولات ومصادر البيانات المختلفة من الأسفل.</p>
+<div class="note">تستخدم هذه المقالة فقط البيانات العامة لموقع OpenLBS الرسمي ومتطلبات المشتريات العامة للتوضيح؛ لا يزال يتعين التحقق من إمكانية تلبية المشروع المحدد وفقًا لشروط المحطة والاتفاقية والنشر والخريطة والواجهة والقبول.</div>
+<h2>1. القاعدة مقابل المنصة مقابل تطبيق الصناعة</h2>
+<p>غالبًا ما يشير العملاء إلى "منصة GPS" و"منصة الفيديو" و"منصة تحديد المواقع" و"منصة المراقبة". يشير البعض إلى تطبيق مراقبة محدد، والبعض الآخر يشير إلى نظام صناعي كامل. القاعدة عبارة عن طبقة واحدة أدناه:</p>
+<ul>
+<li><strong>طبقة الوصول:</strong> محطات مختلفة، وبروتوكولات، وبطاقات إنترنت الأشياء، وقنوات الفيديو، وأجهزة الاتصال اللاسلكي؛</li>
+<li><strong>طبقة البيانات:</strong> الموقع، والمسار، والفيديو، والاتصال الداخلي، والإنذار، وأجهزة الاستشعار، وأمر العمل وغيرها من البيانات؛</li>
+<li><strong>طبقة القدرة:</strong> المراقبة في الوقت الحقيقي، وتشغيل المسار، والسياج الإلكتروني، والتعامل مع الإنذارات، والجدولة، والتسجيل، والأذونات، والتدقيق؛</li>
+<li><strong>طبقة الأعمال:</strong> أوامر العمل والعملاء وقطع الغيار والمخزون وبطاقات SIM والعقود والفواتير؛</li>
+<li><strong>طبقة النشر:</strong> الخصخصة، الإنترانت، الخريطة المحلية، المسؤول/التأجير/القناة ونماذج النشر الأخرى.</li>
+</ul>
+<p>عادةً ما يتم بناء تطبيقات الصناعة، مثل الموافقة الرسمية على طلبات المركبات، وإدارة سلامة الرافعة الشوكية، ومحطات الإرسال الصناعية، على القاعدة؛ القاعدة مسؤولة عن إعادة الاستخدام، والتطبيقات الصناعية مسؤولة عن تلبية عمليات محددة.</p>
+<h2>2. الفرق بين الأسماء الثلاثة LBS وGPS وBeidou</h2>
+<p>تركز <strong>LBS</strong> على خدمات الموقع، بما في ذلك مجموعة متنوعة من تقنيات تحديد المواقع/المساعدة في تحديد المواقع؛ يشير نظام تحديد المواقع العالمي <strong>(GPS)</strong> إلى النظام العالمي لتحديد المواقع عبر الأقمار الصناعية؛ يشير <strong>Beidou</strong> إلى نظام Beidou للملاحة عبر الأقمار الصناعية. بالنسبة للمشترين، يجب رؤية ثلاثة أشياء وراء الاسم: ما هو وضع تحديد المواقع الذي تدعمه المحطة، وما هي البروتوكولات التي يمكن أن تقبلها المنصة، وما إذا كان المشروع يتطلب بيدو أو دقة عالية.</p>
+<p>يستخدم OpenLBS قاعدة واحدة لتغطية أنواع متعددة من سيناريوهات تحديد الموقع/الموقع، لذلك يستخدم المصطلح "قاعدة LBS، قاعدة GPS، منصة قاعدة Beidou" خارجيًا؛ ومع ذلك، ما إذا كان مشروع واحد يدعم Beidou فرديًا أو وضعًا فرديًا أو وضعًا مزدوجًا أو RTK أو مساعدة المحطة الأساسية أو تحديد المواقع التفاضلي يجب تأكيده من خلال شروط المحطة والمشروع.</p>
+<h2>3. ما الذي تحمله عادة مجموعة القاعدة؟</h2>
+<ul>
+<li>يمكن لمنفذ واحد الوصول إلى 318 بروتوكولًا؛ JT/T 808، JT/T 1078، سو قياسي، GB/T 28181؛</li>
+<li>الموقع في الوقت الحقيقي، تشغيل المسار، السياج الإلكتروني، التعامل مع الإنذارات، يمكن نقل الإنذارات إلى أوامر العمل؛</li>
+<li>فيديو مثبت على السيارة / فيديو قياسي وطني، اتصال داخلي للشبكة العامة، اتصال داخلي للمخزون، وحدة إرسال، الإدراج القسري / المراقبة / حق الصوت / التسجيل؛</li>
+<li>أوامر العمل والعملاء وقطع الغيار والمخزون وبطاقات SIM والعقود والفواتير، 16 مجال عمل؛</li>
+<li>النشر الخاص، وشبكة إنترانت معزولة فعليًا، وبلاطات الخرائط المحلية، والتبديل متعدد المصادر Amap/OSM؛</li>
+<li>11 دورًا، و149 نقطة سلطة، وآثار العمليات؛ مدخل من سبعة محطات</li>
+<li>قدرات تطبيق الذكاء الاصطناعي مثل إنشاء الطلب/إرسال الطلب/التشخيص/قاعدة المعرفة.</li>
+</ul>
+<h2>4. من هو المناسب لاستخدام القاعدة؟</h2>
+<p>يمكن <strong>لمصنعي الأجهزة الطرفية</strong> توصيل الأجهزة الموجودة بالقاعدة واستكمال برنامج النظام الأساسي؛ يمكن <strong>لمتكاملي الأنظمة</strong> إعادة استخدام الوصول وتحديد المواقع والفيديو والاتصال الداخلي وأوامر العمل في مشاريع العملاء المختلفة، مع التركيز على عمليات الصناعة؛ يمكن <strong>لبائعي برامج الصناعة</strong> تطوير مركباتهم الرسمية والرافعات الشوكية وإدارة الطاقة والتطبيقات الأخرى على القاعدة؛ يمكن <strong>للقنوات الإقليمية</strong> إعادة استخدام نفس مجموعة القواعد لخدمة عملاء متعددين.</p>
+<p>إذا اشترى العميل فقط مجموعة من أجهزة مراقبة GPS أحادية النقطة، فقد لا تكون هناك حاجة إلى "قاعدة"؛ إذا كان لدى العميل مشاريع متعددة، ونماذج طرفية متعددة، والفيديو/الاتصال الداخلي/أوامر العمل/الفوترة/متطلبات التفويض، فيمكن للقاعدة تقليل ازدواجية البناء.</p>
+<h2>5. ما لا يمكن للقاعدة أن تحل محله</h2>
+<p>القاعدة هي طبقة القدرة البرمجية، وهذا لا يعني التسليم الكامل. الأجهزة الطرفية، وبطاقات إنترنت الأشياء، والمحطات الأساسية التفاضلية، وخوارزميات الأمان النشطة، ومضيف إرسال الهاتف التقليدي/الكابل البصري/WebRTC/النسخ الاحتياطي السريع، وتطبيق WeChat الصغير وتدفق موافقة المركبات الرسمية عادةً ما تتطلب الشركات المصنعة للمحطات الطرفية، أو الشركات المصنعة للخوارزمية، أو الشركات المصنعة للاتصالات الصوتية أو شركاء تطبيقات الصناعة. من المهم أن يتم توضيح هذه الحدود مسبقًا بدلاً من اكتشاف الثغرات عند تقديم العطاءات فقط.</p>
+<h2>6. كيفية الحكم على ما إذا كانت القاعدة تلبي المشروع</h2>
+<p>يوصى بالتحقق وفقًا لستة عناصر: ① قائمة توافق البروتوكول والمحطة الطرفية؛ ② وضع تحديد المواقع/الدقة/الإرسال والترقية التكميليين؛ ③ ما إذا كان الفيديو/الاتصال الداخلي/التنبيه/أمر العمل عبارة عن حلقة مغلقة؛ ④ الخصخصة وخريطة الإنترانت والأذونات والتدقيق؛ ⑤ واجهة برمجة التطبيقات الخارجية/الوصول إلى النظام الأساسي الحالي؛ ⑥ الأجهزة وتطبيقات الصناعة والتركيب والتشغيل والصيانة الشركاء. يجب أن يكون لكل منها اختبار أو وثائق أو أدلة المشروع، وليس فقط اسم المنتج.</p>
+<div class="sources"><b>الصفحة العامة للموقع الرسمي OpenLBS</b><br/>
+<a href="../index.html">الصفحة الرئيسية للموقع الرسمي (بروتوكول 318، JT/T 808/1078، سبع محطات، الأذونات، وما إلى ذلك)</a> · <a href="../solutions/monitor.html">المراقبة</a> · <a href="../solutions/ptt.html">منصة إرسال الاتصال الداخلي</a> · <a href="../solutions/partner.html">تعاون شركاء القناة</a></div>
+<h2>التعليمات</h2>
+<h3>هل برنامج LBS الأساسي أو الأجهزة؟</h3>
+<p>القاعدة هي قدرة منصة البرمجيات. المحطات الطرفية والمحطات الأساسية والكاميرات وأجهزة الاتصال اللاسلكي والخوادم والشبكات عبارة عن أجهزة/بنية تحتية ويجب تهيئتها وفقًا للمشروع.</p>
+<h3>ما الفرق بين قاعدة LBS ومنصة GPS؟</h3>
+<p>عادةً ما تكون منصة GPS عبارة عن مجموعة من التطبيقات المحددة؛ القاعدة عبارة عن طبقة قدرة يمكن إعادة استخدامها من خلال تطبيقات تحديد المواقع/المراقبة/الصناعة المتعددة. يمكن أن تدعم القاعدة منصة GPS، بالإضافة إلى المركبات الرسمية وأجهزة الاتصال الداخلي والرافعات الشوكية وغيرها من التطبيقات.</p>
+<h3>هل قاعدة GPS وقاعدة Beidou نظامان؟</h3>
+<p>يستخدم OpenLBS قاعدة لتغطية السيناريوهات المتعلقة بالموقع؛ GPS/Beidou هو تقنية تحديد المواقع ومنظور مصدر البيانات. عندما يتطلب المشروع بيدو فرديًا أو وضعًا مزدوجًا أو دقة عالية، فيجب تأكيده وفقًا للمحطة والبروتوكول.</p>
+<h3>هل يمكن توصيله بمحطة GPS أو جهاز اتصال لاسلكي موجود؟</h3>
+<p>يكشف الموقع الرسمي عن إمكانية الوصول إلى البروتوكولات المتعددة، JT/T 808/1078، ومعيار Su، وGB/T 28181 وأجهزة الاتصال اللاسلكي الموجودة؛ لا يزال يتعين إجراء التحقق من التوافق الفعلي وفقًا للنموذج المحدد وإصدار البروتوكول.</p>
+<h3>هل يمكنني الحصول على موافقة رسمية على السيارة أو تطبيق WeChat الصغير مباشرة؟</h3>
+<p>القاعدة مسؤولة عن المركبات/تحديد المواقع/المسارات/الإنذارات/أوامر العمل/الأذونات، وما إلى ذلك. تعد الموافقة وإرسال المركبات والأوامر والبرامج الصغيرة من العمليات ذات المستوى الأعلى. لم يلتزم الموقع الرسمي علنًا بقدرات المنتج الكاملة ويتطلب تطبيقات صناعية أو تخصيص المشروع.</p>
+</div></article>
+<section class="section"><div class="container"><div class="band">
+<div><h2>تحقق من حدود المحطة الطرفية والمشروع أولاً</h2><p>من خلال جمع قائمة المحطات الطرفية والاتفاقيات والخرائط/عمليات النشر والمتطلبات المقدمة، يمكننا معًا تحديد القدرات التي يتم تنفيذها بشكل مباشر وتلك التي تتطلب شركاء.</p></div>
+<a class="btn" href="../index.html?scene=monitor#talk">خطة الاستشارة</a>
+</div></div></section>
+</main>
+<footer class="foot"><div class="container foot-in"><span>© 2026 OpenLBS LBS/GPS/Beidou Base Platform · هذه الصفحة عبارة عن مجموعة من شروحات المنتج والمعلومات العامة. تخضع التفاصيل لتأكيد المنتج والاتفاق بين الطرفين.</span><span><a href="../index.html">رجوع</a> · <a href="tel:4001515400">400-1515-400</a> · <a href="mailto:yulei010@163.com">yulei010@163.com</a></span></div></footer>
+<script defer="" src="../assets/attribution.js?v=1"></script>
+<script defer="" src="../assets/analytics.js?v=1"></script><script defer="" src="../assets/kb.js?v=1"></script><script defer="" src="../assets/chat.js?v=1"></script>
+</body>
+</html>

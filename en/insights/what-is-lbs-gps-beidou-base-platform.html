@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en-US">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>What are LBS base, GPS base and Beidou base platform?｜OpenLBS</title>
+<meta content="Explain what the LBS base, GPS base, and Beidou base platform are, the relationship between the base and the GPS platform, positioning platform, monitoring platform, official vehicle platform, and intercom platform, and which capabilities require the cooperation of hardware, industry applications, or voice dispatch partners." name="description"/>
+<meta content="LBS base, GPS base, Beidou base, LBS platform, GPS platform, Beidou platform, positioning platform, monitoring platform, Internet of Vehicles base platform, OpenLBS" name="keywords"/>
+<link href="https://openlbs.zwlbs.com:8444/en/insights/what-is-lbs-gps-beidou-base-platform.html" rel="canonical"/>
+<meta content="pc,mobile" name="applicable-device"/>
+<meta content="no-transform" http-equiv="Cache-Control"/>
+<meta content="no-siteapp" http-equiv="Cache-Control"/>
+<meta content="article" property="og:type"/>
+<meta content="What are LBS base, GPS base and Beidou base platform? OpenLBS base explanation｜OpenLBS" property="og:title"/>
+<meta content="Explain what the LBS base, GPS base, and Beidou base platform are, the relationship between the base and the GPS platform, positioning platform, monitoring platform, official vehicle platform, and intercom platform, and which capabilities require the cooperation of hardware, industry applications, or voice dispatch partners." property="og:description"/>
+<meta content="https://openlbs.zwlbs.com:8444/insights/what-is-lbs-gps-beidou-base-platform.html" property="og:url"/>
+<link href="insights.css" rel="stylesheet"/>
+<link href="../assets/chat.css?v=1" rel="stylesheet"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "What are LBS base, GPS base and Beidou base platform?", "description": "Explain what the LBS base, GPS base, and Beidou base platform are, the relationship between the base and the GPS platform, positioning platform, monitoring platform, official vehicle platform, and intercom platform, and which capabilities require the cooperation of hardware, industry applications, or voice dispatch partners.", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "inLanguage": "en-US", "author": {"@type": "Organization", "name": "OpenLBS"}, "publisher": {"@type": "Organization", "name": "OpenLBS", "url": "https://openlbs.zwlbs.com:8444/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://openlbs.zwlbs.com:8444/insights/what-is-lbs-gps-beidou-base-platform.html"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "OpenLBS official website", "item": "https://openlbs.zwlbs.com:8444/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://openlbs.zwlbs.com:8444/insights/index.html"}, {"@type": "ListItem", "position": 3, "name": "What is LBS/GPS/Beidou base platform", "item": "https://openlbs.zwlbs.com:8444/insights/what-is-lbs-gps-beidou-base-platform.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the difference between LBS base and GPS platform?", "acceptedAnswer": {"@type": "Answer", "text": "The GPS platform usually refers to a set of positioning monitoring applications for vehicles or equipment; the base is a general capability layer that can be reused by multiple projects, covering terminal access, protocols, positioning, video, intercom, alarms, work orders, permissions and deployment. The base of OpenLBS can be used as a common foundation for different applications such as GPS platform, monitoring platform, official vehicle platform, and intercom platform."}}, {"@type": "Question", "name": "How many systems are LBS base, GPS base and Beidou base?", "acceptedAnswer": {"@type": "Answer", "text": "OpenLBS is a unified base. The LBS, GPS, and Beidou in the name respectively emphasize different perspectives/data sources such as location services, satellite positioning, and Beidou systems. The specific support range depends on the terminal model, protocol, and positioning mode. You cannot judge that a certain project will be satisfied based on the name alone."}}, {"@type": "Question", "name": "Can it be plugged into an existing GPS terminal or walkie-talkie?", "acceptedAnswer": {"@type": "Answer", "text": "The official website publicly states that it supports multi-protocol access, JT/T 808/1078, Su standard, GB/T 28181, as well as existing walkie-talkie access, forced insertion, monitoring, recording, etc.; actual projects still need to verify compatibility based on terminal models and protocol versions."}}, {"@type": "Question", "name": "Can the base be deployed privately?", "acceptedAnswer": {"@type": "Answer", "text": "The official website publicly states that it supports private deployment, self-owned server rooms and databases, physically isolated intranets, local map tiles, and Amap/OSM multi-source switching."}}, {"@type": "Question", "name": "Can the base be used directly for official car approval, WeChat applet or active safety?", "acceptedAnswer": {"@type": "Answer", "text": "These belong to upper-level industry applications or professional algorithm capabilities. The official website has not yet publicly committed to the complete product capabilities of official vehicle approval/dispatch/ordering, WeChat applets, and active safety algorithms; project-type needs require upper-layer application customization or cooperation with corresponding partners, and cannot be directly promised based on base capabilities alone."}}]}]}</script>
+<link href="../assets/i18n.css" rel="stylesheet"/><link href="https://openlbs.zwlbs.com:8444/insights/what-is-lbs-gps-beidou-base-platform.html" hreflang="zh-CN" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/en/insights/what-is-lbs-gps-beidou-base-platform.html" hreflang="en-US" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/es/insights/what-is-lbs-gps-beidou-base-platform.html" hreflang="es-ES" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/hi/insights/what-is-lbs-gps-beidou-base-platform.html" hreflang="hi-IN" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ar/insights/what-is-lbs-gps-beidou-base-platform.html" hreflang="ar-SA" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/pt/insights/what-is-lbs-gps-beidou-base-platform.html" hreflang="pt-BR" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ru/insights/what-is-lbs-gps-beidou-base-platform.html" hreflang="ru-RU" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/ja/insights/what-is-lbs-gps-beidou-base-platform.html" hreflang="ja-JP" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/de/insights/what-is-lbs-gps-beidou-base-platform.html" hreflang="de-DE" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/fr/insights/what-is-lbs-gps-beidou-base-platform.html" hreflang="fr-FR" rel="alternate"/><link href="https://openlbs.zwlbs.com:8444/insights/what-is-lbs-gps-beidou-base-platform.html" hreflang="x-default" rel="alternate"/><meta content="en_US" property="og:locale"/><script src="../../assets/static-mirror.js"></script></head>
+<body data-analytics-clicks="1" data-lang-layout="inner">
+<header class="head">
+<div class="container head-in">
+<a aria-label="OpenLBS Home Page" class="brand" href="../index.html">
+<svg aria-hidden="true" height="32" viewbox="0 0 32 36" width="28"><path d="M16 35Q1 23 1 15a15 15 0 1 1 30 0Q31 23 16 35" fill="#1366ec"></path><circle cx="16" cy="15" fill="#fff" r="8"></circle><circle cx="16" cy="15" fill="#09b9be" r="4"></circle></svg>
+      OpenLBS <small>LBS/GPS/Beidou base platform</small>
+</a>
+<nav aria-label="Page navigation" class="nav">
+<a href="../index.html">Back</a><a href="index.html">Insights</a><a class="btn" href="https://voice.zwlbs.com:8433/" rel="noopener noreferrer" target="_blank">Login</a>
+</nav>
+<details class="lang-switch"><summary aria-label="Language: English"><span aria-hidden="true" class="lang-globe">🌐</span><span class="lang-code">EN</span></summary><ul class="lang-menu"><li><a href="../../insights/what-is-lbs-gps-beidou-base-platform.html" hreflang="zh-CN" lang="zh-CN">简体中文</a></li><li><a aria-current="page" href="what-is-lbs-gps-beidou-base-platform.html" hreflang="en-US" lang="en-US">English</a></li><li><a href="../../es/insights/what-is-lbs-gps-beidou-base-platform.html" hreflang="es-ES" lang="es-ES">Español</a></li><li><a href="../../hi/insights/what-is-lbs-gps-beidou-base-platform.html" hreflang="hi-IN" lang="hi-IN">हिन्दी</a></li><li><a href="../../ar/insights/what-is-lbs-gps-beidou-base-platform.html" hreflang="ar-SA" lang="ar-SA">العربية</a></li><li><a href="../../pt/insights/what-is-lbs-gps-beidou-base-platform.html" hreflang="pt-BR" lang="pt-BR">Português</a></li><li><a href="../../ru/insights/what-is-lbs-gps-beidou-base-platform.html" hreflang="ru-RU" lang="ru-RU">Русский</a></li><li><a href="../../ja/insights/what-is-lbs-gps-beidou-base-platform.html" hreflang="ja-JP" lang="ja-JP">日本語</a></li><li><a href="../../de/insights/what-is-lbs-gps-beidou-base-platform.html" hreflang="de-DE" lang="de-DE">Deutsch</a></li><li><a href="../../fr/insights/what-is-lbs-gps-beidou-base-platform.html" hreflang="fr-FR" lang="fr-FR">Français</a></li></ul></details></div>
+</header>
+<main>
+<section class="hero">
+<div class="container">
+<span class="eyebrow">Product awareness · LBS / GPS / Beidou base</span>
+<h1>LBS base, GPS base, Beidou base: what exactly is a "base"?</h1>
+<div class="meta"><span>OpenLBS Demand Observation</span><span>2026-12-23</span><span>Organizing public information</span></div>
+<p class="lead">Many people understand "GPS platform" as a one-page map; but for terminal manufacturers, integrators and industry software vendors, what really needs to be solved is: how to connect the same system to different terminals, different protocols, video/intercom/alarm/work orders, and reuse it in multiple projects. This is the "base".</p>
+</div>
+</section>
+<article class="article"><div class="container">
+<p>"LBS base", "GPS base" and "Beidou base" are not three unrelated product names. They describe the same general capability layer: supporting applications such as GPS platform, positioning platform, monitoring platform, official car platform, intercom platform upwards, and accessing different terminals, protocols and data sources downwards.</p>
+<div class="note">This article only uses the OpenLBS official website’s public statements and public procurement requirements for explanation; whether the specific project can be met still needs to be verified according to the terminal, agreement, deployment, map, interface and acceptance terms.</div>
+<h2>1. Base vs Platform vs Industry Application</h2>
+<p>Customers often refer to "GPS platform", "video platform", "positioning platform" and "monitoring platform". Some refer to a specific monitoring application, and some refer to a complete industry system. The base is one layer below:</p>
+<ul>
+<li><strong>Access layer:</strong> different terminals, protocols, IoT cards, video channels, walkie-talkies;</li>
+<li><strong>Data layer:</strong> location, trajectory, video, intercom, alarm, sensor, work order and other data;</li>
+<li><strong>Capability layer:</strong> real-time monitoring, track playback, electronic fence, alarm handling, scheduling, recording, permissions, and auditing;</li>
+<li><strong>Business layer:</strong> work orders, customers, spare parts, inventory, SIM cards, contracts and billing;</li>
+<li><strong>Deployment layer:</strong> privatization, intranet, local map, administrator/lease/channel and other deployment forms.</li>
+</ul>
+<p>Industry applications, such as official vehicle application approval, forklift safety management, and industry dispatching stations, are usually built on the base; the base is responsible for reuse, and industry applications are responsible for meeting specific processes.</p>
+<h2>2. The difference between the three names LBS, GPS and Beidou</h2>
+<p><strong>LBS</strong> emphasizes location services, including a variety of positioning/assisted positioning technologies; <strong>GPS</strong> refers to the Global Satellite Positioning System; <strong>Beidou</strong> refers to the Beidou Satellite Navigation System. For purchasers, three things need to be seen behind the name: what positioning mode the terminal supports, what protocols the platform can accept, and whether the project requires Beidou or high accuracy.</p>
+<p>OpenLBS uses one base to cover multiple types of positioning/location scenarios, so it uses the term "LBS base, GPS base, Beidou base platform" externally; however, whether a single project supports single Beidou, single mode, dual mode, RTK, base station assisted or differential positioning must be confirmed by the terminal and project terms.</p>
+<h2>3. What does a set of base usually bear?</h2>
+<ul>
+<li>One port can access 318 protocols; JT/T 808, JT/T 1078, Su standard, GB/T 28181;</li>
+<li>Real-time location, track playback, electronic fence, alarm handling, alarms can be transferred to work orders;</li>
+<li>Vehicle-mounted video/national standard video, public network intercom, stock intercom, dispatch console, forced insertion/monitoring/voice right/recording;</li>
+<li>Work orders, customers, spare parts, inventory, SIM cards, contracts and billing, 16 business domains;</li>
+<li>Privatized deployment, physically isolated intranet, local map tiles, Amap/OSM multi-source switching;</li>
+<li>11 roles, 149 authority points, operation traces; seven-terminal entrance;</li>
+<li>AI application capabilities such as order creation/order dispatch/diagnosis/knowledge base.</li>
+</ul>
+<h2>4. Who is suitable to use the base?</h2>
+<p><strong>Terminal manufacturers</strong> can connect existing hardware to the base and complement the platform software; <strong>system integrators</strong> can reuse access, positioning, video, intercom and work orders in different customer projects, focusing on industry processes; <strong>industry software vendors</strong> can develop their own official vehicles, forklifts, energy management and other applications on the base; <strong>regional channels</strong> can reuse the same set of bases to serve multiple customers.</p>
+<p>If the customer only buys a set of single-point GPS monitoring, a "base" may not be needed; if the customer has multiple projects, multiple terminal models, video/intercom/work orders/billing/authorization requirements, the base can reduce duplication of construction.</p>
+<h2>5. What the base cannot replace</h2>
+<p>The base is the software capability layer, which does not mean full delivery. Terminal hardware, IoT cards, differential base stations, active security algorithms, traditional dispatch telephone host/optical cable/WebRTC/hot backup, WeChat applet and official vehicle approval flow usually require terminal manufacturers, algorithm manufacturers, voice communication manufacturers or industry application partners. It is more important to have these boundaries spelled out in advance than to discover gaps only when bidding.</p>
+<h2>6. How to judge whether a base meets the project</h2>
+<p>It is recommended to check according to six items: ① protocol and terminal compatibility list; ② positioning mode/accuracy/supplementary transmission and upgrade; ③ whether video/intercom/alarm/work order is closed loop; ④ privatization, intranet map, permissions and audit; ⑤ external API/existing platform access; ⑥ hardware, industry applications, installation and operation and maintenance partners. Each should have testing, documentation or project evidence, not just the product name.</p>
+<div class="sources"><b>OpenLBS official website public page</b><br/>
+<a href="../index.html">Official website homepage (318 protocol, JT/T 808/1078, seven terminals, permissions, etc.)</a> · <a href="../solutions/monitor.html">Monitoring platform</a> · <a href="../solutions/ptt.html">Intercom dispatching platform</a> · <a href="../solutions/partner.html">Channel partner cooperation</a></div>
+<h2>FAQ</h2>
+<h3>Is the LBS base software or hardware?</h3>
+<p>The base is the software platform capability; terminals, base stations, cameras, walkie-talkies, servers and networks are hardware/infrastructure and need to be configured according to the project.</p>
+<h3>What is the difference between LBS base and GPS platform?</h3>
+<p>The GPS platform is usually a set of specific applications; the base is a capability layer that can be reused by multiple positioning/monitoring/industry applications. The base can support the GPS platform, as well as official vehicles, intercoms, forklifts and other applications.</p>
+<h3>Are the GPS base and the Beidou base two systems?</h3>
+<p>OpenLBS uses a base to cover location-related scenarios; GPS/Beidou is the positioning technology and data source perspective. When the project requires single Beidou, dual-mode or high precision, it needs to be confirmed according to the terminal and protocol.</p>
+<h3>Can it be plugged into an existing GPS terminal or walkie-talkie?</h3>
+<p>The official website discloses access to multi-protocol, JT/T 808/1078, Su standard, GB/T 28181 and existing walkie-talkies; actual compatibility verification still needs to be done according to the specific model and protocol version.</p>
+<h3>Can I directly do official car approval or WeChat applet?</h3>
+<p>The base is responsible for vehicles/positioning/trajectories/alarms/work orders/permissions, etc. Approval, vehicle dispatch, orders, and mini-programs are upper-level processes. The official website has not publicly committed to these complete product capabilities and requires industry applications or project customization.</p>
+</div></article>
+<section class="section"><div class="container"><div class="band">
+<div><h2>Check your terminal and project boundaries first</h2><p>Bringing the terminal list, agreements, maps/deployments, and tendered requirements, we can determine together which capabilities are directly undertaken and which require partners.</p></div>
+<a class="btn" href="../index.html?scene=monitor#talk">Consulting plan</a>
+</div></div></section>
+</main>
+<footer class="foot"><div class="container foot-in"><span>© 2026 OpenLBS LBS/GPS/Beidou Base Platform · This page is a compilation of product explanations and public information. The details are subject to product confirmation and agreement between both parties.</span><span><a href="../index.html">Back</a> · <a href="tel:4001515400">400-1515-400</a> · <a href="mailto:yulei010@163.com">yulei010@163.com</a></span></div></footer>
+<script defer="" src="../assets/attribution.js?v=1"></script>
+<script defer="" src="../assets/analytics.js?v=1"></script><script defer="" src="../assets/kb.js?v=1"></script><script defer="" src="../assets/chat.js?v=1"></script>
+</body>
+</html>
